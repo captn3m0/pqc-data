@@ -6,6 +6,7 @@ useDefault = true
 # Key shares in a ClientHello dissection are public handshake values.
 [allowlist]
 description = "Public key shares in tshark reports"
+condition = "AND"
 regexTarget = "line"
 regexes = ['''Key Exchange: [0-9a-f]+''']
 paths = ['''proofs/reports/.*\.txt''']
