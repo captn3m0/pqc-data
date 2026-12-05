@@ -1,0 +1,5 @@
+id: github-webhooks
+title: GitHub webhook delivery client
+kind: manual
+target: GitHub-Hookshot
+# Captured by hand: a webhook was pointed at a capture server, see README.

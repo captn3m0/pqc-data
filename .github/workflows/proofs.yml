@@ -29,7 +29,7 @@ jobs:
           persist-credentials: false
       - id: list
         run: |
-          ids=$(ls recipes/*.yml | xargs -n1 basename | sed 's/\.yml$//' | jq -R . | jq -sc .)
+          ids=$(grep -L "^kind: manual" recipes/*.yml | xargs -n1 basename | sed 's/\.yml$//' | jq -R . | jq -sc .)
           echo "recipes=$ids" >> "$GITHUB_OUTPUT"
 
   run:

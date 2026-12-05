@@ -17,6 +17,7 @@ A proof is a recorded observation of what a server or client does on the wire.
 | `tls-server` | `target: host:port` | A [testssl.sh](https://testssl.sh/) report: protocols, key agreement groups and certificates. |
 | `ssh-server` | `target: host:port` | An [ssh-audit](https://github.com/jtesta/ssh-audit) report: key exchange and host key algorithms. |
 | `tls-client` | `image`, `command` | A Wireshark (`tshark`) dissection of the first handshake message a client in a container image sends. |
+| `manual` | `target` | A capture made by hand for a client that cannot run in a container, such as a hosted service's outbound connections. Not refreshed by the schedule. |
 
 For `tls-client`, the command must make one TLS connection to
 `https://capture:8443/`. The capture endpoint records the ClientHello
