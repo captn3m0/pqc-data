@@ -1,0 +1,4 @@
+id: bitbucket-ssh
+title: bitbucket.org SSH algorithms
+kind: ssh-server
+target: bitbucket.org:22

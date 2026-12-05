@@ -1,0 +1,4 @@
+id: sourcehut-ssh
+title: git.sr.ht SSH algorithms
+kind: ssh-server
+target: git.sr.ht:22

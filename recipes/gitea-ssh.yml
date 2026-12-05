@@ -1,0 +1,4 @@
+id: gitea-ssh
+title: gitea.com SSH algorithms
+kind: ssh-server
+target: gitea.com:22

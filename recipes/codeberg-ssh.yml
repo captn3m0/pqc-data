@@ -1,0 +1,4 @@
+id: codeberg-ssh
+title: codeberg.org SSH algorithms
+kind: ssh-server
+target: codeberg.org:22

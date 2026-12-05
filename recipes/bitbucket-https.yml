@@ -1,0 +1,4 @@
+id: bitbucket-https
+title: bitbucket.org TLS key agreement and certificates
+kind: tls-server
+target: bitbucket.org:443

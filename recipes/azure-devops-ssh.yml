@@ -1,0 +1,4 @@
+id: azure-devops-ssh
+title: ssh.dev.azure.com SSH algorithms
+kind: ssh-server
+target: ssh.dev.azure.com:22

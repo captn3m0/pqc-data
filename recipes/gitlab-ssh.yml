@@ -1,0 +1,4 @@
+id: gitlab-ssh
+title: gitlab.com SSH algorithms
+kind: ssh-server
+target: gitlab.com:22

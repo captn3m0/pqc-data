@@ -1,0 +1,4 @@
+id: launchpad-ssh
+title: git.launchpad.net SSH algorithms
+kind: ssh-server
+target: git.launchpad.net:22

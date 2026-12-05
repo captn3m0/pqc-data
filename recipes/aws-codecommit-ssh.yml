@@ -1,0 +1,4 @@
+id: aws-codecommit-ssh
+title: git-codecommit.us-east-1.amazonaws.com SSH algorithms
+kind: ssh-server
+target: git-codecommit.us-east-1.amazonaws.com:22

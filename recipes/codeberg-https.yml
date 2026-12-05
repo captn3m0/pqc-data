@@ -1,0 +1,4 @@
+id: codeberg-https
+title: codeberg.org TLS key agreement and certificates
+kind: tls-server
+target: codeberg.org:443

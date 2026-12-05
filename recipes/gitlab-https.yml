@@ -1,0 +1,4 @@
+id: gitlab-https
+title: gitlab.com TLS key agreement and certificates
+kind: tls-server
+target: gitlab.com:443
