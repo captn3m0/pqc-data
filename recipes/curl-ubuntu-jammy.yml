@@ -1,0 +1,5 @@
+id: curl-ubuntu-jammy
+title: curl on Ubuntu 22.04 (jammy)
+kind: tls-client
+image: docker.io/library/buildpack-deps:jammy-curl
+command: curl -sk --max-time 20 https://capture:8443/

@@ -1,0 +1,4 @@
+id: s3-https
+title: s3.amazonaws.com TLS key agreement and certificates
+kind: tls-server
+target: s3.amazonaws.com:443

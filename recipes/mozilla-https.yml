@@ -1,0 +1,4 @@
+id: mozilla-https
+title: www.mozilla.org TLS key agreement and certificates
+kind: tls-server
+target: www.mozilla.org:443

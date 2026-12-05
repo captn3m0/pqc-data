@@ -1,0 +1,5 @@
+id: curl-debian-bookworm
+title: curl on Debian 12 (bookworm)
+kind: tls-client
+image: docker.io/library/buildpack-deps:bookworm-curl
+command: curl -sk --max-time 20 https://capture:8443/

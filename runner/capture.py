@@ -1,4 +1,4 @@
-"""Accepts one TLS connection, records its ClientHello as JSON, and closes."""
+"""Accepts one TLS connection, saves its ClientHello as JSON and a hex dump, and closes."""
 import json
 import socket
 import struct
@@ -88,12 +88,17 @@ def main():
     conn, _ = server.accept()
     conn.settimeout(15)
     try:
-        result = describe(parse_client_hello(read_client_hello(conn)))
+        hello = read_client_hello(conn)
+        result = describe(parse_client_hello(hello))
     finally:
         conn.close()
         server.close()
     with open(out_path, "w") as handle:
         json.dump(result, handle)
+    record = b"\x16\x03\x01" + len(hello).to_bytes(2, "big") + hello
+    with open(out_path + ".hex", "w") as handle:
+        for at in range(0, len(record), 16):
+            handle.write(f"{at:06x} " + " ".join(f"{b:02x}" for b in record[at:at + 16]) + "\n")
 
 
 if __name__ == "__main__":

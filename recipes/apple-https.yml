@@ -1,0 +1,4 @@
+id: apple-https
+title: www.apple.com TLS key agreement and certificates
+kind: tls-server
+target: www.apple.com:443

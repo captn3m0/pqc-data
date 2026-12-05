@@ -6,31 +6,31 @@ A proof is a recorded observation of what a server or client does on the wire.
 ## Layout
 
 - `recipes/` has one small file per proof.
-- `runner/` has the scripts that run them. Python standard library only.
+- `runner/` has the scripts that run the tools. Python standard library only.
+- `proofs/reports/` holds the full report from each tool.
 - `proofs/index.json` is the output the site reads. Do not edit it by hand.
 
 ## Recipe kinds
 
 | Kind | Fields | What it records |
 |---|---|---|
-| `tls-server` | `target: host:port` | Which key agreement groups the server accepts and prefers, and its certificate chain algorithms. |
-| `ssh-server` | `target: host:port` | The key exchange and host key algorithms the server offers. |
-| `tls-client` | `image`, `command` | The groups and signature algorithms a client in a container image offers. |
+| `tls-server` | `target: host:port` | A [testssl.sh](https://testssl.sh/) report: protocols, key agreement groups and certificates. |
+| `ssh-server` | `target: host:port` | An [ssh-audit](https://github.com/jtesta/ssh-audit) report: key exchange and host key algorithms. |
+| `tls-client` | `image`, `command` | A Wireshark (`tshark`) dissection of the first handshake message a client in a container image sends. |
 
 For `tls-client`, the command must make one TLS connection to
 `https://capture:8443/`. The capture endpoint records the ClientHello
 and closes the connection, so the client will report an error.
 
-A `tls-server` proof makes seven short connections per run. It sends no
-key share, so the server names the group it would choose and the
-handshake stops there.
+The full report from each tool is kept in `proofs/reports/`. The index
+holds a short summary taken from it, the tool name and the command.
 
 ## Running locally
 
 ```
 uv run python runner/proof.py run recipes/github-ssh.yml results
 PROOF_CONTAINER=podman uv run python runner/proof.py run recipes/curl-latest.yml results
-uv run python runner/proof.py index results proofs/index.json
+uv run python runner/proof.py index results proofs
 ```
 
 ## Schedule

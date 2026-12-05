@@ -1,0 +1,4 @@
+id: microsoft-login-https
+title: login.microsoftonline.com TLS key agreement and certificates
+kind: tls-server
+target: login.microsoftonline.com:443

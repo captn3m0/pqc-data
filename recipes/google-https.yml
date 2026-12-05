@@ -1,0 +1,4 @@
+id: google-https
+title: www.google.com TLS key agreement and certificates
+kind: tls-server
+target: www.google.com:443

@@ -1,0 +1,4 @@
+id: azure-https
+title: azure.microsoft.com TLS key agreement and certificates
+kind: tls-server
+target: azure.microsoft.com:443

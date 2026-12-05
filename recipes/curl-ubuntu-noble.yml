@@ -1,0 +1,5 @@
+id: curl-ubuntu-noble
+title: curl on Ubuntu 24.04 (noble)
+kind: tls-client
+image: docker.io/library/buildpack-deps:noble-curl
+command: curl -sk --max-time 20 https://capture:8443/

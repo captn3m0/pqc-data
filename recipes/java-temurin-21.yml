@@ -1,0 +1,5 @@
+id: java-temurin-21
+title: Java 21 (Eclipse Temurin) HttpsURLConnection
+kind: tls-client
+image: docker.io/library/eclipse-temurin:21-jdk
+command: printf 'import java.net.*;\npublic class M { public static void main(String[] a) throws Exception { try { new URI("https://capture:8443/").toURL().openStream(); } catch (Exception e) {} } }\n' > /tmp/M.java && java /tmp/M.java

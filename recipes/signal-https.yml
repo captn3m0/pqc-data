@@ -1,0 +1,4 @@
+id: signal-https
+title: signal.org TLS key agreement and certificates
+kind: tls-server
+target: signal.org:443

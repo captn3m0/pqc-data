@@ -1,25 +1,23 @@
-"""Runs proof recipes and merges their results into proofs/index.json."""
+"""Runs proof recipes with standard tools and merges results into proofs/index.json."""
 import datetime
 import glob
 import json
 import os
 import re
-import socket
-import struct
+import shutil
 import subprocess
 import sys
 import tempfile
 
-from tlsnames import GROUPS
-
 HERE = os.path.dirname(os.path.abspath(__file__))
-HRR_RANDOM = bytes.fromhex("cf21ad74e59a6111be1d8c021e65b891c2a211167abb8c5e079e09e2c8a8339c")
-PQ_GROUPS = [0x11EC, 0x11EB, 0x11ED, 0x0201, 0x0202]
-CLASSICAL_GROUPS = [0x001D, 0x0017, 0x0018]
-ALERTS = {40: "handshake_failure", 47: "illegal_parameter", 70: "protocol_version", 80: "internal_error", 109: "missing_extension", 112: "unrecognized_name"}
+ENGINE = os.environ.get("PROOF_CONTAINER", "docker")
+TESTSSL = "ghcr.io/testssl/testssl.sh:3.2"
+SSH_AUDIT = "docker.io/positronsecurity/ssh-audit:latest"
+TSHARK = "docker.io/library/alpine:latest"
 KINDS = ("tls-server", "ssh-server", "tls-client")
 TARGET_RE = re.compile(r"^[a-z0-9.-]+:\d{1,5}$")
 IMAGE_RE = re.compile(r"^[a-z0-9./_-]+(:[A-Za-z0-9._-]+)?$")
+PQ_SSH = re.compile(r"mlkem|sntrup|kyber|frodo|mldsa|slhdsa|falcon|sphincs")
 
 
 def now():
@@ -47,178 +45,100 @@ def load_recipe(path):
     return recipe
 
 
-def read_exact(sock, count):
-    data = b""
-    while len(data) < count:
-        chunk = sock.recv(count - len(data))
-        if not chunk:
-            raise ConnectionError("connection closed")
-        data += chunk
-    return data
+def container(args, timeout, **kwargs):
+    return subprocess.run([ENGINE, "run", "--rm", *args], capture_output=True, text=True, timeout=timeout, **kwargs)
 
 
-def vec(data, size):
-    return len(data).to_bytes(size, "big") + data
+def digest(image):
+    subprocess.run([ENGINE, "pull", "-q", image], check=True, capture_output=True, timeout=600)
+    found = subprocess.run([ENGINE, "image", "inspect", "--format", "{{index .RepoDigests 0}}", image], capture_output=True, text=True, timeout=60)
+    return found.stdout.strip() or image
 
 
-def client_hello(host, groups):
-    name = host.encode()
-    extensions = [
-        (0, vec(b"\x00" + vec(name, 2), 2)),
-        (10, vec(b"".join(g.to_bytes(2, "big") for g in groups), 2)),
-        (13, vec(bytes.fromhex("0403050306030804080508060807090409050906"), 2)),
-        (43, vec(b"\x03\x04", 1)),
-        (51, vec(b"", 2)),
-    ]
-    ext = b"".join(struct.pack("!H", kind) + vec(body, 2) for kind, body in extensions)
-    body = b"\x03\x03" + os.urandom(32) + vec(os.urandom(32), 1) + vec(bytes.fromhex("130113021303"), 2) + b"\x01\x00" + vec(ext, 2)
-    return b"\x16\x03\x01" + vec(b"\x01" + vec(body, 3), 2)
-
-
-def selected_group(host, port, groups):
-    """Offers the groups with no key share; the server must name the one it picks."""
-    with socket.create_connection((host, port), timeout=15) as sock:
-        sock.sendall(client_hello(host, groups))
-        try:
-            kind, _, length = struct.unpack("!BHH", read_exact(sock, 5))
-            data = read_exact(sock, length)
-        except (ConnectionError, socket.timeout):
-            return None, "connection closed"
-    if kind == 21:
-        return None, "alert: " + ALERTS.get(data[1], str(data[1]))
-    if kind != 22 or data[0] != 2:
-        return None, f"unexpected record type {kind}"
-    pos = 4 + 2
-    retry = data[pos:pos + 32] == HRR_RANDOM
-    pos += 32
-    pos += 1 + data[pos]
-    pos += 3
-    end = pos + 2 + int.from_bytes(data[pos:pos + 2], "big")
-    pos += 2
-    while pos + 4 <= end:
-        ext, size = struct.unpack("!HH", data[pos:pos + 4])
-        if ext == 51:
-            return int.from_bytes(data[pos + 4:pos + 6], "big"), "retry request" if retry else "server hello"
-        pos += 4 + size
-    return None, "no key share in reply (TLS 1.3 not negotiated)"
-
-
-def certificate_chain(host, port):
-    shown = subprocess.run(
-        ["openssl", "s_client", "-connect", f"{host}:{port}", "-servername", host, "-showcerts"],
-        input=b"", capture_output=True, timeout=40,
-    ).stdout.decode(errors="replace")
-    rows = []
-    for pem in re.findall(r"-----BEGIN CERTIFICATE-----.*?-----END CERTIFICATE-----", shown, re.S):
-        text = subprocess.run(["openssl", "x509", "-noout", "-text", "-nameopt", "RFC2253"], input=pem.encode(), capture_output=True, timeout=20).stdout.decode(errors="replace")
-        subject = re.search(r"Subject: (.*)", text)
-        signed = re.search(r"Signature Algorithm: (.*)", text)
-        key = re.search(r"Public Key Algorithm: (.*)", text)
-        size = re.search(r"Public-Key: \((\d+) bit\)", text)
-        curve = re.search(r"NIST CURVE: (.*)", text)
-        detail = curve.group(1) if curve else (size.group(1) + " bit" if size else "")
-        rows.append((subject.group(1).strip() if subject else "?", f"{key.group(1).strip() if key else '?'} {detail}".strip(), signed.group(1).strip() if signed else "?"))
-    return rows
-
-
-def run_tls_server(recipe):
-    host, port = recipe["target"].rsplit(":", 1)
-    port = int(port)
-    raw, accepted = [], []
-    for group in PQ_GROUPS:
-        got, how = selected_group(host, port, [group])
-        raw.append(f"offer {GROUPS[group]} only -> {GROUPS.get(got, got) if got else how}")
-        if got == group:
-            accepted.append(GROUPS[group])
-    preferred, how = selected_group(host, port, [PQ_GROUPS[0]] + CLASSICAL_GROUPS)
-    raw.append(f"offer X25519MLKEM768, x25519, secp256r1, secp384r1 -> {GROUPS.get(preferred, preferred) if preferred else how}")
-    classical, how_classical = selected_group(host, port, CLASSICAL_GROUPS)
-    raw.append(f"offer x25519, secp256r1, secp384r1 only -> {GROUPS.get(classical, classical) if classical else how_classical}")
-    no_tls13 = preferred is None and classical is None and "protocol_version" in how and "protocol_version" in how_classical
-    if preferred is None and classical is None and not no_tls13:
-        raise RuntimeError("; ".join(raw))
-    if no_tls13:
-        summary = [
-            ["TLS 1.3 accepted", "no (protocol_version alert)"],
-            ["Post-quantum groups accepted", "none; the hybrid groups are defined for TLS 1.3 only"],
-        ]
-    else:
-        summary = [
-            ["TLS 1.3 accepted", "yes"],
-            ["Post-quantum groups accepted", ", ".join(accepted) or "none"],
-            ["Chosen when hybrid and classical are both offered", GROUPS.get(preferred, str(preferred)) if preferred else how],
-            ["Accepts a classical-only client", f"yes ({GROUPS.get(classical, classical)})" if classical else f"no ({how_classical})"],
-        ]
-    for index, (subject, key, signed) in enumerate(certificate_chain(host, port)):
-        label = "Leaf certificate" if index == 0 else f"Chain certificate {index}"
-        summary.append([label, f"key {key}; signed with {signed}"])
-        raw.append(f"certificate {index}: {subject} | key {key} | signature {signed}")
-    return summary, "\n".join(raw)
-
-
-def name_list(data, pos):
-    size = int.from_bytes(data[pos:pos + 4], "big")
-    return data[pos + 4:pos + 4 + size].decode().split(","), pos + 4 + size
-
-
-def run_ssh_server(recipe):
-    host, port = recipe["target"].rsplit(":", 1)
-    with socket.create_connection((host, int(port)), timeout=15) as sock:
-        reader = sock.makefile("rb")
-        banner = reader.readline().decode(errors="replace").strip()
-        while not banner.startswith("SSH-"):
-            banner = reader.readline().decode(errors="replace").strip()
-        sock.sendall(b"SSH-2.0-pqc_directory_proof\r\n")
-        length = int.from_bytes(reader.read(4), "big")
-        packet = reader.read(length)
-    payload = packet[1:]
-    if payload[0] != 20:
-        raise RuntimeError(f"expected KEXINIT, got message {payload[0]}")
-    kex, pos = name_list(payload, 17)
-    host_keys, _ = name_list(payload, pos)
-    kex = [k for k in kex if not k.startswith(("ext-info", "kex-strict"))]
-    pq = [k for k in kex if re.search(r"mlkem|sntrup|kyber|frodo", k)]
-    pq_keys = [k for k in host_keys if re.search(r"mldsa|slhdsa|falcon|sphincs", k)]
+def run_tls_server(recipe, work):
+    """Runs testssl.sh for protocols, forward secrecy and server defaults."""
+    options = ["--quiet", "--color", "0", "--protocols", "--fs", "--server-defaults"]
+    done = container(["-v", f"{work}:/out", TESTSSL, *options, "--jsonfile-pretty", "/out/report.json", recipe["target"]], 900)
+    path = os.path.join(work, "report.json")
+    if not os.path.exists(path):
+        raise RuntimeError("testssl.sh wrote no report: " + (done.stderr or done.stdout)[-600:])
+    with open(path) as handle:
+        report = json.load(handle)
+    scan = report["scanResult"][0]
+    found = {}
+    for section in scan.values():
+        if isinstance(section, list):
+            for item in section:
+                found.setdefault(item["id"], item["finding"])
+    if not found:
+        raise RuntimeError("testssl.sh reported no findings: " + json.dumps(scan)[:400])
     summary = [
-        ["Post-quantum key exchange offered", ", ".join(pq) or "none"],
-        ["Post-quantum host key types offered", ", ".join(pq_keys) or "none"],
-        ["Classical key exchange offered", ", ".join(k for k in kex if k not in pq) or "none"],
-        ["Host key algorithms", ", ".join(host_keys)],
+        ["TLS 1.3", found.get("TLS1_3", "not reported")],
+        ["Post-quantum key agreement (KEMs) offered", found.get("FS_KEMs", "not reported")],
+        ["Classical curves offered", found.get("FS_ECDHE_curves", "none reported")],
+        ["TLS 1.3 signature algorithms", found.get("FS_TLS13_sig_algs", "not reported")],
     ]
-    raw = f"banner: {banner}\nkex_algorithms: {','.join(kex)}\nserver_host_key_algorithms: {','.join(host_keys)}"
-    return summary, raw
+    for key in sorted(found):
+        if key.startswith("cert_signatureAlgorithm"):
+            which = key.replace("cert_signatureAlgorithm", "").strip() or "<hostCert#1>"
+            size = found.get(key.replace("cert_signatureAlgorithm", "cert_keySize"), "?")
+            summary.append([f"Certificate {which.strip('<>')}", f"key {size}; signed with {found[key]}"])
+    raw = "\n".join(f"{key}: {value}" for key, value in found.items() if key.startswith(("TLS1", "SSLv", "FS_", "cert_signatureAlgorithm", "cert_keySize", "cert_caIssuers", "cert_chain_of_trust")))
+    command = f"testssl.sh {' '.join(options)} {recipe['target']}"
+    return summary, raw, command, f"testssl.sh {report.get('version', '')}".strip(), ("json", json.dumps(report, indent=1))
 
 
-def run_tls_client(recipe):
-    engine = os.environ.get("PROOF_CONTAINER", "docker")
-    image = recipe["image"]
-    subprocess.run([engine, "pull", "-q", image], check=True, capture_output=True, timeout=600)
-    digest = subprocess.run([engine, "image", "inspect", "--format", "{{index .RepoDigests 0}}", image], capture_output=True, text=True, timeout=60).stdout.strip()
-    with tempfile.TemporaryDirectory() as tmp:
-        out = os.path.join(tmp, "hello.json")
-        capture = subprocess.Popen([sys.executable, os.path.join(HERE, "capture.py"), "8443", out, "180"], stdout=subprocess.PIPE, text=True)
-        capture.stdout.readline()
-        client = subprocess.run(
-            [engine, "run", "--rm", "--add-host", "capture:host-gateway", "--entrypoint", "sh", image, "-c", recipe["command"]],
-            capture_output=True, text=True, timeout=300,
-        )
-        try:
-            capture.wait(timeout=20)
-        except subprocess.TimeoutExpired:
-            capture.kill()
-            raise RuntimeError("the client made no TLS connection: " + (client.stderr or client.stdout)[-400:])
-        with open(out) as handle:
-            hello = json.load(handle)
+def run_ssh_server(recipe, work):
+    """Runs ssh-audit and reads its JSON report."""
+    host, port = recipe["target"].rsplit(":", 1)
+    done = container([SSH_AUDIT, "-j", "-p", port, host], 300)
+    try:
+        report = json.loads(done.stdout)
+    except ValueError:
+        raise RuntimeError("ssh-audit gave no JSON: " + (done.stderr or done.stdout)[-600:])
+    kex = [k["algorithm"] for k in report.get("kex", []) if not k["algorithm"].startswith(("ext-info", "kex-strict"))]
+    keys = [k["algorithm"] for k in report.get("key", [])]
     summary = [
-        ["Image", digest or image],
+        ["Post-quantum key exchange offered", ", ".join(k for k in kex if PQ_SSH.search(k)) or "none"],
+        ["Post-quantum host key types offered", ", ".join(k for k in keys if PQ_SSH.search(k)) or "none"],
+        ["Classical key exchange offered", ", ".join(k for k in kex if not PQ_SSH.search(k)) or "none"],
+        ["Host key algorithms", ", ".join(keys)],
+    ]
+    raw = f"banner: {report.get('banner', {}).get('raw', '')}\nkex: {', '.join(kex)}\nkey: {', '.join(keys)}"
+    return summary, raw, f"ssh-audit -j -p {port} {host}", digest(SSH_AUDIT).replace("docker.io/positronsecurity/", ""), ("json", json.dumps(report, indent=1))
+
+
+def run_tls_client(recipe, work):
+    """Captures the client's first handshake message and dissects it with tshark."""
+    image = digest(recipe["image"])
+    out = os.path.join(work, "hello.json")
+    capture = subprocess.Popen([sys.executable, os.path.join(HERE, "capture.py"), "8443", out, "180"], stdout=subprocess.PIPE, text=True)
+    capture.stdout.readline()
+    client = container(["--add-host", "capture:host-gateway", "--entrypoint", "sh", recipe["image"], "-c", recipe["command"]], 300)
+    try:
+        capture.wait(timeout=20)
+    except subprocess.TimeoutExpired:
+        capture.kill()
+        raise RuntimeError("the client made no TLS connection: " + (client.stderr or client.stdout)[-400:])
+    with open(out) as handle:
+        hello = json.load(handle)
+    script = "apk add -q --no-cache tshark >/dev/null 2>&1; text2pcap -q -T 50000,8443 /w/hello.json.hex /w/hello.pcap >/dev/null 2>&1; tshark --version | head -1; echo ----; tshark -r /w/hello.pcap -d tcp.port==8443,tls -O tls 2>/dev/null"
+    dissected = container(["-v", f"{work}:/w", TSHARK, "sh", "-c", script], 300).stdout
+    version, _, dissection = dissected.partition("----\n")
+    if "Client Hello" not in dissection:
+        raise RuntimeError("tshark did not decode a Client Hello: " + dissected[-400:])
+    summary = [
+        ["Image", image],
         ["Post-quantum key share sent", ", ".join(hello["pq_key_shares"]) or "none"],
         ["Post-quantum groups offered", ", ".join(hello["pq_groups"]) or "none"],
         ["All groups offered", ", ".join(hello["groups"])],
         ["Key shares sent", ", ".join(hello["key_shares"]) or "none"],
         ["Signature algorithms accepted", ", ".join(hello["signatures"])],
     ]
-    raw = json.dumps(hello, indent=1)
-    return summary, raw
+    wanted = re.compile(r"Version: TLS|Supported Group:|Key Share Entry: Group:|Signature Algorithm:|Supported Version:")
+    raw = "\n".join(line.strip() for line in dissection.splitlines() if wanted.search(line))
+    tool = re.sub(r"\s*\(Git.*", "", version.strip()) or "tshark"
+    return summary, raw, f"{recipe['image']}: {recipe['command']}", tool, ("txt", dissection)
 
 
 RUNNERS = {"tls-server": run_tls_server, "ssh-server": run_ssh_server, "tls-client": run_tls_client}
@@ -226,31 +146,39 @@ RUNNERS = {"tls-server": run_tls_server, "ssh-server": run_ssh_server, "tls-clie
 
 def run(path, out_dir):
     recipe = load_recipe(path)
-    shown = recipe.get("command") or f"python3 runner/proof.py run recipes/{recipe['id']}.yml"
-    if recipe["kind"] == "tls-client":
-        shown = f"{recipe['image']}: {recipe['command']}"
     result = {
         "id": recipe["id"], "title": recipe.get("title", recipe["id"]), "kind": recipe["kind"],
-        "target": recipe.get("target") or recipe.get("image"), "command": shown, "checked": now(),
+        "target": recipe.get("target") or recipe.get("image"), "checked": now(),
     }
+    os.makedirs(os.path.join(out_dir, "reports"), exist_ok=True)
+    work = tempfile.mkdtemp(prefix="proof-")
+    os.chmod(work, 0o777)
     try:
-        result["summary"], result["raw"] = RUNNERS[recipe["kind"]](recipe)
-        result["status"] = "ok"
+        summary, raw, command, tool, (ext, report) = RUNNERS[recipe["kind"]](recipe, work)
+        name = f"{recipe['id']}.{ext}"
+        with open(os.path.join(out_dir, "reports", name), "w") as handle:
+            handle.write(report)
+        result.update(status="ok", summary=summary, raw=raw, command=command, tool=tool, report=f"proofs/reports/{name}")
     except Exception as error:
-        result.update(status="error", summary=[], raw=f"{type(error).__name__}: {error}"[:2000])
-    os.makedirs(out_dir, exist_ok=True)
+        result.update(status="error", summary=[], command=recipe.get("command", recipe["kind"]), raw=f"{type(error).__name__}: {error}"[:2000])
+    finally:
+        shutil.rmtree(work, ignore_errors=True)
     with open(os.path.join(out_dir, recipe["id"] + ".json"), "w") as handle:
         json.dump(result, handle, indent=1)
     print(recipe["id"], result["status"])
 
 
-def index(results_dir, index_path):
+def index(results_dir, proofs_dir):
+    index_path = os.path.join(proofs_dir, "index.json")
     try:
         with open(index_path) as handle:
             merged = json.load(handle)
     except FileNotFoundError:
         merged = {}
+    os.makedirs(os.path.join(proofs_dir, "reports"), exist_ok=True)
     for path in sorted(glob.glob(os.path.join(results_dir, "**", "*.json"), recursive=True)):
+        if os.path.basename(os.path.dirname(path)) == "reports":
+            continue
         with open(path) as handle:
             new = json.load(handle)
         old = merged.get(new["id"])
@@ -259,6 +187,9 @@ def index(results_dir, index_path):
         same = old and old.get("status") == new["status"] and old.get("summary") == new["summary"]
         new["changed"] = old["changed"] if same else new["checked"]
         merged[new["id"]] = new
+        if new.get("report"):
+            source = os.path.join(os.path.dirname(path), "reports", os.path.basename(new["report"]))
+            shutil.copyfile(source, os.path.join(proofs_dir, "reports", os.path.basename(new["report"])))
     known = {os.path.splitext(os.path.basename(p))[0] for p in glob.glob(os.path.join(HERE, "..", "recipes", "*.yml"))}
     merged = {key: value for key, value in sorted(merged.items()) if key in known}
     with open(index_path, "w") as handle:
@@ -273,4 +204,4 @@ if __name__ == "__main__":
     elif len(sys.argv) == 4 and sys.argv[1] == "index":
         index(sys.argv[2], sys.argv[3])
     else:
-        sys.exit("usage: proof.py run <recipe.yml> <out-dir> | proof.py index <results-dir> <index.json>")
+        sys.exit("usage: proof.py run <recipe.yml> <out-dir> | proof.py index <results-dir> <proofs-dir>")

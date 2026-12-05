@@ -1,0 +1,5 @@
+id: curl-debian-trixie
+title: curl on Debian 13 (trixie)
+kind: tls-client
+image: docker.io/library/buildpack-deps:trixie-curl
+command: curl -sk --max-time 20 https://capture:8443/

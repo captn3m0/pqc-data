@@ -1,0 +1,4 @@
+id: aws-https
+title: aws.amazon.com TLS key agreement and certificates
+kind: tls-server
+target: aws.amazon.com:443

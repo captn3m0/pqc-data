@@ -1,0 +1,5 @@
+id: git-alpine
+title: git over HTTPS in the alpine/git image
+kind: tls-client
+image: docker.io/alpine/git:latest
+command: GIT_SSL_NO_VERIFY=1 git ls-remote https://capture:8443/x.git
