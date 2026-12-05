@@ -1,0 +1,5 @@
+id: python-3-slim
+title: Python 3 urllib in the official slim image
+kind: tls-client
+image: docker.io/library/python:3-slim
+command: python3 -c 'import ssl,urllib.request as u; u.urlopen("https://capture:8443/", context=ssl._create_unverified_context(), timeout=20)'

@@ -1,0 +1,4 @@
+id: npm-registry-https
+title: registry.npmjs.org TLS key agreement and certificates
+kind: tls-server
+target: registry.npmjs.org:443

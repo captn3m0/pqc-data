@@ -1,0 +1,606 @@
+{
+ "cloudflare-api-https": {
+  "id": "cloudflare-api-https",
+  "title": "api.cloudflare.com TLS key agreement and certificates",
+  "kind": "tls-server",
+  "target": "api.cloudflare.com:443",
+  "command": "python3 runner/proof.py run recipes/cloudflare-api-https.yml",
+  "checked": "2026-12-05T16:30:25Z",
+  "summary": [
+   [
+    "TLS 1.3 accepted",
+    "yes"
+   ],
+   [
+    "Post-quantum groups accepted",
+    "X25519MLKEM768"
+   ],
+   [
+    "Chosen when hybrid and classical are both offered",
+    "X25519MLKEM768"
+   ],
+   [
+    "Accepts a classical-only client",
+    "yes (x25519)"
+   ],
+   [
+    "Leaf certificate",
+    "key id-ecPublicKey P-256; signed with ecdsa-with-SHA256"
+   ],
+   [
+    "Chain certificate 1",
+    "key id-ecPublicKey P-256; signed with ecdsa-with-SHA384"
+   ],
+   [
+    "Chain certificate 2",
+    "key id-ecPublicKey P-384; signed with sha256WithRSAEncryption"
+   ]
+  ],
+  "raw": "offer X25519MLKEM768 only -> X25519MLKEM768\noffer SecP256r1MLKEM768 only -> alert: handshake_failure\noffer SecP384r1MLKEM1024 only -> alert: handshake_failure\noffer MLKEM768 only -> alert: handshake_failure\noffer MLKEM1024 only -> alert: handshake_failure\noffer X25519MLKEM768, x25519, secp256r1, secp384r1 -> X25519MLKEM768\noffer x25519, secp256r1, secp384r1 only -> x25519\ncertificate 0: CN=api.cloudflare.com | key id-ecPublicKey P-256 | signature ecdsa-with-SHA256\ncertificate 1: CN=WE1,O=Google Trust Services,C=US | key id-ecPublicKey P-256 | signature ecdsa-with-SHA384\ncertificate 2: CN=GTS Root R4,O=Google Trust Services LLC,C=US | key id-ecPublicKey P-384 | signature sha256WithRSAEncryption",
+  "status": "ok",
+  "changed": "2026-12-05T16:30:25Z"
+ },
+ "cloudflare-https": {
+  "id": "cloudflare-https",
+  "title": "www.cloudflare.com TLS key agreement and certificates",
+  "kind": "tls-server",
+  "target": "www.cloudflare.com:443",
+  "command": "python3 runner/proof.py run recipes/cloudflare-https.yml",
+  "checked": "2026-12-05T16:30:22Z",
+  "summary": [
+   [
+    "TLS 1.3 accepted",
+    "yes"
+   ],
+   [
+    "Post-quantum groups accepted",
+    "X25519MLKEM768"
+   ],
+   [
+    "Chosen when hybrid and classical are both offered",
+    "X25519MLKEM768"
+   ],
+   [
+    "Accepts a classical-only client",
+    "yes (x25519)"
+   ],
+   [
+    "Leaf certificate",
+    "key id-ecPublicKey P-256; signed with ecdsa-with-SHA256"
+   ],
+   [
+    "Chain certificate 1",
+    "key id-ecPublicKey P-256; signed with ecdsa-with-SHA384"
+   ],
+   [
+    "Chain certificate 2",
+    "key id-ecPublicKey P-384; signed with sha256WithRSAEncryption"
+   ]
+  ],
+  "raw": "offer X25519MLKEM768 only -> X25519MLKEM768\noffer SecP256r1MLKEM768 only -> alert: handshake_failure\noffer SecP384r1MLKEM1024 only -> alert: handshake_failure\noffer MLKEM768 only -> alert: handshake_failure\noffer MLKEM1024 only -> alert: handshake_failure\noffer X25519MLKEM768, x25519, secp256r1, secp384r1 -> X25519MLKEM768\noffer x25519, secp256r1, secp384r1 only -> x25519\ncertificate 0: CN=www.cloudflare.com | key id-ecPublicKey P-256 | signature ecdsa-with-SHA256\ncertificate 1: CN=WE1,O=Google Trust Services,C=US | key id-ecPublicKey P-256 | signature ecdsa-with-SHA384\ncertificate 2: CN=GTS Root R4,O=Google Trust Services LLC,C=US | key id-ecPublicKey P-384 | signature sha256WithRSAEncryption",
+  "status": "ok",
+  "changed": "2026-12-05T16:30:22Z"
+ },
+ "cloudflare-pq-test": {
+  "id": "cloudflare-pq-test",
+  "title": "pq.cloudflareresearch.com TLS key agreement and certificates",
+  "kind": "tls-server",
+  "target": "pq.cloudflareresearch.com:443",
+  "command": "python3 runner/proof.py run recipes/cloudflare-pq-test.yml",
+  "checked": "2026-12-05T16:30:26Z",
+  "summary": [
+   [
+    "TLS 1.3 accepted",
+    "yes"
+   ],
+   [
+    "Post-quantum groups accepted",
+    "X25519MLKEM768"
+   ],
+   [
+    "Chosen when hybrid and classical are both offered",
+    "X25519MLKEM768"
+   ],
+   [
+    "Accepts a classical-only client",
+    "yes (x25519)"
+   ],
+   [
+    "Leaf certificate",
+    "key id-ecPublicKey P-256; signed with ecdsa-with-SHA256"
+   ],
+   [
+    "Chain certificate 1",
+    "key id-ecPublicKey P-256; signed with ecdsa-with-SHA384"
+   ],
+   [
+    "Chain certificate 2",
+    "key id-ecPublicKey P-384; signed with sha256WithRSAEncryption"
+   ]
+  ],
+  "raw": "offer X25519MLKEM768 only -> X25519MLKEM768\noffer SecP256r1MLKEM768 only -> alert: handshake_failure\noffer SecP384r1MLKEM1024 only -> alert: handshake_failure\noffer MLKEM768 only -> alert: handshake_failure\noffer MLKEM1024 only -> alert: handshake_failure\noffer X25519MLKEM768, x25519, secp256r1, secp384r1 -> X25519MLKEM768\noffer x25519, secp256r1, secp384r1 only -> x25519\ncertificate 0: CN=pq.cloudflareresearch.com | key id-ecPublicKey P-256 | signature ecdsa-with-SHA256\ncertificate 1: CN=WE1,O=Google Trust Services,C=US | key id-ecPublicKey P-256 | signature ecdsa-with-SHA384\ncertificate 2: CN=GTS Root R4,O=Google Trust Services LLC,C=US | key id-ecPublicKey P-384 | signature sha256WithRSAEncryption",
+  "status": "ok",
+  "changed": "2026-12-05T16:30:26Z"
+ },
+ "curl-latest": {
+  "id": "curl-latest",
+  "title": "curl in the curlimages/curl image",
+  "kind": "tls-client",
+  "target": "docker.io/curlimages/curl:latest",
+  "command": "docker.io/curlimages/curl:latest: curl -sk --max-time 20 https://capture:8443/",
+  "checked": "2026-12-05T14:06:41Z",
+  "summary": [
+   [
+    "Image",
+    "docker.io/curlimages/curl@sha256:3b8fde20978e330b401837f24b871ebe2c8d14ff7f07b87990bcd832588a1a75"
+   ],
+   [
+    "Post-quantum key share sent",
+    "X25519MLKEM768"
+   ],
+   [
+    "Post-quantum groups offered",
+    "X25519MLKEM768"
+   ],
+   [
+    "All groups offered",
+    "X25519MLKEM768, x25519, secp256r1, x448, secp384r1, secp521r1, ffdhe2048, ffdhe3072"
+   ],
+   [
+    "Key shares sent",
+    "X25519MLKEM768, x25519"
+   ],
+   [
+    "Signature algorithms accepted",
+    "mldsa65, mldsa87, mldsa44, ecdsa_secp256r1_sha256, ecdsa_secp384r1_sha384, ecdsa_secp521r1_sha512, ed25519, ed448, 0x081a, 0x081b, 0x081c, rsa_pss_pss_sha256, rsa_pss_pss_sha384, rsa_pss_pss_sha512, rsa_pss_rsae_sha256, rsa_pss_rsae_sha384, rsa_pss_rsae_sha512, rsa_pkcs1_sha256, rsa_pkcs1_sha384, rsa_pkcs1_sha512, 0x0303, 0x0301, 0x0302, 0x0402, 0x0502, 0x0602"
+   ]
+  ],
+  "raw": "{\n \"versions\": [\n  \"TLS 1.3\",\n  \"TLS 1.2\"\n ],\n \"groups\": [\n  \"X25519MLKEM768\",\n  \"x25519\",\n  \"secp256r1\",\n  \"x448\",\n  \"secp384r1\",\n  \"secp521r1\",\n  \"ffdhe2048\",\n  \"ffdhe3072\"\n ],\n \"key_shares\": [\n  \"X25519MLKEM768\",\n  \"x25519\"\n ],\n \"signatures\": [\n  \"mldsa65\",\n  \"mldsa87\",\n  \"mldsa44\",\n  \"ecdsa_secp256r1_sha256\",\n  \"ecdsa_secp384r1_sha384\",\n  \"ecdsa_secp521r1_sha512\",\n  \"ed25519\",\n  \"ed448\",\n  \"0x081a\",\n  \"0x081b\",\n  \"0x081c\",\n  \"rsa_pss_pss_sha256\",\n  \"rsa_pss_pss_sha384\",\n  \"rsa_pss_pss_sha512\",\n  \"rsa_pss_rsae_sha256\",\n  \"rsa_pss_rsae_sha384\",\n  \"rsa_pss_rsae_sha512\",\n  \"rsa_pkcs1_sha256\",\n  \"rsa_pkcs1_sha384\",\n  \"rsa_pkcs1_sha512\",\n  \"0x0303\",\n  \"0x0301\",\n  \"0x0302\",\n  \"0x0402\",\n  \"0x0502\",\n  \"0x0602\"\n ],\n \"pq_groups\": [\n  \"X25519MLKEM768\"\n ],\n \"pq_key_shares\": [\n  \"X25519MLKEM768\"\n ]\n}",
+  "status": "ok",
+  "changed": "2026-12-05T14:06:41Z"
+ },
+ "ghcr-https": {
+  "id": "ghcr-https",
+  "title": "ghcr.io TLS key agreement and certificates",
+  "kind": "tls-server",
+  "target": "ghcr.io:443",
+  "command": "python3 runner/proof.py run recipes/ghcr-https.yml",
+  "checked": "2026-12-05T16:30:24Z",
+  "summary": [
+   [
+    "TLS 1.3 accepted",
+    "yes"
+   ],
+   [
+    "Post-quantum groups accepted",
+    "none"
+   ],
+   [
+    "Chosen when hybrid and classical are both offered",
+    "x25519"
+   ],
+   [
+    "Accepts a classical-only client",
+    "yes (x25519)"
+   ],
+   [
+    "Leaf certificate",
+    "key rsaEncryption 4096 bit; signed with sha256WithRSAEncryption"
+   ],
+   [
+    "Chain certificate 1",
+    "key rsaEncryption 3072 bit; signed with sha384WithRSAEncryption"
+   ],
+   [
+    "Chain certificate 2",
+    "key rsaEncryption 4096 bit; signed with sha384WithRSAEncryption"
+   ]
+  ],
+  "raw": "offer X25519MLKEM768 only -> alert: handshake_failure\noffer SecP256r1MLKEM768 only -> alert: handshake_failure\noffer SecP384r1MLKEM1024 only -> alert: handshake_failure\noffer MLKEM768 only -> alert: handshake_failure\noffer MLKEM1024 only -> alert: handshake_failure\noffer X25519MLKEM768, x25519, secp256r1, secp384r1 -> x25519\noffer x25519, secp256r1, secp384r1 only -> x25519\ncertificate 0: CN=*.ghcr.io | key rsaEncryption 4096 bit | signature sha256WithRSAEncryption\ncertificate 1: CN=Sectigo Public Server Authentication CA DV R36,O=Sectigo Limited,C=GB | key rsaEncryption 3072 bit | signature sha384WithRSAEncryption\ncertificate 2: CN=Sectigo Public Server Authentication Root R46,O=Sectigo Limited,C=GB | key rsaEncryption 4096 bit | signature sha384WithRSAEncryption",
+  "status": "ok",
+  "changed": "2026-12-05T16:30:24Z"
+ },
+ "github-api-https": {
+  "id": "github-api-https",
+  "title": "api.github.com TLS key agreement and certificates",
+  "kind": "tls-server",
+  "target": "api.github.com:443",
+  "command": "python3 runner/proof.py run recipes/github-api-https.yml",
+  "checked": "2026-12-05T16:30:23Z",
+  "summary": [
+   [
+    "TLS 1.3 accepted",
+    "yes"
+   ],
+   [
+    "Post-quantum groups accepted",
+    "none"
+   ],
+   [
+    "Chosen when hybrid and classical are both offered",
+    "x25519"
+   ],
+   [
+    "Accepts a classical-only client",
+    "yes (x25519)"
+   ],
+   [
+    "Leaf certificate",
+    "key id-ecPublicKey P-256; signed with ecdsa-with-SHA256"
+   ],
+   [
+    "Chain certificate 1",
+    "key id-ecPublicKey P-256; signed with ecdsa-with-SHA384"
+   ],
+   [
+    "Chain certificate 2",
+    "key id-ecPublicKey P-384; signed with ecdsa-with-SHA384"
+   ]
+  ],
+  "raw": "offer X25519MLKEM768 only -> alert: handshake_failure\noffer SecP256r1MLKEM768 only -> alert: handshake_failure\noffer SecP384r1MLKEM1024 only -> alert: handshake_failure\noffer MLKEM768 only -> alert: handshake_failure\noffer MLKEM1024 only -> alert: handshake_failure\noffer X25519MLKEM768, x25519, secp256r1, secp384r1 -> x25519\noffer x25519, secp256r1, secp384r1 only -> x25519\ncertificate 0: CN=*.github.com | key id-ecPublicKey P-256 | signature ecdsa-with-SHA256\ncertificate 1: CN=Sectigo Public Server Authentication CA DV E36,O=Sectigo Limited,C=GB | key id-ecPublicKey P-256 | signature ecdsa-with-SHA384\ncertificate 2: CN=Sectigo Public Server Authentication Root E46,O=Sectigo Limited,C=GB | key id-ecPublicKey P-384 | signature ecdsa-with-SHA384",
+  "status": "ok",
+  "changed": "2026-12-05T16:30:23Z"
+ },
+ "github-https": {
+  "id": "github-https",
+  "title": "github.com TLS key agreement and certificates",
+  "kind": "tls-server",
+  "target": "github.com:443",
+  "command": "python3 runner/proof.py run recipes/github-https.yml",
+  "checked": "2026-12-05T16:30:21Z",
+  "summary": [
+   [
+    "TLS 1.3 accepted",
+    "yes"
+   ],
+   [
+    "Post-quantum groups accepted",
+    "none"
+   ],
+   [
+    "Chosen when hybrid and classical are both offered",
+    "x25519"
+   ],
+   [
+    "Accepts a classical-only client",
+    "yes (x25519)"
+   ],
+   [
+    "Leaf certificate",
+    "key id-ecPublicKey P-256; signed with ecdsa-with-SHA256"
+   ],
+   [
+    "Chain certificate 1",
+    "key id-ecPublicKey P-256; signed with ecdsa-with-SHA384"
+   ],
+   [
+    "Chain certificate 2",
+    "key id-ecPublicKey P-384; signed with ecdsa-with-SHA384"
+   ]
+  ],
+  "raw": "offer X25519MLKEM768 only -> alert: handshake_failure\noffer SecP256r1MLKEM768 only -> alert: handshake_failure\noffer SecP384r1MLKEM1024 only -> alert: handshake_failure\noffer MLKEM768 only -> alert: handshake_failure\noffer MLKEM1024 only -> alert: handshake_failure\noffer X25519MLKEM768, x25519, secp256r1, secp384r1 -> x25519\noffer x25519, secp256r1, secp384r1 only -> x25519\ncertificate 0: CN=github.com | key id-ecPublicKey P-256 | signature ecdsa-with-SHA256\ncertificate 1: CN=Sectigo Public Server Authentication CA DV E36,O=Sectigo Limited,C=GB | key id-ecPublicKey P-256 | signature ecdsa-with-SHA384\ncertificate 2: CN=Sectigo Public Server Authentication Root E46,O=Sectigo Limited,C=GB | key id-ecPublicKey P-384 | signature ecdsa-with-SHA384",
+  "status": "ok",
+  "changed": "2026-12-05T16:30:21Z"
+ },
+ "github-ssh": {
+  "id": "github-ssh",
+  "title": "github.com SSH algorithms",
+  "kind": "ssh-server",
+  "target": "github.com:22",
+  "command": "python3 runner/proof.py run recipes/github-ssh.yml",
+  "checked": "2026-12-05T14:06:20Z",
+  "summary": [
+   [
+    "Post-quantum key exchange offered",
+    "mlkem768x25519-sha256, sntrup761x25519-sha512, sntrup761x25519-sha512@openssh.com"
+   ],
+   [
+    "Post-quantum host key types offered",
+    "none"
+   ],
+   [
+    "Classical key exchange offered",
+    "curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256, ecdh-sha2-nistp384, ecdh-sha2-nistp521, diffie-hellman-group-exchange-sha256"
+   ],
+   [
+    "Host key algorithms",
+    "ssh-ed25519, ecdsa-sha2-nistp256, rsa-sha2-512, rsa-sha2-256, ssh-rsa"
+   ]
+  ],
+  "raw": "banner: SSH-2.0-91c8027f\nkex_algorithms: mlkem768x25519-sha256,sntrup761x25519-sha512,sntrup761x25519-sha512@openssh.com,curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group-exchange-sha256\nserver_host_key_algorithms: ssh-ed25519,ecdsa-sha2-nistp256,rsa-sha2-512,rsa-sha2-256,ssh-rsa",
+  "status": "ok",
+  "changed": "2026-12-05T14:06:20Z"
+ },
+ "golang-latest": {
+  "id": "golang-latest",
+  "title": "Go crypto/tls in the official golang image",
+  "kind": "tls-client",
+  "target": "docker.io/library/golang:latest",
+  "command": "docker.io/library/golang:latest: printf 'package main\\nimport (\"crypto/tls\";\"net/http\";\"time\")\\nfunc main(){c:=&http.Client{Timeout:20*time.Second,Transport:&http.Transport{TLSClientConfig:&tls.Config{InsecureSkipVerify:true}}};c.Get(\"https://capture:8443/\")}\\n' > /tmp/m.go && go run /tmp/m.go",
+  "checked": "2026-12-05T14:08:38Z",
+  "summary": [
+   [
+    "Image",
+    "docker.io/library/golang@sha256:6c84d962396dfb090cedb41e7ec9e9f979888641bb159a317a2bcb11c4f99bd5"
+   ],
+   [
+    "Post-quantum key share sent",
+    "X25519MLKEM768"
+   ],
+   [
+    "Post-quantum groups offered",
+    "X25519MLKEM768, SecP256r1MLKEM768, SecP384r1MLKEM1024"
+   ],
+   [
+    "All groups offered",
+    "X25519MLKEM768, SecP256r1MLKEM768, SecP384r1MLKEM1024, x25519, secp256r1, secp384r1, secp521r1"
+   ],
+   [
+    "Key shares sent",
+    "X25519MLKEM768, x25519"
+   ],
+   [
+    "Signature algorithms accepted",
+    "mldsa44, mldsa65, mldsa87, rsa_pss_rsae_sha256, ecdsa_secp256r1_sha256, ed25519, rsa_pss_rsae_sha384, rsa_pss_rsae_sha512, rsa_pkcs1_sha256, rsa_pkcs1_sha384, rsa_pkcs1_sha512, ecdsa_secp384r1_sha384, ecdsa_secp521r1_sha512"
+   ]
+  ],
+  "raw": "{\n \"versions\": [\n  \"TLS 1.3\",\n  \"TLS 1.2\"\n ],\n \"groups\": [\n  \"X25519MLKEM768\",\n  \"SecP256r1MLKEM768\",\n  \"SecP384r1MLKEM1024\",\n  \"x25519\",\n  \"secp256r1\",\n  \"secp384r1\",\n  \"secp521r1\"\n ],\n \"key_shares\": [\n  \"X25519MLKEM768\",\n  \"x25519\"\n ],\n \"signatures\": [\n  \"mldsa44\",\n  \"mldsa65\",\n  \"mldsa87\",\n  \"rsa_pss_rsae_sha256\",\n  \"ecdsa_secp256r1_sha256\",\n  \"ed25519\",\n  \"rsa_pss_rsae_sha384\",\n  \"rsa_pss_rsae_sha512\",\n  \"rsa_pkcs1_sha256\",\n  \"rsa_pkcs1_sha384\",\n  \"rsa_pkcs1_sha512\",\n  \"ecdsa_secp384r1_sha384\",\n  \"ecdsa_secp521r1_sha512\"\n ],\n \"pq_groups\": [\n  \"X25519MLKEM768\",\n  \"SecP256r1MLKEM768\",\n  \"SecP384r1MLKEM1024\"\n ],\n \"pq_key_shares\": [\n  \"X25519MLKEM768\"\n ]\n}",
+  "status": "ok",
+  "changed": "2026-12-05T14:08:38Z"
+ },
+ "node-lts-slim": {
+  "id": "node-lts-slim",
+  "title": "Node.js LTS https module in the official slim image",
+  "kind": "tls-client",
+  "target": "docker.io/library/node:lts-slim",
+  "command": "docker.io/library/node:lts-slim: node -e 'require(\"https\").get({host:\"capture\",port:8443,rejectUnauthorized:false},()=>{}).on(\"error\",()=>{})'",
+  "checked": "2026-12-05T14:08:21Z",
+  "summary": [
+   [
+    "Image",
+    "docker.io/library/node@sha256:0266f6c9d930c7e62881a56f737231ea23fc02b0e96703da0784a09032f71389"
+   ],
+   [
+    "Post-quantum key share sent",
+    "X25519MLKEM768"
+   ],
+   [
+    "Post-quantum groups offered",
+    "X25519MLKEM768"
+   ],
+   [
+    "All groups offered",
+    "X25519MLKEM768, x25519, secp256r1, x448, secp384r1, secp521r1, ffdhe2048, ffdhe3072"
+   ],
+   [
+    "Key shares sent",
+    "X25519MLKEM768, x25519"
+   ],
+   [
+    "Signature algorithms accepted",
+    "mldsa65, mldsa87, mldsa44, ecdsa_secp256r1_sha256, ecdsa_secp384r1_sha384, ecdsa_secp521r1_sha512, ed25519, ed448, 0x081a, 0x081b, 0x081c, rsa_pss_pss_sha256, rsa_pss_pss_sha384, rsa_pss_pss_sha512, rsa_pss_rsae_sha256, rsa_pss_rsae_sha384, rsa_pss_rsae_sha512, rsa_pkcs1_sha256, rsa_pkcs1_sha384, rsa_pkcs1_sha512, 0x0303, 0x0301, 0x0302, 0x0402, 0x0502, 0x0602"
+   ]
+  ],
+  "raw": "{\n \"versions\": [\n  \"TLS 1.3\",\n  \"TLS 1.2\"\n ],\n \"groups\": [\n  \"X25519MLKEM768\",\n  \"x25519\",\n  \"secp256r1\",\n  \"x448\",\n  \"secp384r1\",\n  \"secp521r1\",\n  \"ffdhe2048\",\n  \"ffdhe3072\"\n ],\n \"key_shares\": [\n  \"X25519MLKEM768\",\n  \"x25519\"\n ],\n \"signatures\": [\n  \"mldsa65\",\n  \"mldsa87\",\n  \"mldsa44\",\n  \"ecdsa_secp256r1_sha256\",\n  \"ecdsa_secp384r1_sha384\",\n  \"ecdsa_secp521r1_sha512\",\n  \"ed25519\",\n  \"ed448\",\n  \"0x081a\",\n  \"0x081b\",\n  \"0x081c\",\n  \"rsa_pss_pss_sha256\",\n  \"rsa_pss_pss_sha384\",\n  \"rsa_pss_pss_sha512\",\n  \"rsa_pss_rsae_sha256\",\n  \"rsa_pss_rsae_sha384\",\n  \"rsa_pss_rsae_sha512\",\n  \"rsa_pkcs1_sha256\",\n  \"rsa_pkcs1_sha384\",\n  \"rsa_pkcs1_sha512\",\n  \"0x0303\",\n  \"0x0301\",\n  \"0x0302\",\n  \"0x0402\",\n  \"0x0502\",\n  \"0x0602\"\n ],\n \"pq_groups\": [\n  \"X25519MLKEM768\"\n ],\n \"pq_key_shares\": [\n  \"X25519MLKEM768\"\n ]\n}",
+  "status": "ok",
+  "changed": "2026-12-05T14:08:21Z"
+ },
+ "npm-registry-https": {
+  "id": "npm-registry-https",
+  "title": "registry.npmjs.org TLS key agreement and certificates",
+  "kind": "tls-server",
+  "target": "registry.npmjs.org:443",
+  "command": "python3 runner/proof.py run recipes/npm-registry-https.yml",
+  "checked": "2026-12-05T16:30:20Z",
+  "summary": [
+   [
+    "TLS 1.3 accepted",
+    "no (protocol_version alert)"
+   ],
+   [
+    "Post-quantum groups accepted",
+    "none; the hybrid groups are defined for TLS 1.3 only"
+   ],
+   [
+    "Leaf certificate",
+    "key id-ecPublicKey P-256; signed with ecdsa-with-SHA256"
+   ],
+   [
+    "Chain certificate 1",
+    "key id-ecPublicKey P-256; signed with ecdsa-with-SHA384"
+   ],
+   [
+    "Chain certificate 2",
+    "key id-ecPublicKey P-384; signed with sha256WithRSAEncryption"
+   ]
+  ],
+  "raw": "offer X25519MLKEM768 only -> alert: protocol_version\noffer SecP256r1MLKEM768 only -> alert: protocol_version\noffer SecP384r1MLKEM1024 only -> alert: protocol_version\noffer MLKEM768 only -> alert: protocol_version\noffer MLKEM1024 only -> alert: protocol_version\noffer X25519MLKEM768, x25519, secp256r1, secp384r1 -> alert: protocol_version\noffer x25519, secp256r1, secp384r1 only -> alert: protocol_version\ncertificate 0: CN=npmjs.org | key id-ecPublicKey P-256 | signature ecdsa-with-SHA256\ncertificate 1: CN=WE1,O=Google Trust Services,C=US | key id-ecPublicKey P-256 | signature ecdsa-with-SHA384\ncertificate 2: CN=GTS Root R4,O=Google Trust Services LLC,C=US | key id-ecPublicKey P-384 | signature sha256WithRSAEncryption",
+  "status": "ok",
+  "changed": "2026-12-05T16:30:20Z"
+ },
+ "one-one-one-one-doh": {
+  "id": "one-one-one-one-doh",
+  "title": "cloudflare-dns.com (DNS over HTTPS) TLS key agreement and certificates",
+  "kind": "tls-server",
+  "target": "cloudflare-dns.com:443",
+  "command": "python3 runner/proof.py run recipes/one-one-one-one-doh.yml",
+  "checked": "2026-12-05T16:30:28Z",
+  "summary": [
+   [
+    "TLS 1.3 accepted",
+    "yes"
+   ],
+   [
+    "Post-quantum groups accepted",
+    "X25519MLKEM768"
+   ],
+   [
+    "Chosen when hybrid and classical are both offered",
+    "X25519MLKEM768"
+   ],
+   [
+    "Accepts a classical-only client",
+    "yes (x25519)"
+   ],
+   [
+    "Leaf certificate",
+    "key id-ecPublicKey P-256; signed with ecdsa-with-SHA384"
+   ],
+   [
+    "Chain certificate 1",
+    "key id-ecPublicKey P-384; signed with ecdsa-with-SHA384"
+   ]
+  ],
+  "raw": "offer X25519MLKEM768 only -> X25519MLKEM768\noffer SecP256r1MLKEM768 only -> alert: handshake_failure\noffer SecP384r1MLKEM1024 only -> alert: handshake_failure\noffer MLKEM768 only -> alert: handshake_failure\noffer MLKEM1024 only -> alert: handshake_failure\noffer X25519MLKEM768, x25519, secp256r1, secp384r1 -> X25519MLKEM768\noffer x25519, secp256r1, secp384r1 only -> x25519\ncertificate 0: CN=cloudflare-dns.com,O=Cloudflare\\, Inc.,L=San Francisco,ST=California,C=US | key id-ecPublicKey P-256 | signature ecdsa-with-SHA384\ncertificate 1: CN=SSL.com SSL Intermediate CA ECC R2,O=SSL Corp,L=Houston,ST=Texas,C=US | key id-ecPublicKey P-384 | signature ecdsa-with-SHA384",
+  "status": "ok",
+  "changed": "2026-12-05T16:30:28Z"
+ },
+ "php-8.3-cli": {
+  "id": "php-8.3-cli",
+  "title": "PHP 8.3 streams in the official Debian-based image",
+  "kind": "tls-client",
+  "target": "docker.io/library/php:8.3-cli",
+  "command": "docker.io/library/php:8.3-cli: php -r '@file_get_contents(\"https://capture:8443/\", false, stream_context_create([\"ssl\"=>[\"verify_peer\"=>false,\"verify_peer_name\"=>false]]));'",
+  "checked": "2026-12-05T14:07:33Z",
+  "summary": [
+   [
+    "Image",
+    "docker.io/library/php@sha256:a59cecda6bd7ba9b117d3f1047963fdd6e04f8a87012401831ef3caf44324f9a"
+   ],
+   [
+    "Post-quantum key share sent",
+    "X25519MLKEM768"
+   ],
+   [
+    "Post-quantum groups offered",
+    "X25519MLKEM768"
+   ],
+   [
+    "All groups offered",
+    "X25519MLKEM768, x25519, secp256r1, x448, secp384r1, secp521r1, ffdhe2048, ffdhe3072"
+   ],
+   [
+    "Key shares sent",
+    "X25519MLKEM768, x25519"
+   ],
+   [
+    "Signature algorithms accepted",
+    "mldsa65, mldsa87, mldsa44, ecdsa_secp256r1_sha256, ecdsa_secp384r1_sha384, ecdsa_secp521r1_sha512, ed25519, ed448, 0x081a, 0x081b, 0x081c, rsa_pss_pss_sha256, rsa_pss_pss_sha384, rsa_pss_pss_sha512, rsa_pss_rsae_sha256, rsa_pss_rsae_sha384, rsa_pss_rsae_sha512, rsa_pkcs1_sha256, rsa_pkcs1_sha384, rsa_pkcs1_sha512, 0x0303, 0x0301, 0x0302, 0x0402, 0x0502, 0x0602"
+   ]
+  ],
+  "raw": "{\n \"versions\": [\n  \"TLS 1.3\",\n  \"TLS 1.2\"\n ],\n \"groups\": [\n  \"X25519MLKEM768\",\n  \"x25519\",\n  \"secp256r1\",\n  \"x448\",\n  \"secp384r1\",\n  \"secp521r1\",\n  \"ffdhe2048\",\n  \"ffdhe3072\"\n ],\n \"key_shares\": [\n  \"X25519MLKEM768\",\n  \"x25519\"\n ],\n \"signatures\": [\n  \"mldsa65\",\n  \"mldsa87\",\n  \"mldsa44\",\n  \"ecdsa_secp256r1_sha256\",\n  \"ecdsa_secp384r1_sha384\",\n  \"ecdsa_secp521r1_sha512\",\n  \"ed25519\",\n  \"ed448\",\n  \"0x081a\",\n  \"0x081b\",\n  \"0x081c\",\n  \"rsa_pss_pss_sha256\",\n  \"rsa_pss_pss_sha384\",\n  \"rsa_pss_pss_sha512\",\n  \"rsa_pss_rsae_sha256\",\n  \"rsa_pss_rsae_sha384\",\n  \"rsa_pss_rsae_sha512\",\n  \"rsa_pkcs1_sha256\",\n  \"rsa_pkcs1_sha384\",\n  \"rsa_pkcs1_sha512\",\n  \"0x0303\",\n  \"0x0301\",\n  \"0x0302\",\n  \"0x0402\",\n  \"0x0502\",\n  \"0x0602\"\n ],\n \"pq_groups\": [\n  \"X25519MLKEM768\"\n ],\n \"pq_key_shares\": [\n  \"X25519MLKEM768\"\n ]\n}",
+  "status": "ok",
+  "changed": "2026-12-05T14:07:33Z"
+ },
+ "php-8.4-alpine": {
+  "id": "php-8.4-alpine",
+  "title": "PHP 8.4 streams in the official Alpine-based image",
+  "kind": "tls-client",
+  "target": "docker.io/library/php:8.4-cli-alpine",
+  "command": "docker.io/library/php:8.4-cli-alpine: php -r '@file_get_contents(\"https://capture:8443/\", false, stream_context_create([\"ssl\"=>[\"verify_peer\"=>false,\"verify_peer_name\"=>false]]));'",
+  "checked": "2026-12-05T14:10:02Z",
+  "summary": [
+   [
+    "Image",
+    "docker.io/library/php@sha256:a8edd9279884e1ed1465f5f8b0a73294557fad5717ee8c69537fd4a0b542b158"
+   ],
+   [
+    "Post-quantum key share sent",
+    "X25519MLKEM768"
+   ],
+   [
+    "Post-quantum groups offered",
+    "X25519MLKEM768"
+   ],
+   [
+    "All groups offered",
+    "X25519MLKEM768, x25519, secp256r1, x448, secp384r1, secp521r1, ffdhe2048, ffdhe3072"
+   ],
+   [
+    "Key shares sent",
+    "X25519MLKEM768, x25519"
+   ],
+   [
+    "Signature algorithms accepted",
+    "mldsa65, mldsa87, mldsa44, ecdsa_secp256r1_sha256, ecdsa_secp384r1_sha384, ecdsa_secp521r1_sha512, ed25519, ed448, 0x081a, 0x081b, 0x081c, rsa_pss_pss_sha256, rsa_pss_pss_sha384, rsa_pss_pss_sha512, rsa_pss_rsae_sha256, rsa_pss_rsae_sha384, rsa_pss_rsae_sha512, rsa_pkcs1_sha256, rsa_pkcs1_sha384, rsa_pkcs1_sha512, 0x0303, 0x0301, 0x0302, 0x0402, 0x0502, 0x0602"
+   ]
+  ],
+  "raw": "{\n \"versions\": [\n  \"TLS 1.3\",\n  \"TLS 1.2\"\n ],\n \"groups\": [\n  \"X25519MLKEM768\",\n  \"x25519\",\n  \"secp256r1\",\n  \"x448\",\n  \"secp384r1\",\n  \"secp521r1\",\n  \"ffdhe2048\",\n  \"ffdhe3072\"\n ],\n \"key_shares\": [\n  \"X25519MLKEM768\",\n  \"x25519\"\n ],\n \"signatures\": [\n  \"mldsa65\",\n  \"mldsa87\",\n  \"mldsa44\",\n  \"ecdsa_secp256r1_sha256\",\n  \"ecdsa_secp384r1_sha384\",\n  \"ecdsa_secp521r1_sha512\",\n  \"ed25519\",\n  \"ed448\",\n  \"0x081a\",\n  \"0x081b\",\n  \"0x081c\",\n  \"rsa_pss_pss_sha256\",\n  \"rsa_pss_pss_sha384\",\n  \"rsa_pss_pss_sha512\",\n  \"rsa_pss_rsae_sha256\",\n  \"rsa_pss_rsae_sha384\",\n  \"rsa_pss_rsae_sha512\",\n  \"rsa_pkcs1_sha256\",\n  \"rsa_pkcs1_sha384\",\n  \"rsa_pkcs1_sha512\",\n  \"0x0303\",\n  \"0x0301\",\n  \"0x0302\",\n  \"0x0402\",\n  \"0x0502\",\n  \"0x0602\"\n ],\n \"pq_groups\": [\n  \"X25519MLKEM768\"\n ],\n \"pq_key_shares\": [\n  \"X25519MLKEM768\"\n ]\n}",
+  "status": "ok",
+  "changed": "2026-12-05T14:10:02Z"
+ },
+ "php-8.4-cli": {
+  "id": "php-8.4-cli",
+  "title": "PHP 8.4 streams in the official Debian-based image",
+  "kind": "tls-client",
+  "target": "docker.io/library/php:8.4-cli",
+  "command": "docker.io/library/php:8.4-cli: php -r '@file_get_contents(\"https://capture:8443/\", false, stream_context_create([\"ssl\"=>[\"verify_peer\"=>false,\"verify_peer_name\"=>false]]));'",
+  "checked": "2026-12-05T14:06:47Z",
+  "summary": [
+   [
+    "Image",
+    "docker.io/library/php@sha256:150f2510d8d74a01a9dffa2fcaf1ec59050b9b8d6cf5c29ffa32b668f4fa0f01"
+   ],
+   [
+    "Post-quantum key share sent",
+    "X25519MLKEM768"
+   ],
+   [
+    "Post-quantum groups offered",
+    "X25519MLKEM768"
+   ],
+   [
+    "All groups offered",
+    "X25519MLKEM768, x25519, secp256r1, x448, secp384r1, secp521r1, ffdhe2048, ffdhe3072"
+   ],
+   [
+    "Key shares sent",
+    "X25519MLKEM768, x25519"
+   ],
+   [
+    "Signature algorithms accepted",
+    "mldsa65, mldsa87, mldsa44, ecdsa_secp256r1_sha256, ecdsa_secp384r1_sha384, ecdsa_secp521r1_sha512, ed25519, ed448, 0x081a, 0x081b, 0x081c, rsa_pss_pss_sha256, rsa_pss_pss_sha384, rsa_pss_pss_sha512, rsa_pss_rsae_sha256, rsa_pss_rsae_sha384, rsa_pss_rsae_sha512, rsa_pkcs1_sha256, rsa_pkcs1_sha384, rsa_pkcs1_sha512, 0x0303, 0x0301, 0x0302, 0x0402, 0x0502, 0x0602"
+   ]
+  ],
+  "raw": "{\n \"versions\": [\n  \"TLS 1.3\",\n  \"TLS 1.2\"\n ],\n \"groups\": [\n  \"X25519MLKEM768\",\n  \"x25519\",\n  \"secp256r1\",\n  \"x448\",\n  \"secp384r1\",\n  \"secp521r1\",\n  \"ffdhe2048\",\n  \"ffdhe3072\"\n ],\n \"key_shares\": [\n  \"X25519MLKEM768\",\n  \"x25519\"\n ],\n \"signatures\": [\n  \"mldsa65\",\n  \"mldsa87\",\n  \"mldsa44\",\n  \"ecdsa_secp256r1_sha256\",\n  \"ecdsa_secp384r1_sha384\",\n  \"ecdsa_secp521r1_sha512\",\n  \"ed25519\",\n  \"ed448\",\n  \"0x081a\",\n  \"0x081b\",\n  \"0x081c\",\n  \"rsa_pss_pss_sha256\",\n  \"rsa_pss_pss_sha384\",\n  \"rsa_pss_pss_sha512\",\n  \"rsa_pss_rsae_sha256\",\n  \"rsa_pss_rsae_sha384\",\n  \"rsa_pss_rsae_sha512\",\n  \"rsa_pkcs1_sha256\",\n  \"rsa_pkcs1_sha384\",\n  \"rsa_pkcs1_sha512\",\n  \"0x0303\",\n  \"0x0301\",\n  \"0x0302\",\n  \"0x0402\",\n  \"0x0502\",\n  \"0x0602\"\n ],\n \"pq_groups\": [\n  \"X25519MLKEM768\"\n ],\n \"pq_key_shares\": [\n  \"X25519MLKEM768\"\n ]\n}",
+  "status": "ok",
+  "changed": "2026-12-05T14:06:47Z"
+ },
+ "python-3-slim": {
+  "id": "python-3-slim",
+  "title": "Python 3 urllib in the official slim image",
+  "kind": "tls-client",
+  "target": "docker.io/library/python:3-slim",
+  "command": "docker.io/library/python:3-slim: python3 -c 'import ssl,urllib.request as u; u.urlopen(\"https://capture:8443/\", context=ssl._create_unverified_context(), timeout=20)'",
+  "checked": "2026-12-05T14:08:12Z",
+  "summary": [
+   [
+    "Image",
+    "docker.io/library/python@sha256:08a4c22c92b79ec821a7ad49768480039ee5b7accac3955228e75366e30abc8e"
+   ],
+   [
+    "Post-quantum key share sent",
+    "X25519MLKEM768"
+   ],
+   [
+    "Post-quantum groups offered",
+    "X25519MLKEM768"
+   ],
+   [
+    "All groups offered",
+    "X25519MLKEM768, x25519, secp256r1, x448, secp384r1, secp521r1, ffdhe2048, ffdhe3072"
+   ],
+   [
+    "Key shares sent",
+    "X25519MLKEM768, x25519"
+   ],
+   [
+    "Signature algorithms accepted",
+    "mldsa65, mldsa87, mldsa44, ecdsa_secp256r1_sha256, ecdsa_secp384r1_sha384, ecdsa_secp521r1_sha512, ed25519, ed448, 0x081a, 0x081b, 0x081c, rsa_pss_pss_sha256, rsa_pss_pss_sha384, rsa_pss_pss_sha512, rsa_pss_rsae_sha256, rsa_pss_rsae_sha384, rsa_pss_rsae_sha512, rsa_pkcs1_sha256, rsa_pkcs1_sha384, rsa_pkcs1_sha512, 0x0303, 0x0301, 0x0302, 0x0402, 0x0502, 0x0602"
+   ]
+  ],
+  "raw": "{\n \"versions\": [\n  \"TLS 1.3\",\n  \"TLS 1.2\"\n ],\n \"groups\": [\n  \"X25519MLKEM768\",\n  \"x25519\",\n  \"secp256r1\",\n  \"x448\",\n  \"secp384r1\",\n  \"secp521r1\",\n  \"ffdhe2048\",\n  \"ffdhe3072\"\n ],\n \"key_shares\": [\n  \"X25519MLKEM768\",\n  \"x25519\"\n ],\n \"signatures\": [\n  \"mldsa65\",\n  \"mldsa87\",\n  \"mldsa44\",\n  \"ecdsa_secp256r1_sha256\",\n  \"ecdsa_secp384r1_sha384\",\n  \"ecdsa_secp521r1_sha512\",\n  \"ed25519\",\n  \"ed448\",\n  \"0x081a\",\n  \"0x081b\",\n  \"0x081c\",\n  \"rsa_pss_pss_sha256\",\n  \"rsa_pss_pss_sha384\",\n  \"rsa_pss_pss_sha512\",\n  \"rsa_pss_rsae_sha256\",\n  \"rsa_pss_rsae_sha384\",\n  \"rsa_pss_rsae_sha512\",\n  \"rsa_pkcs1_sha256\",\n  \"rsa_pkcs1_sha384\",\n  \"rsa_pkcs1_sha512\",\n  \"0x0303\",\n  \"0x0301\",\n  \"0x0302\",\n  \"0x0402\",\n  \"0x0502\",\n  \"0x0602\"\n ],\n \"pq_groups\": [\n  \"X25519MLKEM768\"\n ],\n \"pq_key_shares\": [\n  \"X25519MLKEM768\"\n ]\n}",
+  "status": "ok",
+  "changed": "2026-12-05T14:08:12Z"
+ }
+}

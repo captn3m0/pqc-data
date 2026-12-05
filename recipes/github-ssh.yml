@@ -1,0 +1,4 @@
+id: github-ssh
+title: github.com SSH algorithms
+kind: ssh-server
+target: github.com:22

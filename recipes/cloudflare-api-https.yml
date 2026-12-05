@@ -1,0 +1,4 @@
+id: cloudflare-api-https
+title: api.cloudflare.com TLS key agreement and certificates
+kind: tls-server
+target: api.cloudflare.com:443

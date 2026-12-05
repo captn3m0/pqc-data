@@ -1,0 +1,4 @@
+id: github-api-https
+title: api.github.com TLS key agreement and certificates
+kind: tls-server
+target: api.github.com:443

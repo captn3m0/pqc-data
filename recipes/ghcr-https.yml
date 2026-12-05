@@ -1,0 +1,4 @@
+id: ghcr-https
+title: ghcr.io TLS key agreement and certificates
+kind: tls-server
+target: ghcr.io:443

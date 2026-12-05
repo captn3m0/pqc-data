@@ -1,0 +1,5 @@
+id: curl-latest
+title: curl in the curlimages/curl image
+kind: tls-client
+image: docker.io/curlimages/curl:latest
+command: curl -sk --max-time 20 https://capture:8443/

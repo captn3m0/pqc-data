@@ -1,0 +1,5 @@
+id: php-8.4-alpine
+title: PHP 8.4 streams in the official Alpine-based image
+kind: tls-client
+image: docker.io/library/php:8.4-cli-alpine
+command: php -r '@file_get_contents("https://capture:8443/", false, stream_context_create(["ssl"=>["verify_peer"=>false,"verify_peer_name"=>false]]));'

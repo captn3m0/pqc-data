@@ -1,0 +1,5 @@
+id: node-lts-slim
+title: Node.js LTS https module in the official slim image
+kind: tls-client
+image: docker.io/library/node:lts-slim
+command: node -e 'require("https").get({host:"capture",port:8443,rejectUnauthorized:false},()=>{}).on("error",()=>{})'

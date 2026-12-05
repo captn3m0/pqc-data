@@ -1,0 +1,5 @@
+id: golang-latest
+title: Go crypto/tls in the official golang image
+kind: tls-client
+image: docker.io/library/golang:latest
+command: printf 'package main\nimport ("crypto/tls";"net/http";"time")\nfunc main(){c:=&http.Client{Timeout:20*time.Second,Transport:&http.Transport{TLSClientConfig:&tls.Config{InsecureSkipVerify:true}}};c.Get("https://capture:8443/")}\n' > /tmp/m.go && go run /tmp/m.go
