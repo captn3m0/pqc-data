@@ -89,6 +89,7 @@ jobs:
           git add proofs
           git commit -q -m "[proofs] Update results"
           gh auth setup-git
+          git pull -q --rebase origin main
           git push origin HEAD:main
           if [ "$before" != "$after" ] && [ -n "$NETLIFY_BUILD_HOOK" ]; then
             curl -fsS -X POST -d '{}' "$NETLIFY_BUILD_HOOK"
