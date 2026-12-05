@@ -7,343 +7,11 @@
   }
  ],
  "Invocation": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults --jsonfile-pretty /out/report.json cloudflare-dns.com:443",
- "at": "c7e8c5155c4a:/home/testssl/bin/openssl.Linux.x86_64",
+ "at": "ed8233289756:/home/testssl/bin/openssl.Linux.x86_64",
  "version": "3.2.5 ",
  "openssl": "OpenSSL 1.0.2-bad from Fri Mar 28 16:54:51 2025",
- "startTime": "1796490261",
+ "startTime": "1796495948",
  "scanResult": [
-  {
-   "targetHost": "cloudflare-dns.com",
-   "ip": "104.16.248.249",
-   "port": "443",
-   "rDNS": "--",
-   "service": "HTTP",
-   "pretest": [
-    {
-     "id": "pre_128cipher",
-     "severity": "INFO",
-     "finding": "No 128 cipher limit bug"
-    }
-   ],
-   "protocols": [
-    {
-     "id": "SSLv2",
-     "severity": "OK",
-     "finding": "not offered"
-    },
-    {
-     "id": "SSLv3",
-     "severity": "OK",
-     "finding": "not offered"
-    },
-    {
-     "id": "TLS1",
-     "severity": "INFO",
-     "finding": "not offered"
-    },
-    {
-     "id": "TLS1_1",
-     "severity": "INFO",
-     "finding": "not offered"
-    },
-    {
-     "id": "TLS1_2",
-     "severity": "OK",
-     "finding": "offered"
-    },
-    {
-     "id": "TLS1_3",
-     "severity": "OK",
-     "finding": "offered with final"
-    },
-    {
-     "id": "NPN",
-     "severity": "INFO",
-     "finding": "offered with h2, http/1.1 (advertised)"
-    },
-    {
-     "id": "ALPN_HTTP2",
-     "severity": "OK",
-     "finding": "h2"
-    },
-    {
-     "id": "ALPN",
-     "severity": "INFO",
-     "finding": "http/1.1"
-    }
-   ],
-   "grease": [],
-   "ciphers": [],
-   "serverPreferences": [],
-   "fs": [
-    {
-     "id": "FS",
-     "severity": "OK",
-     "finding": "offered"
-    },
-    {
-     "id": "FS_ciphers",
-     "severity": "INFO",
-     "finding": "TLS_AES_256_GCM_SHA384 TLS_CHACHA20_POLY1305_SHA256 ECDHE-ECDSA-AES256-GCM-SHA384 ECDHE-ECDSA-AES256-SHA384 ECDHE-ECDSA-CHACHA20-POLY1305 TLS_AES_128_GCM_SHA256 ECDHE-ECDSA-AES128-GCM-SHA256 ECDHE-ECDSA-AES128-SHA256"
-    },
-    {
-     "id": "FS_KEMs",
-     "severity": "OK",
-     "finding": "X25519MLKEM768"
-    },
-    {
-     "id": "FS_ECDHE_curves",
-     "severity": "OK",
-     "finding": "prime256v1 secp384r1 secp521r1 X25519"
-    },
-    {
-     "id": "FS_TLS12_sig_algs",
-     "severity": "LOW",
-     "finding": "ECDSA+SHA256 ECDSA+SHA384 ECDSA+SHA512 ECDSA+SHA1"
-    },
-    {
-     "id": "FS_TLS13_sig_algs",
-     "severity": "INFO",
-     "finding": "ECDSA+SHA256"
-    }
-   ],
-   "serverDefaults": [
-    {
-     "id": "TLS_extensions",
-     "severity": "INFO",
-     "finding": "'server name/#0' 'status request/#5' 'EC point formats/#11' 'application layer protocol negotiation/#16' 'extended master secret/#23' 'compress_certificate/#27' 'session ticket/#35' 'supported versions/#43' 'key share/#51' 'next protocol/#13172' 'renegotiation info/#65281'"
-    },
-    {
-     "id": "TLS_session_ticket",
-     "severity": "INFO",
-     "finding": "valid for 64800 seconds only (<daily)"
-    },
-    {
-     "id": "SSL_sessionID_support",
-     "severity": "INFO",
-     "finding": "yes"
-    },
-    {
-     "id": "sessionresumption_ticket",
-     "severity": "INFO",
-     "finding": "supported"
-    },
-    {
-     "id": "sessionresumption_ID",
-     "severity": "INFO",
-     "finding": "not supported"
-    },
-    {
-     "id": "TLS_timestamp",
-     "severity": "INFO",
-     "finding": "random"
-    },
-    {
-     "id": "certificate_compression",
-     "severity": "INFO",
-     "finding": "0002/Brotli"
-    },
-    {
-     "id": "clientAuth",
-     "severity": "INFO",
-     "finding": "none"
-    },
-    {
-     "id": "cert_numbers",
-     "severity": "INFO",
-     "finding": "1"
-    },
-    {
-     "id": "cert_signatureAlgorithm",
-     "severity": "OK",
-     "finding": "ECDSA with SHA384"
-    },
-    {
-     "id": "cert_keySize",
-     "severity": "OK",
-     "finding": "EC 256 bits (curve P-256)"
-    },
-    {
-     "id": "cert_keyUsage",
-     "severity": "INFO",
-     "finding": "Digital Signature"
-    },
-    {
-     "id": "cert_extKeyUsage",
-     "severity": "INFO",
-     "finding": "TLS Web Server Authentication"
-    },
-    {
-     "id": "cert_serialNumber",
-     "severity": "INFO",
-     "finding": "4ED03304C46B87A8C2EB5569DB9EBA0C"
-    },
-    {
-     "id": "cert_serialNumberLen",
-     "severity": "INFO",
-     "finding": "16"
-    },
-    {
-     "id": "cert_fingerprintSHA1",
-     "severity": "INFO",
-     "finding": "F88635017260D40B9EB417BEE73737911B630E59"
-    },
-    {
-     "id": "cert_fingerprintSHA256",
-     "severity": "INFO",
-     "finding": "E3B02826789D653D224D3EDACBE4E877CB7286FC4C922672F6226741CA57AD65"
-    },
-    {
-     "id": "cert",
-     "severity": "INFO",
-     "finding": "-----BEGIN CERTIFICATE-----\nMIIFgTCCBQigAwIBAgIQTtAzBMRrh6jC61Vp2566DDAKBggqhkjOPQQDAzBvMQswCQYDVQQGEwJVUzEOMAwGA1UECAwFVGV4YXMxEDAOBgNVBAcMB0hvdXN0b24xETAPBgNVBAoMCFNTTCBDb3JwMSswKQYDVQQDDCJTU0wuY29tIFNTTCBJbnRlcm1lZGlhdGUgQ0EgRUNDIFIyMB4XDTI1MTIzMTE5MjAwMVoXDTI2MTIyMTE5MjAwMVowcjELMAkGA1UEBhMCVVMxEzARBgNVBAgMCkNhbGlmb3JuaWExFjAUBgNVBAcMDVNhbiBGcmFuY2lzY28xGTAXBgNVBAoMEENsb3VkZmxhcmUsIEluYy4xGzAZBgNVBAMMEmNsb3VkZmxhcmUtZG5zLmNvbTBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABGODUCUS6nJ4GesyR6/BBVKcKitgioROdW2BSEfBx77PhXlsEilbULPM7FChlJ7cRAgHDIAak9O9eBF7tqPI6qyjggOBMIIDfTAMBgNVHRMBAf8EAjAAMB8GA1UdIwQYMBaAFA10Zgpen+Is7NXCXSUEf3Uyuv99MHEGCCsGAQUFBwEBBGUwYzA/BggrBgEFBQcwAoYzaHR0cDovL2NlcnQuc3NsLmNvbS9TU0xjb20tU3ViQ0EtU1NMLUVDQy0zODQtUjIuY2VyMCAGCCsGAQUFBzABhhRodHRwOi8vb2NzcHMuc3NsLmNvbTCBpgYDVR0RBIGeMIGbghJjbG91ZGZsYXJlLWRucy5jb22CFCouY2xvdWRmbGFyZS1kbnMuY29thwQBAAABhwQBAQEBhwSinyQBhwSiny4BhxAmBkcARwAAAAAAAAAAABABhxAmBkcARwAAAAAAAAAAABERhxAmBkcARwAAAAAAAAAAAABkhxAmBkcARwAAAAAAAAAAAGQAgg9vbmUub25lLm9uZS5vbmUwIwYDVR0gBBwwGjAIBgZngQwBAgIwDgYMKwYBBAGCqTABAwECMBMGA1UdJQQMMAoGCCsGAQUFBwMBMEQGA1UdHwQ9MDswOaA3oDWGM2h0dHA6Ly9jcmxzLnNzbC5jb20vU1NMY29tLVN1YkNBLVNTTC1FQ0MtMzg0LVIyLmNybDAdBgNVHQ4EFgQULCjsVCC2hgAmVappu7bDZS4W+h8wDgYDVR0PAQH/BAQDAgeAMIIBfwYKKwYBBAHWeQIEAgSCAW8EggFrAWkAdgDCMX5XRRmjRe5/ON6ykEHrx8IhWiK/f9W1rXaa2Q5SzQAAAZt144FrAAAEAwBHMEUCIHuQBtNhAb4vKGOEHCF7VVPrLHCJzk63LICoCBt00zT1AiEAyWgmqpFEDhYYf7tCfbPHKIFQ0m7FAnfkvAbtdxitYr0AdwDIo8R/x7OtuTVrAT9qehJt4zpOQ6XGRvmXrTl1mR3PmgAAAZt144HcAAAEAwBIMEYCIQDK+OeKN052kyl9skxqqvcjM0EnMjAoqfW/w2oDJhe+KwIhANhNTK+gJ6lTDGHjETKguyIS+BGaEnybtSUbxasJS0BoAHYA2AlVO5RPev/IFhlvlE+Fq7D4/F6HVSYPFdEucrtFSxQAAAGbdeOCMgAABAMARzBFAiBCcTgVSPtumHiOc5mABE05SNonhQ+/HKlM/mZ5fujyAgIhALV9R9eZpDKVs4o6+Y8uQYQIshlc6drDSS5Ojen3Q2dHMAoGCCqGSM49BAMDA2cAMGQCMBsutT9/NO4qecncXj/hWurz/QWBsk7GyrZB71SA1P7QMBDonFpyfkEQWoiWANfPDwIwEvzlukLPMNPCKWOAcErLN5FR6h4kqMEzd1LqTjux4jSNXWzCsgVjnOxJn4q3MjKF\n-----END CERTIFICATE-----"
-    },
-    {
-     "id": "cert_commonName",
-     "severity": "OK",
-     "finding": "cloudflare-dns.com"
-    },
-    {
-     "id": "cert_commonName_wo_SNI",
-     "severity": "INFO",
-     "finding": "cloudflare-dns.com"
-    },
-    {
-     "id": "cert_subjectAltName",
-     "severity": "INFO",
-     "finding": "cloudflare-dns.com *.cloudflare-dns.com 1.0.0.1 1.1.1.1 162.159.36.1 162.159.46.1 2606:4700:4700:0:0:0:0:1001 2606:4700:4700:0:0:0:0:1111 2606:4700:4700:0:0:0:0:64 2606:4700:4700:0:0:0:0:6400 one.one.one.one"
-    },
-    {
-     "id": "cert_trust",
-     "severity": "OK",
-     "finding": "Ok via SAN and CN (same w/o SNI)"
-    },
-    {
-     "id": "cert_chain_of_trust",
-     "severity": "OK",
-     "finding": "passed."
-    },
-    {
-     "id": "cert_certificatePolicies_EV",
-     "severity": "INFO",
-     "finding": "no"
-    },
-    {
-     "id": "cert_expirationStatus",
-     "severity": "HIGH",
-     "finding": "expires < 30 days (16)"
-    },
-    {
-     "id": "cert_notBefore",
-     "severity": "INFO",
-     "finding": "2025-12-31 19:20"
-    },
-    {
-     "id": "cert_notAfter",
-     "severity": "HIGH",
-     "finding": "2026-12-21 19:20"
-    },
-    {
-     "id": "cert_extlifeSpan",
-     "severity": "OK",
-     "finding": "certificate has no extended life time according to browser forum"
-    },
-    {
-     "id": "cert_eTLS",
-     "severity": "INFO",
-     "finding": "not present"
-    },
-    {
-     "id": "cert_crlDistributionPoints",
-     "severity": "INFO",
-     "finding": "http://crls.ssl.com/SSLcom-SubCA-SSL-ECC-384-R2.crl"
-    },
-    {
-     "id": "cert_ocspURL",
-     "severity": "INFO",
-     "finding": "http://ocsps.ssl.com"
-    },
-    {
-     "id": "OCSP_stapling",
-     "severity": "OK",
-     "finding": "offered"
-    },
-    {
-     "id": "cert_ocspRevoked",
-     "severity": "OK",
-     "finding": "not revoked"
-    },
-    {
-     "id": "cert_mustStapleExtension",
-     "severity": "INFO",
-     "finding": "--"
-    },
-    {
-     "id": "DNS_CAArecord",
-     "severity": "OK",
-     "finding": "iodef=mailto:tls-abuse@cloudflare.com, issue=comodoca.com, issue=digicert.com;, issue=letsencrypt.org, issue=pki.goog;, issue=ssl.com, issuewild=comodoca.com, issuewild=digicert.com;, issuewild=letsencrypt.org, issuewild=pki.goog;, issuewild=ssl.com"
-    },
-    {
-     "id": "certificate_transparency",
-     "severity": "OK",
-     "finding": "yes (certificate extension)"
-    },
-    {
-     "id": "certs_countServer",
-     "severity": "INFO",
-     "finding": "2"
-    },
-    {
-     "id": "certs_list_ordering_problem",
-     "severity": "INFO",
-     "finding": "no"
-    },
-    {
-     "id": "cert_caIssuers",
-     "severity": "INFO",
-     "finding": "SSL.com SSL Intermediate CA ECC R2 (SSL Corp from US)"
-    },
-    {
-     "id": "intermediate_cert <#1>",
-     "severity": "INFO",
-     "finding": "-----BEGIN CERTIFICATE-----\nMIIDejCCAv+gAwIBAgIQHNcSEt4VENkSgtozEEoQLzAKBggqhkjOPQQDAzB8MQswCQYDVQQGEwJVUzEOMAwGA1UECAwFVGV4YXMxEDAOBgNVBAcMB0hvdXN0b24xGDAWBgNVBAoMD1NTTCBDb3Jwb3JhdGlvbjExMC8GA1UEAwwoU1NMLmNvbSBSb290IENlcnRpZmljYXRpb24gQXV0aG9yaXR5IEVDQzAeFw0xOTAzMDcxOTQyNDJaFw0zNDAzMDMxOTQyNDJaMG8xCzAJBgNVBAYTAlVTMQ4wDAYDVQQIDAVUZXhhczEQMA4GA1UEBwwHSG91c3RvbjERMA8GA1UECgwIU1NMIENvcnAxKzApBgNVBAMMIlNTTC5jb20gU1NMIEludGVybWVkaWF0ZSBDQSBFQ0MgUjIwdjAQBgcqhkjOPQIBBgUrgQQAIgNiAASEOWn30uEYKDLFu4sCjFQ1VupFaeMtQjqVWyWSA7+KFljnsVaFQ2hgs4cQk1f/RQ2INSwdVCYU0i5qsbom20rigUhDh9dM/r6bEZ75eFE899kSCI14xqThYVLPdLEl+dyjggFRMIIBTTASBgNVHRMBAf8ECDAGAQH/AgEAMB8GA1UdIwQYMBaAFILRhXMw5zUE044CkvvlpNHEIejNMHgGCCsGAQUFBwEBBGwwajBGBggrBgEFBQcwAoY6aHR0cDovL3d3dy5zc2wuY29tL3JlcG9zaXRvcnkvU1NMY29tLVJvb3RDQS1FQ0MtMzg0LVIxLmNydDAgBggrBgEFBQcwAYYUaHR0cDovL29jc3BzLnNzbC5jb20wEQYDVR0gBAowCDAGBgRVHSAAMB0GA1UdJQQWMBQGCCsGAQUFBwMCBggrBgEFBQcDATA7BgNVHR8ENDAyMDCgLqAshipodHRwOi8vY3Jscy5zc2wuY29tL3NzbC5jb20tZWNjLVJvb3RDQS5jcmwwHQYDVR0OBBYEFA10Zgpen+Is7NXCXSUEf3Uyuv99MA4GA1UdDwEB/wQEAwIBhjAKBggqhkjOPQQDAwNpADBmAjEAxYt6Ylk/N8Fch/3fgKYKwI5A011QMKW0h3F9JW/NX/F7oYtWrxljheH8n2BrkDybAjEAlCxkLE0vQTYcFzrR24oogyw6VkgTm92+jiqJTO5SSA9QUa092S5cTKiHkH2cOM6m\n-----END CERTIFICATE-----"
-    },
-    {
-     "id": "intermediate_cert_fingerprintSHA256 <#1>",
-     "severity": "INFO",
-     "finding": "948B7111AF42F546D579CFF5CE2BDEC82134DD9914842BDDB0C52872EB604E39"
-    },
-    {
-     "id": "intermediate_cert_notBefore <#1>",
-     "severity": "INFO",
-     "finding": "2019-03-07 19:42"
-    },
-    {
-     "id": "intermediate_cert_notAfter <#1>",
-     "severity": "OK",
-     "finding": "2034-03-03 19:42"
-    },
-    {
-     "id": "intermediate_cert_expiration <#1>",
-     "severity": "OK",
-     "finding": "ok > 40 days"
-    },
-    {
-     "id": "intermediate_cert_chain <#1>",
-     "severity": "INFO",
-     "finding": "SSL.com SSL Intermediate CA ECC R2 <-- SSL.com Root Certification Authority ECC"
-    },
-    {
-     "id": "intermediate_cert_badOCSP",
-     "severity": "OK",
-     "finding": "intermediate certificate(s) is/are ok"
-    }
-   ],
-   "vulnerabilities": [],
-   "cipherTests": [],
-   "browserSimulations": [],
-   "rating": []
-  },
   {
    "targetHost": "cloudflare-dns.com",
    "ip": "104.16.249.249",
@@ -675,7 +343,339 @@
    "cipherTests": [],
    "browserSimulations": [],
    "rating": []
+  },
+  {
+   "targetHost": "cloudflare-dns.com",
+   "ip": "104.16.248.249",
+   "port": "443",
+   "rDNS": "--",
+   "service": "HTTP",
+   "pretest": [
+    {
+     "id": "pre_128cipher",
+     "severity": "INFO",
+     "finding": "No 128 cipher limit bug"
+    }
+   ],
+   "protocols": [
+    {
+     "id": "SSLv2",
+     "severity": "OK",
+     "finding": "not offered"
+    },
+    {
+     "id": "SSLv3",
+     "severity": "OK",
+     "finding": "not offered"
+    },
+    {
+     "id": "TLS1",
+     "severity": "INFO",
+     "finding": "not offered"
+    },
+    {
+     "id": "TLS1_1",
+     "severity": "INFO",
+     "finding": "not offered"
+    },
+    {
+     "id": "TLS1_2",
+     "severity": "OK",
+     "finding": "offered"
+    },
+    {
+     "id": "TLS1_3",
+     "severity": "OK",
+     "finding": "offered with final"
+    },
+    {
+     "id": "NPN",
+     "severity": "INFO",
+     "finding": "offered with h2, http/1.1 (advertised)"
+    },
+    {
+     "id": "ALPN_HTTP2",
+     "severity": "OK",
+     "finding": "h2"
+    },
+    {
+     "id": "ALPN",
+     "severity": "INFO",
+     "finding": "http/1.1"
+    }
+   ],
+   "grease": [],
+   "ciphers": [],
+   "serverPreferences": [],
+   "fs": [
+    {
+     "id": "FS",
+     "severity": "OK",
+     "finding": "offered"
+    },
+    {
+     "id": "FS_ciphers",
+     "severity": "INFO",
+     "finding": "TLS_AES_256_GCM_SHA384 TLS_CHACHA20_POLY1305_SHA256 ECDHE-ECDSA-AES256-GCM-SHA384 ECDHE-ECDSA-AES256-SHA384 ECDHE-ECDSA-CHACHA20-POLY1305 TLS_AES_128_GCM_SHA256 ECDHE-ECDSA-AES128-GCM-SHA256 ECDHE-ECDSA-AES128-SHA256"
+    },
+    {
+     "id": "FS_KEMs",
+     "severity": "OK",
+     "finding": "X25519MLKEM768"
+    },
+    {
+     "id": "FS_ECDHE_curves",
+     "severity": "OK",
+     "finding": "prime256v1 secp384r1 secp521r1 X25519"
+    },
+    {
+     "id": "FS_TLS12_sig_algs",
+     "severity": "LOW",
+     "finding": "ECDSA+SHA256 ECDSA+SHA384 ECDSA+SHA512 ECDSA+SHA1"
+    },
+    {
+     "id": "FS_TLS13_sig_algs",
+     "severity": "INFO",
+     "finding": "ECDSA+SHA256"
+    }
+   ],
+   "serverDefaults": [
+    {
+     "id": "TLS_extensions",
+     "severity": "INFO",
+     "finding": "'server name/#0' 'status request/#5' 'EC point formats/#11' 'application layer protocol negotiation/#16' 'extended master secret/#23' 'compress_certificate/#27' 'session ticket/#35' 'supported versions/#43' 'key share/#51' 'next protocol/#13172' 'renegotiation info/#65281'"
+    },
+    {
+     "id": "TLS_session_ticket",
+     "severity": "INFO",
+     "finding": "valid for 64800 seconds only (<daily)"
+    },
+    {
+     "id": "SSL_sessionID_support",
+     "severity": "INFO",
+     "finding": "yes"
+    },
+    {
+     "id": "sessionresumption_ticket",
+     "severity": "INFO",
+     "finding": "supported"
+    },
+    {
+     "id": "sessionresumption_ID",
+     "severity": "INFO",
+     "finding": "not supported"
+    },
+    {
+     "id": "TLS_timestamp",
+     "severity": "INFO",
+     "finding": "random"
+    },
+    {
+     "id": "certificate_compression",
+     "severity": "INFO",
+     "finding": "0002/Brotli"
+    },
+    {
+     "id": "clientAuth",
+     "severity": "INFO",
+     "finding": "none"
+    },
+    {
+     "id": "cert_numbers",
+     "severity": "INFO",
+     "finding": "1"
+    },
+    {
+     "id": "cert_signatureAlgorithm",
+     "severity": "OK",
+     "finding": "ECDSA with SHA384"
+    },
+    {
+     "id": "cert_keySize",
+     "severity": "OK",
+     "finding": "EC 256 bits (curve P-256)"
+    },
+    {
+     "id": "cert_keyUsage",
+     "severity": "INFO",
+     "finding": "Digital Signature"
+    },
+    {
+     "id": "cert_extKeyUsage",
+     "severity": "INFO",
+     "finding": "TLS Web Server Authentication"
+    },
+    {
+     "id": "cert_serialNumber",
+     "severity": "INFO",
+     "finding": "4ED03304C46B87A8C2EB5569DB9EBA0C"
+    },
+    {
+     "id": "cert_serialNumberLen",
+     "severity": "INFO",
+     "finding": "16"
+    },
+    {
+     "id": "cert_fingerprintSHA1",
+     "severity": "INFO",
+     "finding": "F88635017260D40B9EB417BEE73737911B630E59"
+    },
+    {
+     "id": "cert_fingerprintSHA256",
+     "severity": "INFO",
+     "finding": "E3B02826789D653D224D3EDACBE4E877CB7286FC4C922672F6226741CA57AD65"
+    },
+    {
+     "id": "cert",
+     "severity": "INFO",
+     "finding": "-----BEGIN CERTIFICATE-----\nMIIFgTCCBQigAwIBAgIQTtAzBMRrh6jC61Vp2566DDAKBggqhkjOPQQDAzBvMQswCQYDVQQGEwJVUzEOMAwGA1UECAwFVGV4YXMxEDAOBgNVBAcMB0hvdXN0b24xETAPBgNVBAoMCFNTTCBDb3JwMSswKQYDVQQDDCJTU0wuY29tIFNTTCBJbnRlcm1lZGlhdGUgQ0EgRUNDIFIyMB4XDTI1MTIzMTE5MjAwMVoXDTI2MTIyMTE5MjAwMVowcjELMAkGA1UEBhMCVVMxEzARBgNVBAgMCkNhbGlmb3JuaWExFjAUBgNVBAcMDVNhbiBGcmFuY2lzY28xGTAXBgNVBAoMEENsb3VkZmxhcmUsIEluYy4xGzAZBgNVBAMMEmNsb3VkZmxhcmUtZG5zLmNvbTBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABGODUCUS6nJ4GesyR6/BBVKcKitgioROdW2BSEfBx77PhXlsEilbULPM7FChlJ7cRAgHDIAak9O9eBF7tqPI6qyjggOBMIIDfTAMBgNVHRMBAf8EAjAAMB8GA1UdIwQYMBaAFA10Zgpen+Is7NXCXSUEf3Uyuv99MHEGCCsGAQUFBwEBBGUwYzA/BggrBgEFBQcwAoYzaHR0cDovL2NlcnQuc3NsLmNvbS9TU0xjb20tU3ViQ0EtU1NMLUVDQy0zODQtUjIuY2VyMCAGCCsGAQUFBzABhhRodHRwOi8vb2NzcHMuc3NsLmNvbTCBpgYDVR0RBIGeMIGbghJjbG91ZGZsYXJlLWRucy5jb22CFCouY2xvdWRmbGFyZS1kbnMuY29thwQBAAABhwQBAQEBhwSinyQBhwSiny4BhxAmBkcARwAAAAAAAAAAABABhxAmBkcARwAAAAAAAAAAABERhxAmBkcARwAAAAAAAAAAAABkhxAmBkcARwAAAAAAAAAAAGQAgg9vbmUub25lLm9uZS5vbmUwIwYDVR0gBBwwGjAIBgZngQwBAgIwDgYMKwYBBAGCqTABAwECMBMGA1UdJQQMMAoGCCsGAQUFBwMBMEQGA1UdHwQ9MDswOaA3oDWGM2h0dHA6Ly9jcmxzLnNzbC5jb20vU1NMY29tLVN1YkNBLVNTTC1FQ0MtMzg0LVIyLmNybDAdBgNVHQ4EFgQULCjsVCC2hgAmVappu7bDZS4W+h8wDgYDVR0PAQH/BAQDAgeAMIIBfwYKKwYBBAHWeQIEAgSCAW8EggFrAWkAdgDCMX5XRRmjRe5/ON6ykEHrx8IhWiK/f9W1rXaa2Q5SzQAAAZt144FrAAAEAwBHMEUCIHuQBtNhAb4vKGOEHCF7VVPrLHCJzk63LICoCBt00zT1AiEAyWgmqpFEDhYYf7tCfbPHKIFQ0m7FAnfkvAbtdxitYr0AdwDIo8R/x7OtuTVrAT9qehJt4zpOQ6XGRvmXrTl1mR3PmgAAAZt144HcAAAEAwBIMEYCIQDK+OeKN052kyl9skxqqvcjM0EnMjAoqfW/w2oDJhe+KwIhANhNTK+gJ6lTDGHjETKguyIS+BGaEnybtSUbxasJS0BoAHYA2AlVO5RPev/IFhlvlE+Fq7D4/F6HVSYPFdEucrtFSxQAAAGbdeOCMgAABAMARzBFAiBCcTgVSPtumHiOc5mABE05SNonhQ+/HKlM/mZ5fujyAgIhALV9R9eZpDKVs4o6+Y8uQYQIshlc6drDSS5Ojen3Q2dHMAoGCCqGSM49BAMDA2cAMGQCMBsutT9/NO4qecncXj/hWurz/QWBsk7GyrZB71SA1P7QMBDonFpyfkEQWoiWANfPDwIwEvzlukLPMNPCKWOAcErLN5FR6h4kqMEzd1LqTjux4jSNXWzCsgVjnOxJn4q3MjKF\n-----END CERTIFICATE-----"
+    },
+    {
+     "id": "cert_commonName",
+     "severity": "OK",
+     "finding": "cloudflare-dns.com"
+    },
+    {
+     "id": "cert_commonName_wo_SNI",
+     "severity": "INFO",
+     "finding": "cloudflare-dns.com"
+    },
+    {
+     "id": "cert_subjectAltName",
+     "severity": "INFO",
+     "finding": "cloudflare-dns.com *.cloudflare-dns.com 1.0.0.1 1.1.1.1 162.159.36.1 162.159.46.1 2606:4700:4700:0:0:0:0:1001 2606:4700:4700:0:0:0:0:1111 2606:4700:4700:0:0:0:0:64 2606:4700:4700:0:0:0:0:6400 one.one.one.one"
+    },
+    {
+     "id": "cert_trust",
+     "severity": "OK",
+     "finding": "Ok via SAN and CN (same w/o SNI)"
+    },
+    {
+     "id": "cert_chain_of_trust",
+     "severity": "OK",
+     "finding": "passed."
+    },
+    {
+     "id": "cert_certificatePolicies_EV",
+     "severity": "INFO",
+     "finding": "no"
+    },
+    {
+     "id": "cert_expirationStatus",
+     "severity": "HIGH",
+     "finding": "expires < 30 days (16)"
+    },
+    {
+     "id": "cert_notBefore",
+     "severity": "INFO",
+     "finding": "2025-12-31 19:20"
+    },
+    {
+     "id": "cert_notAfter",
+     "severity": "HIGH",
+     "finding": "2026-12-21 19:20"
+    },
+    {
+     "id": "cert_extlifeSpan",
+     "severity": "OK",
+     "finding": "certificate has no extended life time according to browser forum"
+    },
+    {
+     "id": "cert_eTLS",
+     "severity": "INFO",
+     "finding": "not present"
+    },
+    {
+     "id": "cert_crlDistributionPoints",
+     "severity": "INFO",
+     "finding": "http://crls.ssl.com/SSLcom-SubCA-SSL-ECC-384-R2.crl"
+    },
+    {
+     "id": "cert_ocspURL",
+     "severity": "INFO",
+     "finding": "http://ocsps.ssl.com"
+    },
+    {
+     "id": "OCSP_stapling",
+     "severity": "OK",
+     "finding": "offered"
+    },
+    {
+     "id": "cert_ocspRevoked",
+     "severity": "OK",
+     "finding": "not revoked"
+    },
+    {
+     "id": "cert_mustStapleExtension",
+     "severity": "INFO",
+     "finding": "--"
+    },
+    {
+     "id": "DNS_CAArecord",
+     "severity": "OK",
+     "finding": "iodef=mailto:tls-abuse@cloudflare.com, issue=comodoca.com, issue=digicert.com;, issue=letsencrypt.org, issue=pki.goog;, issue=ssl.com, issuewild=comodoca.com, issuewild=digicert.com;, issuewild=letsencrypt.org, issuewild=pki.goog;, issuewild=ssl.com"
+    },
+    {
+     "id": "certificate_transparency",
+     "severity": "OK",
+     "finding": "yes (certificate extension)"
+    },
+    {
+     "id": "certs_countServer",
+     "severity": "INFO",
+     "finding": "2"
+    },
+    {
+     "id": "certs_list_ordering_problem",
+     "severity": "INFO",
+     "finding": "no"
+    },
+    {
+     "id": "cert_caIssuers",
+     "severity": "INFO",
+     "finding": "SSL.com SSL Intermediate CA ECC R2 (SSL Corp from US)"
+    },
+    {
+     "id": "intermediate_cert <#1>",
+     "severity": "INFO",
+     "finding": "-----BEGIN CERTIFICATE-----\nMIIDejCCAv+gAwIBAgIQHNcSEt4VENkSgtozEEoQLzAKBggqhkjOPQQDAzB8MQswCQYDVQQGEwJVUzEOMAwGA1UECAwFVGV4YXMxEDAOBgNVBAcMB0hvdXN0b24xGDAWBgNVBAoMD1NTTCBDb3Jwb3JhdGlvbjExMC8GA1UEAwwoU1NMLmNvbSBSb290IENlcnRpZmljYXRpb24gQXV0aG9yaXR5IEVDQzAeFw0xOTAzMDcxOTQyNDJaFw0zNDAzMDMxOTQyNDJaMG8xCzAJBgNVBAYTAlVTMQ4wDAYDVQQIDAVUZXhhczEQMA4GA1UEBwwHSG91c3RvbjERMA8GA1UECgwIU1NMIENvcnAxKzApBgNVBAMMIlNTTC5jb20gU1NMIEludGVybWVkaWF0ZSBDQSBFQ0MgUjIwdjAQBgcqhkjOPQIBBgUrgQQAIgNiAASEOWn30uEYKDLFu4sCjFQ1VupFaeMtQjqVWyWSA7+KFljnsVaFQ2hgs4cQk1f/RQ2INSwdVCYU0i5qsbom20rigUhDh9dM/r6bEZ75eFE899kSCI14xqThYVLPdLEl+dyjggFRMIIBTTASBgNVHRMBAf8ECDAGAQH/AgEAMB8GA1UdIwQYMBaAFILRhXMw5zUE044CkvvlpNHEIejNMHgGCCsGAQUFBwEBBGwwajBGBggrBgEFBQcwAoY6aHR0cDovL3d3dy5zc2wuY29tL3JlcG9zaXRvcnkvU1NMY29tLVJvb3RDQS1FQ0MtMzg0LVIxLmNydDAgBggrBgEFBQcwAYYUaHR0cDovL29jc3BzLnNzbC5jb20wEQYDVR0gBAowCDAGBgRVHSAAMB0GA1UdJQQWMBQGCCsGAQUFBwMCBggrBgEFBQcDATA7BgNVHR8ENDAyMDCgLqAshipodHRwOi8vY3Jscy5zc2wuY29tL3NzbC5jb20tZWNjLVJvb3RDQS5jcmwwHQYDVR0OBBYEFA10Zgpen+Is7NXCXSUEf3Uyuv99MA4GA1UdDwEB/wQEAwIBhjAKBggqhkjOPQQDAwNpADBmAjEAxYt6Ylk/N8Fch/3fgKYKwI5A011QMKW0h3F9JW/NX/F7oYtWrxljheH8n2BrkDybAjEAlCxkLE0vQTYcFzrR24oogyw6VkgTm92+jiqJTO5SSA9QUa092S5cTKiHkH2cOM6m\n-----END CERTIFICATE-----"
+    },
+    {
+     "id": "intermediate_cert_fingerprintSHA256 <#1>",
+     "severity": "INFO",
+     "finding": "948B7111AF42F546D579CFF5CE2BDEC82134DD9914842BDDB0C52872EB604E39"
+    },
+    {
+     "id": "intermediate_cert_notBefore <#1>",
+     "severity": "INFO",
+     "finding": "2019-03-07 19:42"
+    },
+    {
+     "id": "intermediate_cert_notAfter <#1>",
+     "severity": "OK",
+     "finding": "2034-03-03 19:42"
+    },
+    {
+     "id": "intermediate_cert_expiration <#1>",
+     "severity": "OK",
+     "finding": "ok > 40 days"
+    },
+    {
+     "id": "intermediate_cert_chain <#1>",
+     "severity": "INFO",
+     "finding": "SSL.com SSL Intermediate CA ECC R2 <-- SSL.com Root Certification Authority ECC"
+    },
+    {
+     "id": "intermediate_cert_badOCSP",
+     "severity": "OK",
+     "finding": "intermediate certificate(s) is/are ok"
+    }
+   ],
+   "vulnerabilities": [],
+   "cipherTests": [],
+   "browserSimulations": [],
+   "rating": []
   }
  ],
- "scanTime": 140
+ "scanTime": 47
 }

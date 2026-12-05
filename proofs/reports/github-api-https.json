@@ -7,16 +7,16 @@
   }
  ],
  "Invocation": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults --jsonfile-pretty /out/report.json api.github.com:443",
- "at": "423977d42817:/home/testssl/bin/openssl.Linux.x86_64",
+ "at": "7d3fd42c8f5f:/home/testssl/bin/openssl.Linux.x86_64",
  "version": "3.2.5 ",
  "openssl": "OpenSSL 1.0.2-bad from Fri Mar 28 16:54:51 2025",
- "startTime": "1796490143",
+ "startTime": "1796495858",
  "scanResult": [
   {
    "targetHost": "api.github.com",
-   "ip": "140.82.112.6",
+   "ip": "20.29.134.17",
    "port": "443",
-   "rDNS": "lb-140-82-112-6-iad.github.com.",
+   "rDNS": "--",
    "service": "HTTP",
    "pretest": [
     {
@@ -590,5 +590,5 @@
    "rating": []
   }
  ],
- "scanTime": 79
+ "scanTime": 71
 }

@@ -7,10 +7,10 @@
   }
  ],
  "Invocation": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults --jsonfile-pretty /out/report.json github.com:443",
- "at": "44cabfb1cda8:/home/testssl/bin/openssl.Linux.x86_64",
+ "at": "623d70414d41:/home/testssl/bin/openssl.Linux.x86_64",
  "version": "3.2.5 ",
  "openssl": "OpenSSL 1.0.2-bad from Fri Mar 28 16:54:51 2025",
- "startTime": "1796490157",
+ "startTime": "1796495862",
  "scanResult": [
   {
    "targetHost": "github.com",
@@ -580,5 +580,5 @@
    "rating": []
   }
  ],
- "scanTime": 69
+ "scanTime": 21
 }

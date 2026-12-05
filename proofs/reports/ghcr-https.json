@@ -7,16 +7,16 @@
   }
  ],
  "Invocation": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults --jsonfile-pretty /out/report.json ghcr.io:443",
- "at": "3f7fa6ac6755:/home/testssl/bin/openssl.Linux.x86_64",
+ "at": "d44e6c01dff2:/home/testssl/bin/openssl.Linux.x86_64",
  "version": "3.2.5 ",
  "openssl": "OpenSSL 1.0.2-bad from Fri Mar 28 16:54:51 2025",
- "startTime": "1796490129",
+ "startTime": "1796495846",
  "scanResult": [
   {
    "targetHost": "ghcr.io",
-   "ip": "4.149.173.82",
+   "ip": "140.82.112.33",
    "port": "443",
-   "rDNS": "--",
+   "rDNS": "lb-140-82-112-33-iad.github.com.",
    "service": "HTTP",
    "pretest": [
     {
@@ -375,5 +375,5 @@
    "rating": []
   }
  ],
- "scanTime": 26
+ "scanTime": 27
 }

@@ -1,0 +1,162 @@
+{
+ "additional_notes": [
+  "Potentially insufficient connection throttling detected, resulting in possible vulnerability to the DHEat DoS attack (CVE-2002-20001).  38 connections were created in 0.254 seconds, or 149.4 conns/sec; server must respond with a rate less than 20.0 conns/sec per IPv4/IPv6 source address to be considered safe.  For rate-throttling options, please see <https://www.ssh-audit.com/hardening_guides.html>.  Be aware that using 'PerSourceMaxStartups 1' properly protects the server from this attack, but will cause this test to yield a false positive.  Suppress this test and message with the --skip-rate-test option."
+ ],
+ "banner": {
+  "comments": null,
+  "protocol": "2.0",
+  "raw": "SSH-2.0-SSHBlackbox.10",
+  "software": "SSHBlackbox.10"
+ },
+ "compression": [
+  "none"
+ ],
+ "cves": [],
+ "enc": [
+  {
+   "algorithm": "aes128-ctr",
+   "notes": {
+    "info": [
+     "available since OpenSSH 3.7, Dropbear SSH 0.52"
+    ]
+   }
+  },
+  {
+   "algorithm": "aes192-ctr",
+   "notes": {
+    "info": [
+     "available since OpenSSH 3.7"
+    ]
+   }
+  },
+  {
+   "algorithm": "aes256-ctr",
+   "notes": {
+    "info": [
+     "available since OpenSSH 3.7, Dropbear SSH 0.52"
+    ]
+   }
+  }
+ ],
+ "fingerprints": [
+  {
+   "hash": "ohD8VZEXGWo6Ez8GSEJQ9WpafgLFsOfLOtGGQCQo6Og",
+   "hash_alg": "SHA256",
+   "hostkey": "ssh-rsa"
+  },
+  {
+   "hash": "97:70:33:82:fd:29:3a:73:39:af:6a:07:ad:f8:80:49",
+   "hash_alg": "MD5",
+   "hostkey": "ssh-rsa"
+  }
+ ],
+ "kex": [
+  {
+   "algorithm": "diffie-hellman-group14-sha256",
+   "notes": {
+    "info": [
+     "available since OpenSSH 7.3, Dropbear SSH 2016.73"
+    ],
+    "warn": [
+     "2048-bit modulus only provides 112-bits of symmetric strength",
+     "does not provide protection against post-quantum attacks"
+    ]
+   }
+  },
+  {
+   "algorithm": "diffie-hellman-group16-sha512",
+   "notes": {
+    "info": [
+     "available since OpenSSH 7.3, Dropbear SSH 2016.73"
+    ],
+    "warn": [
+     "does not provide protection against post-quantum attacks"
+    ]
+   }
+  },
+  {
+   "algorithm": "diffie-hellman-group-exchange-sha256",
+   "keysize": 2048,
+   "notes": {
+    "info": [
+     "available since OpenSSH 4.4"
+    ],
+    "warn": [
+     "does not provide protection against post-quantum attacks",
+     "2048-bit modulus only provides 112-bits of symmetric strength"
+    ]
+   }
+  },
+  {
+   "algorithm": "diffie-hellman-group18-sha512",
+   "notes": {
+    "info": [
+     "available since OpenSSH 7.3"
+    ],
+    "warn": [
+     "does not provide protection against post-quantum attacks"
+    ]
+   }
+  },
+  {
+   "algorithm": "kex-strict-s-v00@openssh.com",
+   "notes": {
+    "info": [
+     "pseudo-algorithm that denotes the peer supports a stricter key exchange method as a counter-measure to the Terrapin attack (CVE-2023-48795)"
+    ]
+   }
+  }
+ ],
+ "key": [
+  {
+   "algorithm": "rsa-sha2-512",
+   "keysize": 2048,
+   "notes": {
+    "info": [
+     "available since OpenSSH 7.2"
+    ],
+    "warn": [
+     "2048-bit modulus only provides 112-bits of symmetric strength"
+    ]
+   }
+  },
+  {
+   "algorithm": "rsa-sha2-256",
+   "keysize": 2048,
+   "notes": {
+    "info": [
+     "available since OpenSSH 7.2, Dropbear SSH 2020.79"
+    ],
+    "warn": [
+     "2048-bit modulus only provides 112-bits of symmetric strength"
+    ]
+   }
+  }
+ ],
+ "mac": [
+  {
+   "algorithm": "hmac-sha2-512",
+   "notes": {
+    "info": [
+     "available since OpenSSH 5.9, Dropbear SSH 2013.56"
+    ],
+    "warn": [
+     "using encrypt-and-MAC mode"
+    ]
+   }
+  },
+  {
+   "algorithm": "hmac-sha2-256",
+   "notes": {
+    "info": [
+     "available since OpenSSH 5.9, Dropbear SSH 2013.56"
+    ],
+    "warn": [
+     "using encrypt-and-MAC mode"
+    ]
+   }
+  }
+ ],
+ "recommendations": {},
+ "target": "ssh.dev.azure.com:22"
+}

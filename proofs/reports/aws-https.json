@@ -7,16 +7,16 @@
   }
  ],
  "Invocation": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults --jsonfile-pretty /out/report.json aws.amazon.com:443",
- "at": "60b4d57fcd9d:/home/testssl/bin/openssl.Linux.x86_64",
+ "at": "5d37778d7d2c:/home/testssl/bin/openssl.Linux.x86_64",
  "version": "3.2.5 ",
  "openssl": "OpenSSL 1.0.2-bad from Fri Mar 28 16:54:51 2025",
- "startTime": "1796490089",
+ "startTime": "1796495740",
  "scanResult": [
   {
    "targetHost": "aws.amazon.com",
-   "ip": "13.226.238.22",
+   "ip": "13.226.238.101",
    "port": "443",
-   "rDNS": "server-13-226-238-22.iad61.r.cloudfront.net.",
+   "rDNS": "server-13-226-238-101.iad61.r.cloudfront.net.",
    "service": "HTTP",
    "pretest": [
     {
@@ -116,7 +116,7 @@
     {
      "id": "TLS_session_ticket",
      "severity": "INFO",
-     "finding": "valid for 64396 seconds only (<daily)"
+     "finding": "valid for 47947 seconds only (<daily)"
     },
     {
      "id": "SSL_sessionID_support",
@@ -478,7 +478,7 @@
     {
      "id": "TLS_session_ticket",
      "severity": "INFO",
-     "finding": "valid for 64327 seconds only (<daily)"
+     "finding": "valid for 69478 seconds only (<daily)"
     },
     {
      "id": "SSL_sessionID_support",
@@ -840,7 +840,7 @@
     {
      "id": "TLS_session_ticket",
      "severity": "INFO",
-     "finding": "valid for 53457 seconds only (<daily)"
+     "finding": "valid for 58604 seconds only (<daily)"
     },
     {
      "id": "SSL_sessionID_support",
@@ -1100,9 +1100,9 @@
   },
   {
    "targetHost": "aws.amazon.com",
-   "ip": "13.226.238.101",
+   "ip": "13.226.238.22",
    "port": "443",
-   "rDNS": "server-13-226-238-101.iad61.r.cloudfront.net.",
+   "rDNS": "server-13-226-238-22.iad61.r.cloudfront.net.",
    "service": "HTTP",
    "pretest": [
     {
@@ -1202,7 +1202,7 @@
     {
      "id": "TLS_session_ticket",
      "severity": "INFO",
-     "finding": "valid for 64187 seconds only (<daily)"
+     "finding": "valid for 58533 seconds only (<daily)"
     },
     {
      "id": "SSL_sessionID_support",
@@ -1461,5 +1461,5 @@
    "rating": []
   }
  ],
- "scanTime": 281
+ "scanTime": 284
 }

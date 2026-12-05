@@ -1,0 +1,365 @@
+{
+ "additional_notes": [],
+ "banner": {
+  "comments": null,
+  "protocol": "2.0",
+  "raw": "SSH-2.0-Twisted_20.3.0+lp11",
+  "software": "Twisted_20.3.0+lp11"
+ },
+ "compression": [
+  "none",
+  "zlib"
+ ],
+ "cves": [],
+ "enc": [
+  {
+   "algorithm": "aes256-ctr",
+   "notes": {
+    "info": [
+     "available since OpenSSH 3.7, Dropbear SSH 0.52"
+    ]
+   }
+  },
+  {
+   "algorithm": "aes256-cbc",
+   "notes": {
+    "info": [
+     "available since OpenSSH 2.3.0, Dropbear SSH 0.47"
+    ],
+    "warn": [
+     "using weak cipher mode"
+    ]
+   }
+  },
+  {
+   "algorithm": "aes192-ctr",
+   "notes": {
+    "info": [
+     "available since OpenSSH 3.7"
+    ]
+   }
+  },
+  {
+   "algorithm": "aes192-cbc",
+   "notes": {
+    "info": [
+     "available since OpenSSH 2.3.0"
+    ],
+    "warn": [
+     "using weak cipher mode"
+    ]
+   }
+  },
+  {
+   "algorithm": "aes128-ctr",
+   "notes": {
+    "info": [
+     "available since OpenSSH 3.7, Dropbear SSH 0.52"
+    ]
+   }
+  },
+  {
+   "algorithm": "aes128-cbc",
+   "notes": {
+    "info": [
+     "available since OpenSSH 2.3.0, Dropbear SSH 0.28"
+    ],
+    "warn": [
+     "using weak cipher mode"
+    ]
+   }
+  },
+  {
+   "algorithm": "cast128-cbc",
+   "notes": {
+    "fail": [
+     "using weak & deprecated CAST cipher"
+    ],
+    "info": [
+     "available since OpenSSH 2.1.0"
+    ],
+    "warn": [
+     "using weak cipher mode",
+     "using small 64-bit block size"
+    ]
+   }
+  },
+  {
+   "algorithm": "blowfish-cbc",
+   "notes": {
+    "fail": [
+     "using weak & deprecated Blowfish cipher"
+    ],
+    "info": [
+     "available since OpenSSH 1.2.2, Dropbear SSH 0.28"
+    ],
+    "warn": [
+     "using weak cipher mode",
+     "using small 64-bit block size"
+    ]
+   }
+  },
+  {
+   "algorithm": "3des-cbc",
+   "notes": {
+    "fail": [
+     "using broken & deprecated 3DES cipher"
+    ],
+    "info": [
+     "available since OpenSSH 1.2.2, Dropbear SSH 0.28"
+    ],
+    "warn": [
+     "using weak cipher mode",
+     "using small 64-bit block size"
+    ]
+   }
+  }
+ ],
+ "fingerprints": [
+  {
+   "hash": "UNOzlP66WpDuEo34Wgs8mewypV0UzqHLsIFoqwe8dYo",
+   "hash_alg": "SHA256",
+   "hostkey": "ssh-rsa"
+  },
+  {
+   "hash": "df:b0:16:7e:55:54:96:58:79:85:ba:e2:c3:72:d9:09",
+   "hash_alg": "MD5",
+   "hostkey": "ssh-rsa"
+  }
+ ],
+ "kex": [
+  {
+   "algorithm": "mlkem768x25519-sha256",
+   "notes": {
+    "info": [
+     "default key exchange since OpenSSH 10.0",
+     "hybrid key exchange based on post-quantum resistant algorithm and proven conventional X25519 algorithm",
+     "available since OpenSSH 9.9"
+    ]
+   }
+  },
+  {
+   "algorithm": "curve25519-sha256",
+   "notes": {
+    "info": [
+     "default key exchange from OpenSSH 7.4 to 8.9",
+     "available since OpenSSH 7.4, Dropbear SSH 2018.76"
+    ],
+    "warn": [
+     "does not provide protection against post-quantum attacks"
+    ]
+   }
+  },
+  {
+   "algorithm": "curve25519-sha256@libssh.org",
+   "notes": {
+    "info": [
+     "default key exchange from OpenSSH 6.5 to 7.3",
+     "available since OpenSSH 6.4, Dropbear SSH 2013.62"
+    ],
+    "warn": [
+     "does not provide protection against post-quantum attacks"
+    ]
+   }
+  },
+  {
+   "algorithm": "ecdh-sha2-nistp256",
+   "notes": {
+    "fail": [
+     "using elliptic curves that are suspected as being backdoored by the U.S. National Security Agency"
+    ],
+    "info": [
+     "available since OpenSSH 5.7, Dropbear SSH 2013.62"
+    ],
+    "warn": [
+     "does not provide protection against post-quantum attacks"
+    ]
+   }
+  },
+  {
+   "algorithm": "ecdh-sha2-nistp384",
+   "notes": {
+    "fail": [
+     "using elliptic curves that are suspected as being backdoored by the U.S. National Security Agency"
+    ],
+    "info": [
+     "available since OpenSSH 5.7, Dropbear SSH 2013.62"
+    ],
+    "warn": [
+     "does not provide protection against post-quantum attacks"
+    ]
+   }
+  },
+  {
+   "algorithm": "ecdh-sha2-nistp521",
+   "notes": {
+    "fail": [
+     "using elliptic curves that are suspected as being backdoored by the U.S. National Security Agency"
+    ],
+    "info": [
+     "available since OpenSSH 5.7, Dropbear SSH 2013.62"
+    ],
+    "warn": [
+     "does not provide protection against post-quantum attacks"
+    ]
+   }
+  },
+  {
+   "algorithm": "diffie-hellman-group-exchange-sha256",
+   "keysize": 2048,
+   "notes": {
+    "info": [
+     "available since OpenSSH 4.4"
+    ],
+    "warn": [
+     "does not provide protection against post-quantum attacks",
+     "2048-bit modulus only provides 112-bits of symmetric strength"
+    ]
+   }
+  },
+  {
+   "algorithm": "diffie-hellman-group-exchange-sha1",
+   "keysize": 2048,
+   "notes": {
+    "fail": [
+     "using broken SHA-1 hash algorithm"
+    ],
+    "info": [
+     "available since OpenSSH 2.3.0"
+    ],
+    "warn": [
+     "does not provide protection against post-quantum attacks",
+     "2048-bit modulus only provides 112-bits of symmetric strength"
+    ]
+   }
+  },
+  {
+   "algorithm": "diffie-hellman-group14-sha1",
+   "notes": {
+    "fail": [
+     "using broken SHA-1 hash algorithm"
+    ],
+    "info": [
+     "available since OpenSSH 3.9, Dropbear SSH 0.53"
+    ],
+    "warn": [
+     "2048-bit modulus only provides 112-bits of symmetric strength",
+     "does not provide protection against post-quantum attacks"
+    ]
+   }
+  },
+  {
+   "algorithm": "ext-info-s",
+   "notes": {
+    "info": [
+     "pseudo-algorithm that denotes the peer supports RFC8308 extensions",
+     "available since OpenSSH 9.6"
+    ]
+   }
+  }
+ ],
+ "key": [
+  {
+   "algorithm": "rsa-sha2-512",
+   "keysize": 2048,
+   "notes": {
+    "info": [
+     "available since OpenSSH 7.2"
+    ],
+    "warn": [
+     "2048-bit modulus only provides 112-bits of symmetric strength"
+    ]
+   }
+  },
+  {
+   "algorithm": "rsa-sha2-256",
+   "keysize": 2048,
+   "notes": {
+    "info": [
+     "available since OpenSSH 7.2, Dropbear SSH 2020.79"
+    ],
+    "warn": [
+     "2048-bit modulus only provides 112-bits of symmetric strength"
+    ]
+   }
+  },
+  {
+   "algorithm": "ssh-rsa",
+   "keysize": 2048,
+   "notes": {
+    "fail": [
+     "using broken SHA-1 hash algorithm"
+    ],
+    "info": [
+     "deprecated in OpenSSH 8.8: https://www.openssh.com/txt/release-8.8",
+     "available since OpenSSH 2.5.0, Dropbear SSH 0.28"
+    ],
+    "warn": [
+     "2048-bit modulus only provides 112-bits of symmetric strength"
+    ]
+   }
+  }
+ ],
+ "mac": [
+  {
+   "algorithm": "hmac-sha2-512",
+   "notes": {
+    "info": [
+     "available since OpenSSH 5.9, Dropbear SSH 2013.56"
+    ],
+    "warn": [
+     "using encrypt-and-MAC mode"
+    ]
+   }
+  },
+  {
+   "algorithm": "hmac-sha2-384",
+   "notes": {
+    "warn": [
+     "using encrypt-and-MAC mode"
+    ]
+   }
+  },
+  {
+   "algorithm": "hmac-sha2-256",
+   "notes": {
+    "info": [
+     "available since OpenSSH 5.9, Dropbear SSH 2013.56"
+    ],
+    "warn": [
+     "using encrypt-and-MAC mode"
+    ]
+   }
+  },
+  {
+   "algorithm": "hmac-sha1",
+   "notes": {
+    "fail": [
+     "using broken SHA-1 hash algorithm"
+    ],
+    "info": [
+     "available since OpenSSH 2.1.0, Dropbear SSH 0.28"
+    ],
+    "warn": [
+     "using encrypt-and-MAC mode"
+    ]
+   }
+  },
+  {
+   "algorithm": "hmac-md5",
+   "notes": {
+    "fail": [
+     "using broken MD5 hash algorithm"
+    ],
+    "info": [
+     "available since OpenSSH 2.1.0, Dropbear SSH 0.28"
+    ],
+    "warn": [
+     "using encrypt-and-MAC mode"
+    ]
+   }
+  }
+ ],
+ "recommendations": {},
+ "target": "git.launchpad.net:22"
+}

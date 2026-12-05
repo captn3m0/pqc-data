@@ -7,10 +7,10 @@
   }
  ],
  "Invocation": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults --jsonfile-pretty /out/report.json www.apple.com:443",
- "at": "141ad3b6dc04:/home/testssl/bin/openssl.Linux.x86_64",
+ "at": "2566c03e769e:/home/testssl/bin/openssl.Linux.x86_64",
  "version": "3.2.5 ",
  "openssl": "OpenSSL 1.0.2-bad from Fri Mar 28 16:54:51 2025",
- "startTime": "1796490093",
+ "startTime": "1796495747",
  "scanResult": [
   {
    "targetHost": "www.apple.com",
@@ -231,7 +231,7 @@
     {
      "id": "cert_expirationStatus",
      "severity": "OK",
-     "finding": "159 >= 60 days"
+     "finding": "158 >= 60 days"
     },
     {
      "id": "cert_notBefore",

@@ -7,14 +7,14 @@
   }
  ],
  "Invocation": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults --jsonfile-pretty /out/report.json www.mozilla.org:443",
- "at": "d2abd6d5177b:/home/testssl/bin/openssl.Linux.x86_64",
+ "at": "75c41bebb537:/home/testssl/bin/openssl.Linux.x86_64",
  "version": "3.2.5 ",
  "openssl": "OpenSSL 1.0.2-bad from Fri Mar 28 16:54:51 2025",
- "startTime": "1796490242",
+ "startTime": "1796495933",
  "scanResult": [
   {
    "targetHost": "www.mozilla.org",
-   "ip": "140.248.151.19",
+   "ip": "146.75.31.19",
    "port": "443",
    "rDNS": "--",
    "service": "HTTP",
@@ -136,7 +136,7 @@
     {
      "id": "TLS_timestamp",
      "severity": "INFO",
-     "finding": "off by -1 seconds from your localtime"
+     "finding": "off by 0 seconds from your localtime"
     },
     {
      "id": "certificate_compression",
@@ -550,5 +550,5 @@
    "rating": []
   }
  ],
- "scanTime": 70
+ "scanTime": 26
 }
