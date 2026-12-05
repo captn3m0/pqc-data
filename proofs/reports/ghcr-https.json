@@ -1,0 +1,379 @@
+{
+ "clientProblem1": [
+  {
+   "id": "engine_problem",
+   "severity": "WARN",
+   "finding": "No engine or GOST support via engine with your /home/testssl/bin/openssl.Linux.x86_64"
+  }
+ ],
+ "Invocation": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults --jsonfile-pretty /out/report.json ghcr.io:443",
+ "at": "3f7fa6ac6755:/home/testssl/bin/openssl.Linux.x86_64",
+ "version": "3.2.5 ",
+ "openssl": "OpenSSL 1.0.2-bad from Fri Mar 28 16:54:51 2025",
+ "startTime": "1796490129",
+ "scanResult": [
+  {
+   "targetHost": "ghcr.io",
+   "ip": "4.149.173.82",
+   "port": "443",
+   "rDNS": "--",
+   "service": "HTTP",
+   "pretest": [
+    {
+     "id": "pre_128cipher",
+     "severity": "INFO",
+     "finding": "No 128 cipher limit bug"
+    }
+   ],
+   "protocols": [
+    {
+     "id": "SSLv2",
+     "severity": "OK",
+     "finding": "not offered"
+    },
+    {
+     "id": "SSLv3",
+     "severity": "OK",
+     "finding": "not offered"
+    },
+    {
+     "id": "TLS1",
+     "severity": "INFO",
+     "finding": "not offered"
+    },
+    {
+     "id": "TLS1_1",
+     "severity": "INFO",
+     "finding": "not offered"
+    },
+    {
+     "id": "TLS1_2",
+     "severity": "OK",
+     "finding": "offered"
+    },
+    {
+     "id": "TLS1_3",
+     "severity": "OK",
+     "finding": "offered with final"
+    },
+    {
+     "id": "NPN",
+     "severity": "INFO",
+     "finding": "not offered"
+    },
+    {
+     "id": "ALPN_HTTP2",
+     "severity": "OK",
+     "finding": "h2"
+    },
+    {
+     "id": "ALPN",
+     "severity": "INFO",
+     "finding": "http/1.1"
+    }
+   ],
+   "grease": [],
+   "ciphers": [],
+   "serverPreferences": [],
+   "fs": [
+    {
+     "id": "FS",
+     "severity": "OK",
+     "finding": "offered"
+    },
+    {
+     "id": "FS_ciphers",
+     "severity": "INFO",
+     "finding": "TLS_AES_256_GCM_SHA384 TLS_CHACHA20_POLY1305_SHA256 ECDHE-RSA-AES256-GCM-SHA384 ECDHE-RSA-AES256-SHA384 ECDHE-RSA-CHACHA20-POLY1305 TLS_AES_128_GCM_SHA256 ECDHE-RSA-AES128-GCM-SHA256 ECDHE-RSA-AES128-SHA256"
+    },
+    {
+     "id": "FS_KEMs",
+     "severity": "MEDIUM",
+     "finding": "No KEMs offered, no PQ safe key exchange"
+    },
+    {
+     "id": "FS_ECDHE_curves",
+     "severity": "OK",
+     "finding": "prime256v1 X25519"
+    },
+    {
+     "id": "FS_TLS12_sig_algs",
+     "severity": "INFO",
+     "finding": "RSA-PSS-RSAE+SHA256 RSA-PSS-RSAE+SHA384 RSA-PSS-RSAE+SHA512 RSA+SHA256 RSA+SHA384 RSA+SHA512 RSA+SHA224"
+    },
+    {
+     "id": "FS_TLS13_sig_algs",
+     "severity": "INFO",
+     "finding": "RSA-PSS-RSAE+SHA256 RSA-PSS-RSAE+SHA384 RSA-PSS-RSAE+SHA512"
+    }
+   ],
+   "serverDefaults": [
+    {
+     "id": "TLS_extensions",
+     "severity": "INFO",
+     "finding": "'server name/#0' 'max fragment length/#1' 'supported_groups/#10' 'EC point formats/#11' 'application layer protocol negotiation/#16' 'encrypt-then-mac/#22' 'extended master secret/#23' 'supported versions/#43' 'key share/#51' 'renegotiation info/#65281'"
+    },
+    {
+     "id": "TLS_session_ticket",
+     "severity": "INFO",
+     "finding": "no -- no lifetime advertised"
+    },
+    {
+     "id": "SSL_sessionID_support",
+     "severity": "INFO",
+     "finding": "no"
+    },
+    {
+     "id": "sessionresumption_ticket",
+     "severity": "INFO",
+     "finding": "not supported"
+    },
+    {
+     "id": "sessionresumption_ID",
+     "severity": "INFO",
+     "finding": "No Session ID, no resumption"
+    },
+    {
+     "id": "TLS_timestamp",
+     "severity": "INFO",
+     "finding": "random"
+    },
+    {
+     "id": "certificate_compression",
+     "severity": "INFO",
+     "finding": "none"
+    },
+    {
+     "id": "clientAuth",
+     "severity": "INFO",
+     "finding": "none"
+    },
+    {
+     "id": "cert_numbers",
+     "severity": "INFO",
+     "finding": "1"
+    },
+    {
+     "id": "cert_signatureAlgorithm",
+     "severity": "OK",
+     "finding": "SHA256 with RSA"
+    },
+    {
+     "id": "cert_keySize",
+     "severity": "OK",
+     "finding": "RSA 4096 bits (exponent is 65537)"
+    },
+    {
+     "id": "cert_keyUsage",
+     "severity": "INFO",
+     "finding": "Digital Signature, Key Encipherment"
+    },
+    {
+     "id": "cert_extKeyUsage",
+     "severity": "INFO",
+     "finding": "TLS Web Server Authentication"
+    },
+    {
+     "id": "cert_serialNumber",
+     "severity": "INFO",
+     "finding": "1F3161968B72C4BEF070014681749CD3"
+    },
+    {
+     "id": "cert_serialNumberLen",
+     "severity": "INFO",
+     "finding": "16"
+    },
+    {
+     "id": "cert_fingerprintSHA1",
+     "severity": "INFO",
+     "finding": "02580D7FE000977E0F61302269EE8920BB610F13"
+    },
+    {
+     "id": "cert_fingerprintSHA256",
+     "severity": "INFO",
+     "finding": "19801E1FCFC7EBC15E8CF376CF9D3466AEC3384D16E241085718AF1111719052"
+    },
+    {
+     "id": "cert",
+     "severity": "INFO",
+     "finding": "-----BEGIN CERTIFICATE-----\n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\n-----END CERTIFICATE-----"
+    },
+    {
+     "id": "cert_commonName",
+     "severity": "OK",
+     "finding": "*.ghcr.io"
+    },
+    {
+     "id": "cert_commonName_wo_SNI",
+     "severity": "INFO",
+     "finding": "*.registry.github.com"
+    },
+    {
+     "id": "cert_subjectAltName",
+     "severity": "INFO",
+     "finding": "*.ghcr.io ghcr.io"
+    },
+    {
+     "id": "cert_trust",
+     "severity": "OK",
+     "finding": "Ok via SAN (SNI mandatory)"
+    },
+    {
+     "id": "cert_trust_wildcard",
+     "severity": "LOW",
+     "finding": "trust is via wildcard"
+    },
+    {
+     "id": "cert_chain_of_trust",
+     "severity": "OK",
+     "finding": "passed."
+    },
+    {
+     "id": "cert_certificatePolicies_EV",
+     "severity": "INFO",
+     "finding": "no"
+    },
+    {
+     "id": "cert_expirationStatus",
+     "severity": "MEDIUM",
+     "finding": "expires < 60 days (31)"
+    },
+    {
+     "id": "cert_notBefore",
+     "severity": "INFO",
+     "finding": "2026-10-08 00:00"
+    },
+    {
+     "id": "cert_notAfter",
+     "severity": "MEDIUM",
+     "finding": "2027-01-05 23:59"
+    },
+    {
+     "id": "cert_extlifeSpan",
+     "severity": "OK",
+     "finding": "certificate has no extended life time according to browser forum"
+    },
+    {
+     "id": "cert_eTLS",
+     "severity": "INFO",
+     "finding": "not present"
+    },
+    {
+     "id": "cert_crlDistributionPoints",
+     "severity": "INFO",
+     "finding": "--"
+    },
+    {
+     "id": "cert_ocspURL",
+     "severity": "INFO",
+     "finding": "http://ocsp.sectigo.com"
+    },
+    {
+     "id": "OCSP_stapling",
+     "severity": "LOW",
+     "finding": "not offered"
+    },
+    {
+     "id": "cert_mustStapleExtension",
+     "severity": "INFO",
+     "finding": "--"
+    },
+    {
+     "id": "DNS_CAArecord",
+     "severity": "OK",
+     "finding": "issue=digicert.com, issue=sectigo.com, issuewild=digicert.com, issuewild=sectigo.com"
+    },
+    {
+     "id": "certificate_transparency",
+     "severity": "OK",
+     "finding": "yes (certificate extension)"
+    },
+    {
+     "id": "certs_countServer",
+     "severity": "INFO",
+     "finding": "3"
+    },
+    {
+     "id": "certs_list_ordering_problem",
+     "severity": "INFO",
+     "finding": "no"
+    },
+    {
+     "id": "cert_caIssuers",
+     "severity": "INFO",
+     "finding": "Sectigo Public Server Authentication CA DV R36 (Sectigo Limited from GB)"
+    },
+    {
+     "id": "intermediate_cert <#1>",
+     "severity": "INFO",
+     "finding": "-----BEGIN CERTIFICATE-----\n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\n-----END CERTIFICATE-----"
+    },
+    {
+     "id": "intermediate_cert_fingerprintSHA256 <#1>",
+     "severity": "INFO",
+     "finding": "8C54C334B66BA4E426772AF4A3F9136C19A1AEC729FDB28C535C07A5A4EF22E0"
+    },
+    {
+     "id": "intermediate_cert_notBefore <#1>",
+     "severity": "INFO",
+     "finding": "2021-03-22 00:00"
+    },
+    {
+     "id": "intermediate_cert_notAfter <#1>",
+     "severity": "OK",
+     "finding": "2036-03-21 23:59"
+    },
+    {
+     "id": "intermediate_cert_expiration <#1>",
+     "severity": "OK",
+     "finding": "ok > 40 days"
+    },
+    {
+     "id": "intermediate_cert_chain <#1>",
+     "severity": "INFO",
+     "finding": "Sectigo Public Server Authentication CA DV R36 <-- Sectigo Public Server Authentication Root R46"
+    },
+    {
+     "id": "intermediate_cert <#2>",
+     "severity": "INFO",
+     "finding": "-----BEGIN CERTIFICATE-----\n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\n-----END CERTIFICATE-----"
+    },
+    {
+     "id": "intermediate_cert_fingerprintSHA256 <#2>",
+     "severity": "INFO",
+     "finding": "92F351BF3D54164DFA8DD8F9E1139D3150349786485D2B9EECD00E2971C1E6C5"
+    },
+    {
+     "id": "intermediate_cert_notBefore <#2>",
+     "severity": "INFO",
+     "finding": "2021-03-22 00:00"
+    },
+    {
+     "id": "intermediate_cert_notAfter <#2>",
+     "severity": "OK",
+     "finding": "2038-01-18 23:59"
+    },
+    {
+     "id": "intermediate_cert_expiration <#2>",
+     "severity": "OK",
+     "finding": "ok > 40 days"
+    },
+    {
+     "id": "intermediate_cert_chain <#2>",
+     "severity": "INFO",
+     "finding": "Sectigo Public Server Authentication Root R46 <-- USERTrust RSA Certification Authority"
+    },
+    {
+     "id": "intermediate_cert_badOCSP",
+     "severity": "OK",
+     "finding": "intermediate certificate(s) is/are ok"
+    }
+   ],
+   "vulnerabilities": [],
+   "cipherTests": [],
+   "browserSimulations": [],
+   "rating": []
+  }
+ ],
+ "scanTime": 26
+}

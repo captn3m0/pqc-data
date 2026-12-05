@@ -1,0 +1,374 @@
+{
+ "clientProblem1": [
+  {
+   "id": "engine_problem",
+   "severity": "WARN",
+   "finding": "No engine or GOST support via engine with your /home/testssl/bin/openssl.Linux.x86_64"
+  }
+ ],
+ "Invocation": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults --jsonfile-pretty /out/report.json azure.microsoft.com:443",
+ "at": "20684d8012f2:/home/testssl/bin/openssl.Linux.x86_64",
+ "version": "3.2.5 ",
+ "openssl": "OpenSSL 1.0.2-bad from Fri Mar 28 16:54:51 2025",
+ "startTime": "1796490094",
+ "scanResult": [
+  {
+   "targetHost": "azure.microsoft.com",
+   "ip": "23.45.138.4",
+   "port": "443",
+   "rDNS": "a23-45-138-4.deploy.static.akamaitechnologies.com.",
+   "service": "HTTP",
+   "pretest": [
+    {
+     "id": "pre_128cipher",
+     "severity": "INFO",
+     "finding": "No 128 cipher limit bug"
+    }
+   ],
+   "protocols": [
+    {
+     "id": "SSLv2",
+     "severity": "OK",
+     "finding": "not offered"
+    },
+    {
+     "id": "SSLv3",
+     "severity": "OK",
+     "finding": "not offered"
+    },
+    {
+     "id": "TLS1",
+     "severity": "INFO",
+     "finding": "not offered"
+    },
+    {
+     "id": "TLS1_1",
+     "severity": "INFO",
+     "finding": "not offered"
+    },
+    {
+     "id": "TLS1_2",
+     "severity": "OK",
+     "finding": "offered"
+    },
+    {
+     "id": "TLS1_3",
+     "severity": "OK",
+     "finding": "offered with final"
+    },
+    {
+     "id": "NPN",
+     "severity": "INFO",
+     "finding": "offered with http/1.1, http/1.0 (advertised)"
+    },
+    {
+     "id": "ALPN",
+     "severity": "INFO",
+     "finding": "http/1.1"
+    }
+   ],
+   "grease": [],
+   "ciphers": [],
+   "serverPreferences": [],
+   "fs": [
+    {
+     "id": "FS",
+     "severity": "OK",
+     "finding": "offered"
+    },
+    {
+     "id": "FS_ciphers",
+     "severity": "INFO",
+     "finding": "TLS_AES_256_GCM_SHA384 TLS_CHACHA20_POLY1305_SHA256 ECDHE-RSA-AES256-GCM-SHA384 ECDHE-RSA-AES256-SHA384 ECDHE-RSA-AES256-SHA ECDHE-RSA-CHACHA20-POLY1305 TLS_AES_128_GCM_SHA256 TLS_AES_128_CCM_SHA256 TLS_AES_128_CCM_8_SHA256 ECDHE-RSA-AES128-GCM-SHA256 ECDHE-RSA-AES128-SHA256 ECDHE-RSA-AES128-SHA"
+    },
+    {
+     "id": "FS_KEMs",
+     "severity": "OK",
+     "finding": "X25519MLKEM768"
+    },
+    {
+     "id": "FS_ECDHE_curves",
+     "severity": "OK",
+     "finding": "prime256v1 X25519"
+    },
+    {
+     "id": "FS_TLS12_sig_algs",
+     "severity": "LOW",
+     "finding": "RSA-PSS-RSAE+SHA256 RSA-PSS-RSAE+SHA384 RSA-PSS-RSAE+SHA512 RSA+SHA256 RSA+SHA384 RSA+SHA512 RSA+SHA224 RSA+SHA1"
+    },
+    {
+     "id": "FS_TLS13_sig_algs",
+     "severity": "INFO",
+     "finding": "RSA-PSS-RSAE+SHA256 RSA-PSS-RSAE+SHA384 RSA-PSS-RSAE+SHA512"
+    }
+   ],
+   "serverDefaults": [
+    {
+     "id": "TLS_extensions",
+     "severity": "INFO",
+     "finding": "'server name/#0' 'max fragment length/#1' 'status request/#5' 'supported_groups/#10' 'EC point formats/#11' 'application layer protocol negotiation/#16' 'extended master secret/#23' 'session ticket/#35' 'supported versions/#43' 'key share/#51' 'next protocol/#13172' 'renegotiation info/#65281'"
+    },
+    {
+     "id": "TLS_session_ticket",
+     "severity": "INFO",
+     "finding": "valid for 83100 seconds only (<daily)"
+    },
+    {
+     "id": "SSL_sessionID_support",
+     "severity": "INFO",
+     "finding": "yes"
+    },
+    {
+     "id": "sessionresumption_ticket",
+     "severity": "INFO",
+     "finding": "supported"
+    },
+    {
+     "id": "sessionresumption_ID",
+     "severity": "INFO",
+     "finding": "supported"
+    },
+    {
+     "id": "TLS_timestamp",
+     "severity": "INFO",
+     "finding": "random"
+    },
+    {
+     "id": "certificate_compression",
+     "severity": "INFO",
+     "finding": "none"
+    },
+    {
+     "id": "clientAuth",
+     "severity": "INFO",
+     "finding": "none"
+    },
+    {
+     "id": "cert_numbers",
+     "severity": "INFO",
+     "finding": "1"
+    },
+    {
+     "id": "cert_signatureAlgorithm",
+     "severity": "OK",
+     "finding": "SHA384 with RSA"
+    },
+    {
+     "id": "cert_keySize",
+     "severity": "INFO",
+     "finding": "RSA 2048 bits (exponent is 65537)"
+    },
+    {
+     "id": "cert_keyUsage",
+     "severity": "INFO",
+     "finding": "Digital Signature, Key Encipherment"
+    },
+    {
+     "id": "cert_extKeyUsage",
+     "severity": "INFO",
+     "finding": "TLS Web Server Authentication"
+    },
+    {
+     "id": "cert_serialNumber",
+     "severity": "INFO",
+     "finding": "430110645FD7DB13BF1FE4915F00000110645F"
+    },
+    {
+     "id": "cert_serialNumberLen",
+     "severity": "INFO",
+     "finding": "19"
+    },
+    {
+     "id": "cert_fingerprintSHA1",
+     "severity": "INFO",
+     "finding": "82B3C16903D8F508E4C7381C5C92D766DF9E313E"
+    },
+    {
+     "id": "cert_fingerprintSHA256",
+     "severity": "INFO",
+     "finding": "24A3FAC35C47C79E269ABEA4DAE6DA73471C59314BE901E2A4CAC02FC26FF25F"
+    },
+    {
+     "id": "cert",
+     "severity": "INFO",
+     "finding": "-----BEGIN CERTIFICATE-----\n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\n-----END CERTIFICATE-----"
+    },
+    {
+     "id": "cert_commonName",
+     "severity": "OK",
+     "finding": "azure.microsoft.com"
+    },
+    {
+     "id": "cert_commonName_wo_SNI",
+     "severity": "INFO",
+     "finding": "azure.microsoft.com"
+    },
+    {
+     "id": "cert_subjectAltName",
+     "severity": "INFO",
+     "finding": "dialtone.azure.microsoft.com azure.microsoft.com"
+    },
+    {
+     "id": "cert_trust",
+     "severity": "OK",
+     "finding": "Ok via SAN and CN (same w/o SNI)"
+    },
+    {
+     "id": "cert_chain_of_trust",
+     "severity": "OK",
+     "finding": "passed."
+    },
+    {
+     "id": "cert_certificatePolicies_EV",
+     "severity": "INFO",
+     "finding": "no"
+    },
+    {
+     "id": "cert_expirationStatus",
+     "severity": "OK",
+     "finding": "118 >= 60 days"
+    },
+    {
+     "id": "cert_notBefore",
+     "severity": "INFO",
+     "finding": "2026-09-16 19:05"
+    },
+    {
+     "id": "cert_notAfter",
+     "severity": "OK",
+     "finding": "2027-04-02 19:05"
+    },
+    {
+     "id": "cert_extlifeSpan",
+     "severity": "OK",
+     "finding": "certificate has no extended life time according to browser forum"
+    },
+    {
+     "id": "cert_eTLS",
+     "severity": "INFO",
+     "finding": "not present"
+    },
+    {
+     "id": "cert_crlDistributionPoints",
+     "severity": "INFO",
+     "finding": "http://www.microsoft.com/pkiops/crl/partition/Microsoft%20TLS%20G2%20RSA%20CA%20OCSP%2004_Partition00094.crl http://crl2.microsoft.com/pkiops/crl/partition/Microsoft%20TLS%20G2%20RSA%20CA%20OCSP%2004_Partition00094.crl"
+    },
+    {
+     "id": "cert_ocspURL",
+     "severity": "INFO",
+     "finding": "http://oneocsp.microsoft.com/ocsp"
+    },
+    {
+     "id": "OCSP_stapling",
+     "severity": "OK",
+     "finding": "offered"
+    },
+    {
+     "id": "cert_ocspRevoked",
+     "severity": "OK",
+     "finding": "not revoked"
+    },
+    {
+     "id": "cert_mustStapleExtension",
+     "severity": "INFO",
+     "finding": "--"
+    },
+    {
+     "id": "DNS_CAArecord",
+     "severity": "OK",
+     "finding": "contactemail=caarecordaware@microsoft.com"
+    },
+    {
+     "id": "certificate_transparency",
+     "severity": "OK",
+     "finding": "yes (certificate extension)"
+    },
+    {
+     "id": "certs_countServer",
+     "severity": "INFO",
+     "finding": "3"
+    },
+    {
+     "id": "certs_list_ordering_problem",
+     "severity": "INFO",
+     "finding": "no"
+    },
+    {
+     "id": "cert_caIssuers",
+     "severity": "INFO",
+     "finding": "Microsoft TLS G2 RSA CA OCSP 04 (Microsoft Corporation from US)"
+    },
+    {
+     "id": "intermediate_cert <#1>",
+     "severity": "INFO",
+     "finding": "-----BEGIN CERTIFICATE-----\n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\n-----END CERTIFICATE-----"
+    },
+    {
+     "id": "intermediate_cert_fingerprintSHA256 <#1>",
+     "severity": "INFO",
+     "finding": "AC8EA9F2874FD368A3E778B1A0B165EE898DB9B9687C17EDCDC76908AB58C82C"
+    },
+    {
+     "id": "intermediate_cert_notBefore <#1>",
+     "severity": "INFO",
+     "finding": "2025-08-01 20:02"
+    },
+    {
+     "id": "intermediate_cert_notAfter <#1>",
+     "severity": "OK",
+     "finding": "2029-06-03 20:02"
+    },
+    {
+     "id": "intermediate_cert_expiration <#1>",
+     "severity": "OK",
+     "finding": "ok > 40 days"
+    },
+    {
+     "id": "intermediate_cert_chain <#1>",
+     "severity": "INFO",
+     "finding": "Microsoft TLS G2 RSA CA OCSP 04 <-- Microsoft TLS RSA Root G2"
+    },
+    {
+     "id": "intermediate_cert <#2>",
+     "severity": "INFO",
+     "finding": "-----BEGIN CERTIFICATE-----\nMIIFiTCCBHGgAwIBAgIQCwxrLEZpF7BHc8ZH1K/AyDANBgkqhkiG9w0BAQwFADBhMQswCQYDVQQGEwJVUzEVMBMGA1UEChMMRGlnaUNlcnQgSW5jMRkwFwYDVQQLExB3d3cuZGlnaWNlcnQuY29tMSAwHgYDVQQDExdEaWdpQ2VydCBHbG9iYWwgUm9vdCBHMjAeFw0yNTA1MjEwMDAwMDBaFw0yOTA2MTkyMzU5NTlaMFExCzAJBgNVBAYTAlVTMR4wHAYDVQQKExVNaWNyb3NvZnQgQ29ycG9yYXRpb24xIjAgBgNVBAMTGU1pY3Jvc29mdCBUTFMgUlNBIFJvb3QgRzIwggIiMA0GCSqGSIb3DQEBAQUAA4ICDwAwggIKAoICAQDf6oufR+EoEHGvQdYZ25JX3mur5i7erTpgg7cTmKxbuTILe+ufcidrXUCrvhgGk7IN0hLtuHT1fy/qqBeU9jMWV4reIHwh3bfarN5OZLBazUt18+8CZE3tUtqjjwTokfjX+z8Z/U5FOV7oKcPW8mevswCUwY3h8EoYmDn6wAmEM0EFAwWr9HXhU6UhklxETOZgV6SQApfH1diTBDJK7YVR7dbFuqA/Noovb0w5qARpIoQ7dRT32T60qdAHQTiBfkZIHegZ5nC4oKoY3XK/fn21bE4ZcBGEBBOB1GL9nGvxHN3/7Kfg5seNMUu/8mszzNGMtv6xG6NKqF8OfzF2OD8HR2wBqKylFNqCsF8fbLyJGsASKst7lx8oLjEWilNMdWb5fQHWwmCqZY8xnnLLzJst5UQZk1erbo7C2S5lsHIt56HDoX5JHVln1gnUGBJtwJVFeMnxYGrk9u4GJDtzSloRwj6XYcB47u8TpzDiSjgt7lgXEyC3NirfCzK0wjixkd0SsEW2fMCxHWKhnd1xEhWWAZ0KCfWx3bPZ4DhCNPZptsOvFnP+1EP4Q+RY+U+z8+zWPZQ6QDgVqwyG0GTOGmPohJRVCVq2BLbRPpoVx2QRgNAbgg5N/0WesmUHJR/bmsjG7NZbhVAEnxzLXSCCZ5554t/o8uhvxCByMIblnXUnNQIDAQABo4IBSzCCAUcwDwYDVR0TAQH/BAUwAwEB/zAdBgNVHQ4EFgQU3pGGSLehMVkx8UtfB6nciHnaqHYwHwYDVR0jBBgwFoAUTiJUIBiV5uNu5g/6+rkS7QYXjzkwDgYDVR0PAQH/BAQDAgGGMBMGA1UdJQQMMAoGCCsGAQUFBwMBMHYGCCsGAQUFBwEBBGowaDAkBggrBgEFBQcwAYYYaHR0cDovL29jc3AuZGlnaWNlcnQuY29tMEAGCCsGAQUFBzAChjRodHRwOi8vY2FjZXJ0cy5kaWdpY2VydC5jb20vRGlnaUNlcnRHbG9iYWxSb290RzIuY3J0MEIGA1UdHwQ7MDkwN6A1oDOGMWh0dHA6Ly9jcmwzLmRpZ2ljZXJ0LmNvbS9EaWdpQ2VydEdsb2JhbFJvb3RHMi5jcmwwEwYDVR0gBAwwCjAIBgZngQwBAgIwDQYJKoZIhvcNAQEMBQADggEBAAu8tCs3dMVLpzYCNsav4RPMipqXG/zjRIzuVADl5EEaRvALdjT/mVViNaqtipwMWmLMQ8DL6kodvWsdr7EZJWac93luWyWAJIGFx3ktNV9CCXjtn+Jl1cQgUIIQj2o67RiOSImrpgn44YD8BnUWJyVaj7g6cGwYR/Bj9FMO2RU1IPORPRMBoOL6JAhFVnfRZ6kxQtBX/xomvsVD2FepY/+v8zrY9ntLEKKXoc9mvmdnCfm1TOerGSu/Ij193sb372M4LN1WxPkJUtrf44hv1W1r9whBL44+hjGf8XxK9dZhpEZGKO9XurBvktjSdyXte6YpzjtyeRHU4KdUbTUrpHo=\n-----END CERTIFICATE-----"
+    },
+    {
+     "id": "intermediate_cert_fingerprintSHA256 <#2>",
+     "severity": "INFO",
+     "finding": "DDCD1E8A20638D4AAFF7201BB1D56452ACD2C759F1686BDC38F73DD15732BDC2"
+    },
+    {
+     "id": "intermediate_cert_notBefore <#2>",
+     "severity": "INFO",
+     "finding": "2025-05-21 00:00"
+    },
+    {
+     "id": "intermediate_cert_notAfter <#2>",
+     "severity": "OK",
+     "finding": "2029-06-19 23:59"
+    },
+    {
+     "id": "intermediate_cert_expiration <#2>",
+     "severity": "OK",
+     "finding": "ok > 40 days"
+    },
+    {
+     "id": "intermediate_cert_chain <#2>",
+     "severity": "INFO",
+     "finding": "Microsoft TLS RSA Root G2 <-- DigiCert Global Root G2"
+    },
+    {
+     "id": "intermediate_cert_badOCSP",
+     "severity": "OK",
+     "finding": "intermediate certificate(s) is/are ok"
+    }
+   ],
+   "vulnerabilities": [],
+   "cipherTests": [],
+   "browserSimulations": [],
+   "rating": []
+  }
+ ],
+ "scanTime": 75
+}
