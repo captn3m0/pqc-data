@@ -7,16 +7,16 @@
   }
  ],
  "Invocation": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults --jsonfile-pretty /out/report.json api.github.com:443",
- "at": "7d3fd42c8f5f:/home/testssl/bin/openssl.Linux.x86_64",
+ "at": "0234a10d1ac1:/home/testssl/bin/openssl.Linux.x86_64",
  "version": "3.2.5 ",
  "openssl": "OpenSSL 1.0.2-bad from Fri Mar 28 16:54:51 2025",
- "startTime": "1796495858",
+ "startTime": "1796527418",
  "scanResult": [
   {
    "targetHost": "api.github.com",
-   "ip": "20.29.134.17",
+   "ip": "140.82.114.5",
    "port": "443",
-   "rDNS": "--",
+   "rDNS": "lb-140-82-114-5-iad.github.com.",
    "service": "HTTP",
    "pretest": [
     {
@@ -176,7 +176,7 @@
     {
      "id": "cert_serialNumber <hostCert#1>",
      "severity": "INFO",
-     "finding": "870E707BCA1B6FAECAD4242C8005029A"
+     "finding": "BC011A66DE00B242BA33E6CF32D77D49"
     },
     {
      "id": "cert_serialNumberLen <hostCert#1>",
@@ -186,17 +186,17 @@
     {
      "id": "cert_fingerprintSHA1 <hostCert#1>",
      "severity": "INFO",
-     "finding": "7BB5567D521B7A72D5DD7C6F44E89F1F95221B11"
+     "finding": "8FC26C99B5A2B7FA3D84C1FF48B40FFDDE65146C"
     },
     {
      "id": "cert_fingerprintSHA256 <hostCert#1>",
      "severity": "INFO",
-     "finding": "F948860125446A8878F709C82D7512EC1B4DFB85FE004AEFE7AD33A03B645190"
+     "finding": "E3B7C33353ECA0A01936CC5F1B35C05CE00B0094DEA8C7E6ACB6D8E57D52825B"
     },
     {
      "id": "cert <hostCert#1>",
      "severity": "INFO",
-     "finding": "-----BEGIN CERTIFICATE-----\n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\n-----END CERTIFICATE-----"
+     "finding": "-----BEGIN CERTIFICATE-----\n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\n-----END CERTIFICATE-----"
     },
     {
      "id": "cert_commonName <hostCert#1>",
@@ -235,18 +235,18 @@
     },
     {
      "id": "cert_expirationStatus <hostCert#1>",
-     "severity": "MEDIUM",
-     "finding": "expires < 60 days (31)"
+     "severity": "OK",
+     "finding": "89 >= 60 days"
     },
     {
      "id": "cert_notBefore <hostCert#1>",
      "severity": "INFO",
-     "finding": "2026-10-08 00:00"
+     "finding": "2026-12-06 00:00"
     },
     {
      "id": "cert_notAfter <hostCert#1>",
-     "severity": "MEDIUM",
-     "finding": "2027-01-05 23:59"
+     "severity": "OK",
+     "finding": "2027-03-05 23:59"
     },
     {
      "id": "cert_extlifeSpan <hostCert#1>",
@@ -451,7 +451,7 @@
     {
      "id": "cert_expirationStatus <hostCert#2>",
      "severity": "MEDIUM",
-     "finding": "expires < 60 days (51)"
+     "finding": "expires < 60 days (50)"
     },
     {
      "id": "cert_notBefore <hostCert#2>",
@@ -590,5 +590,5 @@
    "rating": []
   }
  ],
- "scanTime": 71
+ "scanTime": 69
 }

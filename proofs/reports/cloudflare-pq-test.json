@@ -7,14 +7,14 @@
   }
  ],
  "Invocation": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults --jsonfile-pretty /out/report.json pq.cloudflareresearch.com:443",
- "at": "a90a47856644:/home/testssl/bin/openssl.Linux.x86_64",
+ "at": "f8f2f317abb4:/home/testssl/bin/openssl.Linux.x86_64",
  "version": "3.2.5 ",
  "openssl": "OpenSSL 1.0.2-bad from Fri Mar 28 16:54:51 2025",
- "startTime": "1796495763",
+ "startTime": "1796527322",
  "scanResult": [
   {
    "targetHost": "pq.cloudflareresearch.com",
-   "ip": "104.18.30.220",
+   "ip": "104.18.31.220",
    "port": "443",
    "rDNS": "--",
    "service": "HTTP",
@@ -136,7 +136,7 @@
     {
      "id": "TLS_timestamp",
      "severity": "INFO",
-     "finding": "off by -2 seconds from your localtime"
+     "finding": "off by -1 seconds from your localtime"
     },
     {
      "id": "certificate_compression",
@@ -581,7 +581,7 @@
   },
   {
    "targetHost": "pq.cloudflareresearch.com",
-   "ip": "104.18.31.220",
+   "ip": "104.18.30.220",
    "port": "443",
    "rDNS": "--",
    "service": "HTTP",
@@ -698,12 +698,12 @@
     {
      "id": "sessionresumption_ID",
      "severity": "INFO",
-     "finding": "supported"
+     "finding": "not supported"
     },
     {
      "id": "TLS_timestamp",
      "severity": "INFO",
-     "finding": "off by -2 seconds from your localtime"
+     "finding": "off by 0 seconds from your localtime"
     },
     {
      "id": "certificate_compression",
@@ -1147,5 +1147,5 @@
    "rating": []
   }
  ],
- "scanTime": 175
+ "scanTime": 59
 }

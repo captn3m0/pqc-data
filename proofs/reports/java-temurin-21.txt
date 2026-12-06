@@ -16,11 +16,11 @@ Transport Layer Security
                     [This legacy_version field MUST be ignored. The supported_versions extension is present and MUST be used instead.]
                     [Severity level: Chat]
                     [Group: Deprecated]
-            Random: 8534d9f2922a316011ca3268fd9ac9f987d04fce6b2d8dbd6f9912b83887a04d
-                GMT Unix Time: Oct 26, 2040 03:03:14.000000000 UTC
-                Random Bytes: 922a316011ca3268fd9ac9f987d04fce6b2d8dbd6f9912b83887a04d
+            Random: 547a44da22f351e27db1573522c51d4a5de1ba1e54e85c7ae430a33dfa6ca2fc
+                GMT Unix Time: Nov 29, 2014 22:12:42.000000000 UTC
+                Random Bytes: 22f351e27db1573522c51d4a5de1ba1e54e85c7ae430a33dfa6ca2fc
             Session ID Length: 32
-            Session ID: d7041a9f0cd49836853bfae26bbf58ce376ed111d649e3e58ca6e0b2f8ddd392
+            Session ID: fb0552b022c8099454cdbadf82cefa2525e34905f0c951e8dee0c77afe7e49b6
             Cipher Suites Length: 62
             Cipher Suites (31 suites)
                 Cipher Suite: TLS_AES_256_GCM_SHA384 (0x1302)
@@ -246,11 +246,11 @@ Transport Layer Security
                     Key Share Entry: Group: x25519, Key Exchange length: 32
                         Group: x25519 (29)
                         Key Exchange Length: 32
-                        Key Exchange: 558ff54bbe321ba5c9c9e890efb3dcdf553505fe9ed5bd594295d5b3765fc36d
+                        Key Exchange: f67ce8f8c6b112d218f8664384594489651bc7ec499800781e3f2c3d769b6851
                     Key Share Entry: Group: secp256r1, Key Exchange length: 65
                         Group: secp256r1 (23)
                         Key Exchange Length: 65
-                        Key Exchange: 04198effa241903e9f094dffca1e97bad7c90f9cc92d40f966b962b8ce2a6d222013bf3422d166c3f0fbaae8c64316c99f3362ec1f9ee1fcedd757bbef9df61ead
+                        Key Exchange: 04426415c00d724cff401d947f4ff75ea27f0c4b48d803472a4e40bdab444f206a536e696e3f28c7de53516566c4bc10d166c390f8a3ba9ce018c27aa040ae9cf0
             [JA4: t13i311100_1d947a95fc68_7e1102d2036b]
             [JA4_r […]: t13i311100_0032,0033,0038,0039,0040,0067,006a,006b,009e,009f,00a2,00a3,00ff,1301,1302,1303,c009,c00a,c013,c014,c023,c024,c027,c028,c02b,c02c,c02f,c030,cca8,cca9,ccaa_0005,000a,000b,000d,0011,0017,0023,002b,002d,0032,0033_0403,]
             [JA3 Fullstring […]: 771,4866-4865-4867-49196-49195-52393-49200-52392-49199-159-52394-163-158-162-49188-49192-49187-49191-107-106-103-64-49162-49172-49161-49171-57-56-51-50-255,5-10-11-17-23-35-13-43-45-50-51,29-23-24-25-30-256-257-258-25]

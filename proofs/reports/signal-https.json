@@ -7,10 +7,10 @@
   }
  ],
  "Invocation": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults --jsonfile-pretty /out/report.json signal.org:443",
- "at": "4ad3b52d6f2a:/home/testssl/bin/openssl.Linux.x86_64",
+ "at": "791f4585322d:/home/testssl/bin/openssl.Linux.x86_64",
  "version": "3.2.5 ",
  "openssl": "OpenSSL 1.0.2-bad from Fri Mar 28 16:54:51 2025",
- "startTime": "1796495989",
+ "startTime": "1796527584",
  "scanResult": [
   {
    "targetHost": "signal.org",
@@ -1147,5 +1147,5 @@
    "rating": []
   }
  ],
- "scanTime": 50
+ "scanTime": 60
 }
