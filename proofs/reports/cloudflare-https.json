@@ -7,10 +7,10 @@
   }
  ],
  "Invocation": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults --jsonfile-pretty /out/report.json www.cloudflare.com:443",
- "at": "e2ffc56698d6:/home/testssl/bin/openssl.Linux.x86_64",
+ "at": "ee51a67996fa:/home/testssl/bin/openssl.Linux.x86_64",
  "version": "3.2.5 ",
  "openssl": "OpenSSL 1.0.2-bad from Fri Mar 28 16:54:51 2025",
- "startTime": "1796527321",
+ "startTime": "1796613862",
  "scanResult": [
   {
    "targetHost": "www.cloudflare.com",
@@ -231,7 +231,7 @@
     {
      "id": "cert_expirationStatus <hostCert#1>",
      "severity": "OK",
-     "finding": "70 >= 60 days"
+     "finding": "69 >= 60 days"
     },
     {
      "id": "cert_notBefore <hostCert#1>",
@@ -441,7 +441,7 @@
     {
      "id": "cert_expirationStatus <hostCert#2>",
      "severity": "OK",
-     "finding": "70 >= 60 days"
+     "finding": "69 >= 60 days"
     },
     {
      "id": "cert_notBefore <hostCert#2>",
@@ -798,7 +798,7 @@
     {
      "id": "cert_expirationStatus <hostCert#1>",
      "severity": "OK",
-     "finding": "70 >= 60 days"
+     "finding": "69 >= 60 days"
     },
     {
      "id": "cert_notBefore <hostCert#1>",
@@ -1008,7 +1008,7 @@
     {
      "id": "cert_expirationStatus <hostCert#2>",
      "severity": "OK",
-     "finding": "70 >= 60 days"
+     "finding": "69 >= 60 days"
     },
     {
      "id": "cert_notBefore <hostCert#2>",
@@ -1147,5 +1147,5 @@
    "rating": []
   }
  ],
- "scanTime": 160
+ "scanTime": 53
 }

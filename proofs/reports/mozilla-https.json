@@ -7,14 +7,14 @@
   }
  ],
  "Invocation": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults --jsonfile-pretty /out/report.json www.mozilla.org:443",
- "at": "d878826f6e88:/home/testssl/bin/openssl.Linux.x86_64",
+ "at": "52792497adf5:/home/testssl/bin/openssl.Linux.x86_64",
  "version": "3.2.5 ",
  "openssl": "OpenSSL 1.0.2-bad from Fri Mar 28 16:54:51 2025",
- "startTime": "1796527522",
+ "startTime": "1796614024",
  "scanResult": [
   {
    "targetHost": "www.mozilla.org",
-   "ip": "151.101.23.19",
+   "ip": "146.75.43.19",
    "port": "443",
    "rDNS": "--",
    "service": "HTTP",
@@ -231,7 +231,7 @@
     {
      "id": "cert_expirationStatus <hostCert#1>",
      "severity": "OK",
-     "finding": "43 >= 30 days"
+     "finding": "42 >= 30 days"
     },
     {
      "id": "cert_notBefore <hostCert#1>",
@@ -441,7 +441,7 @@
     {
      "id": "cert_expirationStatus <hostCert#2>",
      "severity": "HIGH",
-     "finding": "expires < 30 days (17)"
+     "finding": "expires < 30 days (16)"
     },
     {
      "id": "cert_notBefore <hostCert#2>",

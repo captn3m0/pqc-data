@@ -7,16 +7,16 @@
   }
  ],
  "Invocation": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults --jsonfile-pretty /out/report.json aws.amazon.com:443",
- "at": "2516e4f70b15:/home/testssl/bin/openssl.Linux.x86_64",
+ "at": "e1e0601adc74:/home/testssl/bin/openssl.Linux.x86_64",
  "version": "3.2.5 ",
  "openssl": "OpenSSL 1.0.2-bad from Fri Mar 28 16:54:51 2025",
- "startTime": "1796527307",
+ "startTime": "1796613846",
  "scanResult": [
   {
    "targetHost": "aws.amazon.com",
-   "ip": "13.226.238.96",
+   "ip": "13.249.141.17",
    "port": "443",
-   "rDNS": "server-13-226-238-96.iad61.r.cloudfront.net.",
+   "rDNS": "server-13-249-141-17.ord56.r.cloudfront.net.",
    "service": "HTTP",
    "pretest": [
     {
@@ -116,7 +116,7 @@
     {
      "id": "TLS_session_ticket",
      "severity": "INFO",
-     "finding": "valid for 59541 seconds only (<daily)"
+     "finding": "valid for 59455 seconds only (<daily)"
     },
     {
      "id": "SSL_sessionID_support",
@@ -231,7 +231,7 @@
     {
      "id": "cert_expirationStatus",
      "severity": "OK",
-     "finding": "88 >= 60 days"
+     "finding": "87 >= 60 days"
     },
     {
      "id": "cert_notBefore",
@@ -376,9 +376,9 @@
   },
   {
    "targetHost": "aws.amazon.com",
-   "ip": "13.226.238.76",
+   "ip": "13.249.141.42",
    "port": "443",
-   "rDNS": "server-13-226-238-76.iad61.r.cloudfront.net.",
+   "rDNS": "server-13-249-141-42.ord56.r.cloudfront.net.",
    "service": "HTTP",
    "pretest": [
     {
@@ -478,7 +478,7 @@
     {
      "id": "TLS_session_ticket",
      "severity": "INFO",
-     "finding": "valid for 59429 seconds only (<daily)"
+     "finding": "valid for 59389 seconds only (<daily)"
     },
     {
      "id": "SSL_sessionID_support",
@@ -593,7 +593,7 @@
     {
      "id": "cert_expirationStatus",
      "severity": "OK",
-     "finding": "88 >= 60 days"
+     "finding": "87 >= 60 days"
     },
     {
      "id": "cert_notBefore",
@@ -738,9 +738,9 @@
   },
   {
    "targetHost": "aws.amazon.com",
-   "ip": "13.226.238.22",
+   "ip": "13.249.141.115",
    "port": "443",
-   "rDNS": "server-13-226-238-22.iad61.r.cloudfront.net.",
+   "rDNS": "server-13-249-141-115.ord56.r.cloudfront.net.",
    "service": "HTTP",
    "pretest": [
     {
@@ -840,7 +840,7 @@
     {
      "id": "TLS_session_ticket",
      "severity": "INFO",
-     "finding": "valid for 70114 seconds only (<daily)"
+     "finding": "valid for 48508 seconds only (<daily)"
     },
     {
      "id": "SSL_sessionID_support",
@@ -955,7 +955,7 @@
     {
      "id": "cert_expirationStatus",
      "severity": "OK",
-     "finding": "88 >= 60 days"
+     "finding": "87 >= 60 days"
     },
     {
      "id": "cert_notBefore",
@@ -1100,9 +1100,9 @@
   },
   {
    "targetHost": "aws.amazon.com",
-   "ip": "13.226.238.101",
+   "ip": "13.249.141.2",
    "port": "443",
-   "rDNS": "server-13-226-238-101.iad61.r.cloudfront.net.",
+   "rDNS": "server-13-249-141-2.ord56.r.cloudfront.net.",
    "service": "HTTP",
    "pretest": [
     {
@@ -1202,7 +1202,7 @@
     {
      "id": "TLS_session_ticket",
      "severity": "INFO",
-     "finding": "valid for 59208 seconds only (<daily)"
+     "finding": "valid for 70045 seconds only (<daily)"
     },
     {
      "id": "SSL_sessionID_support",
@@ -1317,7 +1317,7 @@
     {
      "id": "cert_expirationStatus",
      "severity": "OK",
-     "finding": "88 >= 60 days"
+     "finding": "87 >= 60 days"
     },
     {
      "id": "cert_notBefore",
@@ -1461,5 +1461,5 @@
    "rating": []
   }
  ],
- "scanTime": 446
+ "scanTime": 267
 }
