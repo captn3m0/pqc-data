@@ -1,11 +1,11 @@
 {
  "additional_notes": [
-  "Potentially insufficient connection throttling detected, resulting in possible vulnerability to the DHEat DoS attack (CVE-2002-20001).  38 connections were created in 0.038 seconds, or 1004.0 conns/sec; server must respond with a rate less than 20.0 conns/sec per IPv4/IPv6 source address to be considered safe.  For rate-throttling options, please see <https://www.ssh-audit.com/hardening_guides.html>.  Be aware that using 'PerSourceMaxStartups 1' properly protects the server from this attack, but will cause this test to yield a false positive.  Suppress this test and message with the --skip-rate-test option."
+  "Potentially insufficient connection throttling detected, resulting in possible vulnerability to the DHEat DoS attack (CVE-2002-20001).  38 connections were created in 0.777 seconds, or 48.9 conns/sec; server must respond with a rate less than 20.0 conns/sec per IPv4/IPv6 source address to be considered safe.  For rate-throttling options, please see <https://www.ssh-audit.com/hardening_guides.html>.  Be aware that using 'PerSourceMaxStartups 1' properly protects the server from this attack, but will cause this test to yield a false positive.  Suppress this test and message with the --skip-rate-test option."
  ],
  "banner": {
-  "comments": "TW9uLCAwNyBEZWMgMjAyNiAwMzoyNDowMSArMDAwMCMf3y+kkHKejfAXSjHyGHuRJxVwp4ChAoGYx/VtxhbAw2d5TTQ1di84NzB0bWN1T3J3UWdHb3UxSlVPbksrZUJtZytzL3ZZeThWSVk9",
+  "comments": "VHVlLCAwOCBEZWMgMjAyNiAwMzoyMTowNyArMDAwMDukwHq87aXuy2zZp/m3Cyot+JJflQKTMrrYdIvd4AK3s0toUzVuTENTYmFEd1JpQlRPT0FXc0NQS1hDUFFDRmFrTXBBUlZwa01BUk09",
   "protocol": "2.0",
-  "raw": "SSH-2.0-AWSCodeCommit TW9uLCAwNyBEZWMgMjAyNiAwMzoyNDowMSArMDAwMCMf3y+kkHKejfAXSjHyGHuRJxVwp4ChAoGYx/VtxhbAw2d5TTQ1di84NzB0bWN1T3J3UWdHb3UxSlVPbksrZUJtZytzL3ZZeThWSVk9",
+  "raw": "SSH-2.0-AWSCodeCommit VHVlLCAwOCBEZWMgMjAyNiAwMzoyMTowNyArMDAwMDukwHq87aXuy2zZp/m3Cyot+JJflQKTMrrYdIvd4AK3s0toUzVuTENTYmFEd1JpQlRPT0FXc0NQS1hDUFFDRmFrTXBBUlZwa01BUk09",
   "software": "AWSCodeCommit"
  },
  "compression": [

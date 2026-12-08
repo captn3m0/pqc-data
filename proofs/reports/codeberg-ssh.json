@@ -3,10 +3,10 @@
   "Be aware that, while this target properly supports the strict key exchange method (via the kex-strict-?-v00@openssh.com marker) needed to protect against the Terrapin vulnerability (CVE-2023-48795), all peers must also support this feature as well, otherwise the vulnerability will still be present.  The following algorithms would allow an unpatched peer to create vulnerable SSH channels with this target: chacha20-poly1305@openssh.com.  If any CBC ciphers are in this list, you may remove them while leaving the *-etm@openssh.com MACs in place; these MACs are fine while paired with non-CBC cipher types."
  ],
  "banner": {
-  "comments": "Debian-7+deb13u4",
+  "comments": "Debian-1~bpo13+1",
   "protocol": "2.0",
-  "raw": "SSH-2.0-OpenSSH_10.0p2 Debian-7+deb13u4",
-  "software": "OpenSSH_10.0p2"
+  "raw": "SSH-2.0-OpenSSH_10.6p2 Debian-1~bpo13+1",
+  "software": "OpenSSH_10.6p2"
  },
  "compression": [
   "none",
@@ -257,6 +257,14 @@
      "available since OpenSSH 6.5, Dropbear SSH 2020.79"
     ]
    }
+  },
+  {
+   "algorithm": "ssh-mldsa44-ed25519",
+   "notes": {
+    "fail": [
+     "using unknown algorithm"
+    ]
+   }
   }
  ],
  "mac": [
@@ -392,6 +400,16 @@
     "mac": [
      {
       "name": "hmac-sha1-etm@openssh.com",
+      "notes": ""
+     }
+    ]
+   }
+  },
+  "informational": {
+   "add": {
+    "key": [
+     {
+      "name": "ssh-mldsa44-ed25519@openssh.com",
       "notes": ""
      }
     ]

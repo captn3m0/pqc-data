@@ -7,10 +7,10 @@
   }
  ],
  "Invocation": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults --jsonfile-pretty /out/report.json cloudflare-dns.com:443",
- "at": "7662fb497938:/home/testssl/bin/openssl.Linux.x86_64",
+ "at": "918e5d3bd77a:/home/testssl/bin/openssl.Linux.x86_64",
  "version": "3.2.5 ",
  "openssl": "OpenSSL 1.0.2-bad from Fri Mar 28 16:54:51 2025",
- "startTime": "1796614053",
+ "startTime": "1796700326",
  "scanResult": [
   {
    "targetHost": "cloudflare-dns.com",
@@ -111,7 +111,7 @@
     {
      "id": "TLS_extensions",
      "severity": "INFO",
-     "finding": "'server name/#0' 'status request/#5' 'EC point formats/#11' 'application layer protocol negotiation/#16' 'extended master secret/#23' 'compress_certificate/#27' 'session ticket/#35' 'supported versions/#43' 'key share/#51' 'next protocol/#13172' 'renegotiation info/#65281'"
+     "finding": "'server name/#0' 'EC point formats/#11' 'application layer protocol negotiation/#16' 'extended master secret/#23' 'compress_certificate/#27' 'session ticket/#35' 'supported versions/#43' 'key share/#51' 'next protocol/#13172' 'renegotiation info/#65281'"
     },
     {
      "id": "TLS_session_ticket",
@@ -131,7 +131,7 @@
     {
      "id": "sessionresumption_ID",
      "severity": "INFO",
-     "finding": "supported"
+     "finding": "not supported"
     },
     {
      "id": "TLS_timestamp",
@@ -231,7 +231,7 @@
     {
      "id": "cert_expirationStatus",
      "severity": "HIGH",
-     "finding": "expires < 30 days (14)"
+     "finding": "expires < 30 days (13)"
     },
     {
      "id": "cert_notBefore",
@@ -265,13 +265,8 @@
     },
     {
      "id": "OCSP_stapling",
-     "severity": "OK",
-     "finding": "offered"
-    },
-    {
-     "id": "cert_ocspRevoked",
-     "severity": "OK",
-     "finding": "not revoked"
+     "severity": "LOW",
+     "finding": "not offered"
     },
     {
      "id": "cert_mustStapleExtension",
@@ -443,7 +438,7 @@
     {
      "id": "TLS_extensions",
      "severity": "INFO",
-     "finding": "'server name/#0' 'status request/#5' 'EC point formats/#11' 'application layer protocol negotiation/#16' 'extended master secret/#23' 'compress_certificate/#27' 'session ticket/#35' 'supported versions/#43' 'key share/#51' 'next protocol/#13172' 'renegotiation info/#65281'"
+     "finding": "'server name/#0' 'EC point formats/#11' 'application layer protocol negotiation/#16' 'extended master secret/#23' 'compress_certificate/#27' 'session ticket/#35' 'supported versions/#43' 'key share/#51' 'next protocol/#13172' 'renegotiation info/#65281'"
     },
     {
      "id": "TLS_session_ticket",
@@ -463,7 +458,7 @@
     {
      "id": "sessionresumption_ID",
      "severity": "INFO",
-     "finding": "supported"
+     "finding": "not supported"
     },
     {
      "id": "TLS_timestamp",
@@ -563,7 +558,7 @@
     {
      "id": "cert_expirationStatus",
      "severity": "HIGH",
-     "finding": "expires < 30 days (14)"
+     "finding": "expires < 30 days (13)"
     },
     {
      "id": "cert_notBefore",
@@ -597,13 +592,8 @@
     },
     {
      "id": "OCSP_stapling",
-     "severity": "OK",
-     "finding": "offered"
-    },
-    {
-     "id": "cert_ocspRevoked",
-     "severity": "OK",
-     "finding": "not revoked"
+     "severity": "LOW",
+     "finding": "not offered"
     },
     {
      "id": "cert_mustStapleExtension",
@@ -677,5 +667,5 @@
    "rating": []
   }
  ],
- "scanTime": 142
+ "scanTime": 43
 }
