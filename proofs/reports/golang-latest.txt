@@ -1,26 +1,26 @@
-Frame 1: Packet, 1559 bytes on wire (12472 bits), 1559 bytes captured (12472 bits) on interface Fake IF, text2pcap, id 0
+Frame 1: Packet, 1624 bytes on wire (12992 bits), 1624 bytes captured (12992 bits) on interface Fake IF, text2pcap, id 0
 Ethernet II, Src: Send_00 (20:53:45:4e:44:00), Dst: Receive_00 (20:52:45:43:56:00)
 Internet Protocol Version 4, Src: 10.1.1.1, Dst: 10.2.2.2
-Transmission Control Protocol, Src Port: 50000, Dst Port: 8443, Seq: 1, Len: 1505
+Transmission Control Protocol, Src Port: 50000, Dst Port: 8443, Seq: 1, Len: 1570
 Transport Layer Security
     [Stream index: 0]
     TLSv1 Record Layer: Handshake Protocol: Client Hello
         Content Type: Handshake (22)
         Version: TLS 1.0 (0x0301)
-        Length: 1500
+        Length: 1565
         Handshake Protocol: Client Hello
             Handshake Type: Client Hello (1)
-            Length: 1496
+            Length: 1561
             Version: TLS 1.2 (0x0303)
                 [Expert Info (Chat/Deprecated): This legacy_version field MUST be ignored. The supported_versions extension is present and MUST be used instead.]
                     [This legacy_version field MUST be ignored. The supported_versions extension is present and MUST be used instead.]
                     [Severity level: Chat]
                     [Group: Deprecated]
-            Random: 5b4cc1b72c42b539d46ec3bcf932e6d6031b17de53f41c860011e6a987db817e
-                GMT Unix Time: Jul 16, 2018 16:03:03.000000000 UTC
-                Random Bytes: 2c42b539d46ec3bcf932e6d6031b17de53f41c860011e6a987db817e
+            Random: f2ded57d17a39cc0f0755d178eca8ca0b9dafe2966dac08ce59039f3ebb5b570
+                GMT Unix Time: Feb 13, 2099 18:18:37.000000000 UTC
+                Random Bytes: 17a39cc0f0755d178eca8ca0b9dafe2966dac08ce59039f3ebb5b570
             Session ID Length: 32
-            Session ID: 0eb3d1c83afcdb51b42cc6961d20804e25b3149ebbe969ac90b3a3e264e4fd8f
+            Session ID: dde6e2cd5746c361490e10679cb56453de6bd2b5e2ba0dd42097c392bc7620f6
             Cipher Suites Length: 26
             Cipher Suites (13 suites)
                 Cipher Suite: TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256 (0xc02b)
@@ -39,7 +39,7 @@ Transport Layer Security
             Compression Methods Length: 1
             Compression Methods (1 method)
                 Compression Method: null (0)
-            Extensions Length: 1397
+            Extensions Length: 1462
             Extension: server_name (len=12) name=capture
                 Type: server_name (0)
                 Length: 12
@@ -79,10 +79,10 @@ Transport Layer Security
                     Supported Group: X25519MLKEM768 (0x11ec)
                     Supported Group: SecP256r1MLKEM768 (0x11eb)
                     Supported Group: SecP384r1MLKEM1024 (0x11ed)
-                    Supported Group: x25519 (0x001d)
-                    Supported Group: secp256r1 (0x0017)
                     Supported Group: secp384r1 (0x0018)
                     Supported Group: secp521r1 (0x0019)
+                    Supported Group: x25519 (0x001d)
+                    Supported Group: secp256r1 (0x0017)
             Extension: signature_algorithms (len=28)
                 Type: signature_algorithms (13)
                 Length: 28
@@ -174,21 +174,21 @@ Transport Layer Security
                 Supported Versions length: 4
                 Supported Version: TLS 1.3 (0x0304)
                 Supported Version: TLS 1.2 (0x0303)
-            Extension: key_share (len=1258) X25519MLKEM768, x25519
+            Extension: key_share (len=1323) X25519MLKEM768, secp384r1
                 Type: key_share (51)
-                Length: 1258
+                Length: 1323
                 Key Share extension
-                    Client Key Share Length: 1256
+                    Client Key Share Length: 1321
                     Key Share Entry: Group: X25519MLKEM768, Key Exchange length: 1216
                         Group: X25519MLKEM768 (4588)
                         Key Exchange Length: 1216
-                        Key Exchange […]: c1b059281086d1461097ecb7773792e4a4b23f4bc72e01b6ac48436e14b5913125ca0c777593516db6c7580795f2f231e696c62966cfed554c40cb2f736c3a6bf015cae2b0def3598fd6cbf892650c9c5776ccb060a10d13521711224b95179c9e33b537b20f7fe3743cd47e72d
-                    Key Share Entry: Group: x25519, Key Exchange length: 32
-                        Group: x25519 (29)
-                        Key Exchange Length: 32
-                        Key Exchange: ee73af034464bbf2199d3b79db986a1c1dc6577ba5e40585130b42432536967b
+                        Key Exchange […]: 0312613980a5358384256694e714c8a10a001a64cfff1777a278a030312b3d09d0cf6a3a80037d9b53cb57878094f155071a1194848d4c080780d3a7238a64a011c8a8eb87625c0f284677aa8192d989097ce2b450a147412669541819a4c6955f101a3f7a81dd60bdc0828ec94
+                    Key Share Entry: Group: secp384r1, Key Exchange length: 97
+                        Group: secp384r1 (24)
+                        Key Exchange Length: 97
+                        Key Exchange: 0411e66ad30859eb9f83bb52477906bd417e9de2db32b9b709464ddbb51619e6caea91b218bbee02c4be2c7d9b0dd470b280c079957d905371d2b89939480f83a57e6a5c6bd302ae5b5ebf3df9d4f2a250419e89a82f9a0c880577f4c8dc32278f
             [JA4: t13d131100_f57a46bbacb6_f50d94e863eb]
             [JA4_r: t13d131100_1301,1302,1303,c009,c00a,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0012,0017,002b,0032,0033,ff01_0904,0905,0906,0804,0403,0807,0805,0806,0401,0501,0601,0503,0603]
-            [JA3 Fullstring: 771,49195-49199-49196-49200-52393-52392-49161-49171-49162-49172-4865-4866-4867,0-11-65281-23-18-5-10-13-50-43-51,4588-4587-4589-29-23-24-25,0]
-            [JA3: 9b7dcdf3f997f1fb7b4409c94cb7ef36]
+            [JA3 Fullstring: 771,49195-49199-49196-49200-52393-52392-49161-49171-49162-49172-4865-4866-4867,0-11-65281-23-18-5-10-13-50-43-51,4588-4587-4589-24-25-29-23,0]
+            [JA3: f704f3512d22cf788d7c93c1e3c14b95]
 

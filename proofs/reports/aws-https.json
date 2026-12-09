@@ -7,735 +7,11 @@
   }
  ],
  "Invocation": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults --jsonfile-pretty /out/report.json aws.amazon.com:443",
- "at": "eeee3c675287:/home/testssl/bin/openssl.Linux.x86_64",
+ "at": "fc5cc5ee214d:/home/testssl/bin/openssl.Linux.x86_64",
  "version": "3.2.5 ",
  "openssl": "OpenSSL 1.0.2-bad from Fri Mar 28 16:54:51 2025",
- "startTime": "1796700085",
+ "startTime": "1796786769",
  "scanResult": [
-  {
-   "targetHost": "aws.amazon.com",
-   "ip": "13.226.238.22",
-   "port": "443",
-   "rDNS": "server-13-226-238-22.iad61.r.cloudfront.net.",
-   "service": "HTTP",
-   "pretest": [
-    {
-     "id": "pre_128cipher",
-     "severity": "INFO",
-     "finding": "No 128 cipher limit bug"
-    }
-   ],
-   "protocols": [
-    {
-     "id": "SSLv2",
-     "severity": "OK",
-     "finding": "not offered"
-    },
-    {
-     "id": "SSLv3",
-     "severity": "OK",
-     "finding": "not offered"
-    },
-    {
-     "id": "TLS1",
-     "severity": "INFO",
-     "finding": "not offered"
-    },
-    {
-     "id": "TLS1_1",
-     "severity": "INFO",
-     "finding": "not offered"
-    },
-    {
-     "id": "TLS1_2",
-     "severity": "OK",
-     "finding": "offered"
-    },
-    {
-     "id": "TLS1_3",
-     "severity": "OK",
-     "finding": "offered with final"
-    },
-    {
-     "id": "NPN",
-     "severity": "INFO",
-     "finding": "not offered"
-    },
-    {
-     "id": "ALPN_HTTP2",
-     "severity": "OK",
-     "finding": "h2"
-    },
-    {
-     "id": "ALPN",
-     "severity": "INFO",
-     "finding": "http/1.1"
-    }
-   ],
-   "grease": [],
-   "ciphers": [],
-   "serverPreferences": [],
-   "fs": [
-    {
-     "id": "FS",
-     "severity": "OK",
-     "finding": "offered"
-    },
-    {
-     "id": "FS_ciphers",
-     "severity": "INFO",
-     "finding": "TLS_AES_256_GCM_SHA384 TLS_CHACHA20_POLY1305_SHA256 ECDHE-RSA-AES256-GCM-SHA384 ECDHE-RSA-AES256-SHA384 ECDHE-RSA-CHACHA20-POLY1305 TLS_AES_128_GCM_SHA256 ECDHE-RSA-AES128-GCM-SHA256 ECDHE-RSA-AES128-SHA256"
-    },
-    {
-     "id": "FS_KEMs",
-     "severity": "OK",
-     "finding": "SecP256r1MLKEM768 X25519MLKEM768"
-    },
-    {
-     "id": "FS_ECDHE_curves",
-     "severity": "OK",
-     "finding": "prime256v1 secp384r1 X25519"
-    },
-    {
-     "id": "FS_TLS12_sig_algs",
-     "severity": "INFO",
-     "finding": "RSA-PSS-RSAE+SHA256 RSA-PSS-RSAE+SHA384 RSA-PSS-RSAE+SHA512 RSA+SHA256 RSA+SHA384 RSA+SHA512 RSA+SHA224"
-    },
-    {
-     "id": "FS_TLS13_sig_algs",
-     "severity": "INFO",
-     "finding": "RSA-PSS-RSAE+SHA256 RSA-PSS-RSAE+SHA384 RSA-PSS-RSAE+SHA512"
-    }
-   ],
-   "serverDefaults": [
-    {
-     "id": "TLS_extensions",
-     "severity": "INFO",
-     "finding": "'server name/#0' 'status request/#5' 'EC point formats/#11' 'application layer protocol negotiation/#16' 'extended master secret/#23' 'session ticket/#35' 'supported versions/#43' 'key share/#51' 'renegotiation info/#65281'"
-    },
-    {
-     "id": "TLS_session_ticket",
-     "severity": "INFO",
-     "finding": "valid for 81165 seconds only (<daily)"
-    },
-    {
-     "id": "SSL_sessionID_support",
-     "severity": "INFO",
-     "finding": "yes"
-    },
-    {
-     "id": "sessionresumption_ticket",
-     "severity": "INFO",
-     "finding": "supported"
-    },
-    {
-     "id": "sessionresumption_ID",
-     "severity": "INFO",
-     "finding": "not supported"
-    },
-    {
-     "id": "TLS_timestamp",
-     "severity": "INFO",
-     "finding": "random"
-    },
-    {
-     "id": "certificate_compression",
-     "severity": "INFO",
-     "finding": "none"
-    },
-    {
-     "id": "clientAuth",
-     "severity": "INFO",
-     "finding": "none"
-    },
-    {
-     "id": "cert_numbers",
-     "severity": "INFO",
-     "finding": "1"
-    },
-    {
-     "id": "cert_signatureAlgorithm",
-     "severity": "OK",
-     "finding": "SHA256 with RSA"
-    },
-    {
-     "id": "cert_keySize",
-     "severity": "INFO",
-     "finding": "RSA 2048 bits (exponent is 65537)"
-    },
-    {
-     "id": "cert_keyUsage",
-     "severity": "INFO",
-     "finding": "Digital Signature, Key Encipherment"
-    },
-    {
-     "id": "cert_extKeyUsage",
-     "severity": "INFO",
-     "finding": "TLS Web Server Authentication"
-    },
-    {
-     "id": "cert_serialNumber",
-     "severity": "INFO",
-     "finding": "0A5DC90B87CF728CC49F8E0A7349C39A"
-    },
-    {
-     "id": "cert_serialNumberLen",
-     "severity": "INFO",
-     "finding": "16"
-    },
-    {
-     "id": "cert_fingerprintSHA1",
-     "severity": "INFO",
-     "finding": "0BAB7992BA61324CD7286DDF38A789666132E85A"
-    },
-    {
-     "id": "cert_fingerprintSHA256",
-     "severity": "INFO",
-     "finding": "F3B86D1250B710387C9892505CDE627CAB1E8B6875CE78DEA80F42107D6C3E0E"
-    },
-    {
-     "id": "cert",
-     "severity": "INFO",
-     "finding": "-----BEGIN CERTIFICATE-----\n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\n-----END CERTIFICATE-----"
-    },
-    {
-     "id": "cert_commonName",
-     "severity": "OK",
-     "finding": "aws.amazon.com"
-    },
-    {
-     "id": "cert_commonName_wo_SNI",
-     "severity": "INFO",
-     "finding": "request w/o SNI didn't succeed"
-    },
-    {
-     "id": "cert_subjectAltName",
-     "severity": "INFO",
-     "finding": "aws.amazon.com aws-us-west-2.amazon.com 1.aws-lbr.amazonaws.com www.aws.amazon.com amazonaws-china.com www.amazonaws-china.com aws-us-east-1.amazon.com"
-    },
-    {
-     "id": "cert_trust",
-     "severity": "OK",
-     "finding": "Ok via SAN and CN (SNI mandatory)"
-    },
-    {
-     "id": "cert_chain_of_trust",
-     "severity": "OK",
-     "finding": "passed."
-    },
-    {
-     "id": "cert_certificatePolicies_EV",
-     "severity": "INFO",
-     "finding": "no"
-    },
-    {
-     "id": "cert_expirationStatus",
-     "severity": "OK",
-     "finding": "86 >= 60 days"
-    },
-    {
-     "id": "cert_notBefore",
-     "severity": "INFO",
-     "finding": "2026-08-19 00:00"
-    },
-    {
-     "id": "cert_notAfter",
-     "severity": "OK",
-     "finding": "2027-03-04 23:59"
-    },
-    {
-     "id": "cert_extlifeSpan",
-     "severity": "OK",
-     "finding": "certificate has no extended life time according to browser forum"
-    },
-    {
-     "id": "cert_eTLS",
-     "severity": "INFO",
-     "finding": "not present"
-    },
-    {
-     "id": "cert_crlDistributionPoints",
-     "severity": "INFO",
-     "finding": "http://crl.r2m04.amazontrust.com/r2m04.crl"
-    },
-    {
-     "id": "cert_ocspURL",
-     "severity": "INFO",
-     "finding": "http://ocsp.r2m04.amazontrust.com"
-    },
-    {
-     "id": "OCSP_stapling",
-     "severity": "OK",
-     "finding": "offered"
-    },
-    {
-     "id": "cert_ocspRevoked",
-     "severity": "OK",
-     "finding": "not revoked"
-    },
-    {
-     "id": "cert_mustStapleExtension",
-     "severity": "INFO",
-     "finding": "--"
-    },
-    {
-     "id": "DNS_CAArecord",
-     "severity": "LOW",
-     "finding": "--"
-    },
-    {
-     "id": "certificate_transparency",
-     "severity": "OK",
-     "finding": "yes (certificate extension)"
-    },
-    {
-     "id": "certs_countServer",
-     "severity": "INFO",
-     "finding": "3"
-    },
-    {
-     "id": "certs_list_ordering_problem",
-     "severity": "INFO",
-     "finding": "no"
-    },
-    {
-     "id": "cert_caIssuers",
-     "severity": "INFO",
-     "finding": "Amazon RSA 2048 M04 (Amazon from US)"
-    },
-    {
-     "id": "intermediate_cert <#1>",
-     "severity": "INFO",
-     "finding": "-----BEGIN CERTIFICATE-----\nMIIEXjCCA0agAwIBAgITB3MSTyqVLj7Rili9uF0bwM5fJzANBgkqhkiG9w0BAQsFADA5MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6b24gUm9vdCBDQSAxMB4XDTIyMDgyMzIyMjYzNVoXDTMwMDgyMzIyMjYzNVowPDELMAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEcMBoGA1UEAxMTQW1hem9uIFJTQSAyMDQ4IE0wNDCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAM3pVR6AlQOp4xe776FdePXyejgA38mYx1ou9/jrpV6Sfn+/oqBKgwhY6ePsQHHQayWBJdBnv4Wz363qRI4XUh9swBFJ11TnZ3LqOMvHmWq2+loA0QPtOfXdJ2fHBLrBrngtJ/GB0p5olAVYrSZgvQGP16Rf8ddtNyxEEhYm3HuhmNi+vSeAq1tLYJPAvRCXonTpWdSDxY6hvdmxlqTYi82AtBXSfpGQ58HHM0hw0C6aQakghrwWi5fGslLOqzpimNMIsT7cqa0GJx6JfKqJqmQQNplO2h8n9ZsFJgBowof01ppdoLAWg6caMOM0om/VILKaa30F9W/r8Qjah7ltGVkCAwEAAaOCAVowggFWMBIGA1UdEwEB/wQIMAYBAf8CAQAwDgYDVR0PAQH/BAQDAgGGMB0GA1UdJQQWMBQGCCsGAQUFBwMBBggrBgEFBQcDAjAdBgNVHQ4EFgQUH1KSYVaCVH+BZtgdPQqqMlyH3QgwHwYDVR0jBBgwFoAUhBjMhTTsvAyUlC4IWZzHshBOCggwewYIKwYBBQUHAQEEbzBtMC8GCCsGAQUFBzABhiNodHRwOi8vb2NzcC5yb290Y2ExLmFtYXpvbnRydXN0LmNvbTA6BggrBgEFBQcwAoYuaHR0cDovL2NydC5yb290Y2ExLmFtYXpvbnRydXN0LmNvbS9yb290Y2ExLmNlcjA/BgNVHR8EODA2MDSgMqAwhi5odHRwOi8vY3JsLnJvb3RjYTEuYW1hem9udHJ1c3QuY29tL3Jvb3RjYTEuY3JsMBMGA1UdIAQMMAowCAYGZ4EMAQIBMA0GCSqGSIb3DQEBCwUAA4IBAQA+1O5UsAaNuW3lHzJtpNGwBnZd9QEYFtxpiAnIaV4qApnGS9OCw5ZPwie7YSlDZF5yyFPsFhUC2Q9uJHY/CRV1b5hIiGH0+6+w5PgKiY1MWuWT8VAaJjFxvuhM7a/efN2TIw1Wd6WCl6YRisunjQOrSP+unqC8A540JNyZ1JOE3jVqat3OZBGgMvihdj2wY23EpwesrKiQzkHzmvSH67PVW4ycbPy08HVZnBxZ5NrlGG9bwXR3fNTaz+c+Ej6c5AnwI3qkOFgSkg3Y75cdFz6pO/olK+e3AqygAcv0WjzmkDPuBjssuZjCHMC56oH3GJkV29Di2j5prHJbwZjG1inU\n-----END CERTIFICATE-----"
-    },
-    {
-     "id": "intermediate_cert_fingerprintSHA256 <#1>",
-     "severity": "INFO",
-     "finding": "138BDF6E23AC971EB4E626B279DD6A26F057510F1DE394293A5EEA2860DE019B"
-    },
-    {
-     "id": "intermediate_cert_notBefore <#1>",
-     "severity": "INFO",
-     "finding": "2022-08-23 22:26"
-    },
-    {
-     "id": "intermediate_cert_notAfter <#1>",
-     "severity": "OK",
-     "finding": "2030-08-23 22:26"
-    },
-    {
-     "id": "intermediate_cert_expiration <#1>",
-     "severity": "OK",
-     "finding": "ok > 40 days"
-    },
-    {
-     "id": "intermediate_cert_chain <#1>",
-     "severity": "INFO",
-     "finding": "Amazon RSA 2048 M04 <-- Amazon Root CA 1"
-    },
-    {
-     "id": "intermediate_cert <#2>",
-     "severity": "INFO",
-     "finding": "-----BEGIN CERTIFICATE-----\nMIIEkjCCA3qgAwIBAgITBn+USionzfP6wq4rAfkI7rnExjANBgkqhkiG9w0BAQsFADCBmDELMAkGA1UEBhMCVVMxEDAOBgNVBAgTB0FyaXpvbmExEzARBgNVBAcTClNjb3R0c2RhbGUxJTAjBgNVBAoTHFN0YXJmaWVsZCBUZWNobm9sb2dpZXMsIEluYy4xOzA5BgNVBAMTMlN0YXJmaWVsZCBTZXJ2aWNlcyBSb290IENlcnRpZmljYXRlIEF1dGhvcml0eSAtIEcyMB4XDTE1MDUyNTEyMDAwMFoXDTM3MTIzMTAxMDAwMFowOTELMAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEZMBcGA1UEAxMQQW1hem9uIFJvb3QgQ0EgMTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALJ4gHHKeNXjca9HgFB0fW7Y14h29Jlo91ghYPl0hAEvrAIthtOgQ3pOsqTQNroBvo3bSMgHFzZM9O6II8c+6zf1tRn4SWiw3te5djgdYZ6k/oI2peVKVuRF4fn9tBb6dNqcmzU5L/qwIFAGbHrQgLKm+a/sRxmPUDgH3KKHOVj4utWp+UhnMJbulHheb4mjUcAwhmahRWa6VOujw5H5SNz/0egwLX0tdHA114gk957EWW67c4cX8jJGKLhD+rcdqsq08p8kDi1L93FcXmn/6pUCyziKrlA4b9v7LWIbxcceVOF34GfID5yHI9Y/QCB/IIDEgEw+OyQmjgSubJrIqg0CAwEAAaOCATEwggEtMA8GA1UdEwEB/wQFMAMBAf8wDgYDVR0PAQH/BAQDAgGGMB0GA1UdDgQWBBSEGMyFNOy8DJSULghZnMeyEE4KCDAfBgNVHSMEGDAWgBScXwDfqgHXMCs4iKK4bUqc8hGRgzB4BggrBgEFBQcBAQRsMGowLgYIKwYBBQUHMAGGImh0dHA6Ly9vY3NwLnJvb3RnMi5hbWF6b250cnVzdC5jb20wOAYIKwYBBQUHMAKGLGh0dHA6Ly9jcnQucm9vdGcyLmFtYXpvbnRydXN0LmNvbS9yb290ZzIuY2VyMD0GA1UdHwQ2MDQwMqAwoC6GLGh0dHA6Ly9jcmwucm9vdGcyLmFtYXpvbnRydXN0LmNvbS9yb290ZzIuY3JsMBEGA1UdIAQKMAgwBgYEVR0gADANBgkqhkiG9w0BAQsFAAOCAQEAYjdCXLwQtT6LLOkMm2xF4gcAevnFWAu5CIw+7bMlPLVvUOTNNWqnkzSWMiGpSESrnO09tKpzbeR/FoCJbM8oAxiDR3mjEH4wW6w7sGDgd9QIpuEdfF7Au/maeyKdpwAJfqxGF4PcnCZXmTA5YpaP7dreqsXMGz7KQ2hsVxa81Q4gLv7/wmpdLqBKbRRYh5TmOTFffHPLkIhqhBGWJ6bt2YFGpn6jcgAKUj6DiAdjd4lpFw85hdKrCEVN0FE6/V1dN2RMfjCyVSRCnTawXZwXgWHxyvkQAiSr6w10kY17RSlQOYiypok1JR4UakcjMS9cmvqtmg5iUaQqqcT5NJ0hGA==\n-----END CERTIFICATE-----"
-    },
-    {
-     "id": "intermediate_cert_fingerprintSHA256 <#2>",
-     "severity": "INFO",
-     "finding": "87DCD4DC74640A322CD205552506D1BE64F12596258096544986B4850BC72706"
-    },
-    {
-     "id": "intermediate_cert_notBefore <#2>",
-     "severity": "INFO",
-     "finding": "2015-05-25 12:00"
-    },
-    {
-     "id": "intermediate_cert_notAfter <#2>",
-     "severity": "OK",
-     "finding": "2037-12-31 01:00"
-    },
-    {
-     "id": "intermediate_cert_expiration <#2>",
-     "severity": "OK",
-     "finding": "ok > 40 days"
-    },
-    {
-     "id": "intermediate_cert_chain <#2>",
-     "severity": "INFO",
-     "finding": "Amazon Root CA 1 <-- Starfield Services Root Certificate Authority - G2"
-    },
-    {
-     "id": "intermediate_cert_badOCSP",
-     "severity": "OK",
-     "finding": "intermediate certificate(s) is/are ok"
-    }
-   ],
-   "vulnerabilities": [],
-   "cipherTests": [],
-   "browserSimulations": [],
-   "rating": []
-  },
-  {
-   "targetHost": "aws.amazon.com",
-   "ip": "13.226.238.76",
-   "port": "443",
-   "rDNS": "server-13-226-238-76.iad61.r.cloudfront.net.",
-   "service": "HTTP",
-   "pretest": [
-    {
-     "id": "pre_128cipher",
-     "severity": "INFO",
-     "finding": "No 128 cipher limit bug"
-    }
-   ],
-   "protocols": [
-    {
-     "id": "SSLv2",
-     "severity": "OK",
-     "finding": "not offered"
-    },
-    {
-     "id": "SSLv3",
-     "severity": "OK",
-     "finding": "not offered"
-    },
-    {
-     "id": "TLS1",
-     "severity": "INFO",
-     "finding": "not offered"
-    },
-    {
-     "id": "TLS1_1",
-     "severity": "INFO",
-     "finding": "not offered"
-    },
-    {
-     "id": "TLS1_2",
-     "severity": "OK",
-     "finding": "offered"
-    },
-    {
-     "id": "TLS1_3",
-     "severity": "OK",
-     "finding": "offered with final"
-    },
-    {
-     "id": "NPN",
-     "severity": "INFO",
-     "finding": "not offered"
-    },
-    {
-     "id": "ALPN_HTTP2",
-     "severity": "OK",
-     "finding": "h2"
-    },
-    {
-     "id": "ALPN",
-     "severity": "INFO",
-     "finding": "http/1.1"
-    }
-   ],
-   "grease": [],
-   "ciphers": [],
-   "serverPreferences": [],
-   "fs": [
-    {
-     "id": "FS",
-     "severity": "OK",
-     "finding": "offered"
-    },
-    {
-     "id": "FS_ciphers",
-     "severity": "INFO",
-     "finding": "TLS_AES_256_GCM_SHA384 TLS_CHACHA20_POLY1305_SHA256 ECDHE-RSA-AES256-GCM-SHA384 ECDHE-RSA-AES256-SHA384 ECDHE-RSA-CHACHA20-POLY1305 TLS_AES_128_GCM_SHA256 ECDHE-RSA-AES128-GCM-SHA256 ECDHE-RSA-AES128-SHA256"
-    },
-    {
-     "id": "FS_KEMs",
-     "severity": "OK",
-     "finding": "SecP256r1MLKEM768 X25519MLKEM768"
-    },
-    {
-     "id": "FS_ECDHE_curves",
-     "severity": "OK",
-     "finding": "prime256v1 secp384r1 X25519"
-    },
-    {
-     "id": "FS_TLS12_sig_algs",
-     "severity": "INFO",
-     "finding": "RSA-PSS-RSAE+SHA256 RSA-PSS-RSAE+SHA384 RSA-PSS-RSAE+SHA512 RSA+SHA256 RSA+SHA384 RSA+SHA512 RSA+SHA224"
-    },
-    {
-     "id": "FS_TLS13_sig_algs",
-     "severity": "INFO",
-     "finding": "RSA-PSS-RSAE+SHA256 RSA-PSS-RSAE+SHA384 RSA-PSS-RSAE+SHA512"
-    }
-   ],
-   "serverDefaults": [
-    {
-     "id": "TLS_extensions",
-     "severity": "INFO",
-     "finding": "'server name/#0' 'status request/#5' 'EC point formats/#11' 'application layer protocol negotiation/#16' 'extended master secret/#23' 'session ticket/#35' 'supported versions/#43' 'key share/#51' 'renegotiation info/#65281'"
-    },
-    {
-     "id": "TLS_session_ticket",
-     "severity": "INFO",
-     "finding": "valid for 48648 seconds only (<daily)"
-    },
-    {
-     "id": "SSL_sessionID_support",
-     "severity": "INFO",
-     "finding": "yes"
-    },
-    {
-     "id": "sessionresumption_ticket",
-     "severity": "INFO",
-     "finding": "supported"
-    },
-    {
-     "id": "sessionresumption_ID",
-     "severity": "INFO",
-     "finding": "not supported"
-    },
-    {
-     "id": "TLS_timestamp",
-     "severity": "INFO",
-     "finding": "random"
-    },
-    {
-     "id": "certificate_compression",
-     "severity": "INFO",
-     "finding": "none"
-    },
-    {
-     "id": "clientAuth",
-     "severity": "INFO",
-     "finding": "none"
-    },
-    {
-     "id": "cert_numbers",
-     "severity": "INFO",
-     "finding": "1"
-    },
-    {
-     "id": "cert_signatureAlgorithm",
-     "severity": "OK",
-     "finding": "SHA256 with RSA"
-    },
-    {
-     "id": "cert_keySize",
-     "severity": "INFO",
-     "finding": "RSA 2048 bits (exponent is 65537)"
-    },
-    {
-     "id": "cert_keyUsage",
-     "severity": "INFO",
-     "finding": "Digital Signature, Key Encipherment"
-    },
-    {
-     "id": "cert_extKeyUsage",
-     "severity": "INFO",
-     "finding": "TLS Web Server Authentication"
-    },
-    {
-     "id": "cert_serialNumber",
-     "severity": "INFO",
-     "finding": "0A5DC90B87CF728CC49F8E0A7349C39A"
-    },
-    {
-     "id": "cert_serialNumberLen",
-     "severity": "INFO",
-     "finding": "16"
-    },
-    {
-     "id": "cert_fingerprintSHA1",
-     "severity": "INFO",
-     "finding": "0BAB7992BA61324CD7286DDF38A789666132E85A"
-    },
-    {
-     "id": "cert_fingerprintSHA256",
-     "severity": "INFO",
-     "finding": "F3B86D1250B710387C9892505CDE627CAB1E8B6875CE78DEA80F42107D6C3E0E"
-    },
-    {
-     "id": "cert",
-     "severity": "INFO",
-     "finding": "-----BEGIN CERTIFICATE-----\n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\n-----END CERTIFICATE-----"
-    },
-    {
-     "id": "cert_commonName",
-     "severity": "OK",
-     "finding": "aws.amazon.com"
-    },
-    {
-     "id": "cert_commonName_wo_SNI",
-     "severity": "INFO",
-     "finding": "request w/o SNI didn't succeed"
-    },
-    {
-     "id": "cert_subjectAltName",
-     "severity": "INFO",
-     "finding": "aws.amazon.com aws-us-west-2.amazon.com 1.aws-lbr.amazonaws.com www.aws.amazon.com amazonaws-china.com www.amazonaws-china.com aws-us-east-1.amazon.com"
-    },
-    {
-     "id": "cert_trust",
-     "severity": "OK",
-     "finding": "Ok via SAN and CN (SNI mandatory)"
-    },
-    {
-     "id": "cert_chain_of_trust",
-     "severity": "OK",
-     "finding": "passed."
-    },
-    {
-     "id": "cert_certificatePolicies_EV",
-     "severity": "INFO",
-     "finding": "no"
-    },
-    {
-     "id": "cert_expirationStatus",
-     "severity": "OK",
-     "finding": "86 >= 60 days"
-    },
-    {
-     "id": "cert_notBefore",
-     "severity": "INFO",
-     "finding": "2026-08-19 00:00"
-    },
-    {
-     "id": "cert_notAfter",
-     "severity": "OK",
-     "finding": "2027-03-04 23:59"
-    },
-    {
-     "id": "cert_extlifeSpan",
-     "severity": "OK",
-     "finding": "certificate has no extended life time according to browser forum"
-    },
-    {
-     "id": "cert_eTLS",
-     "severity": "INFO",
-     "finding": "not present"
-    },
-    {
-     "id": "cert_crlDistributionPoints",
-     "severity": "INFO",
-     "finding": "http://crl.r2m04.amazontrust.com/r2m04.crl"
-    },
-    {
-     "id": "cert_ocspURL",
-     "severity": "INFO",
-     "finding": "http://ocsp.r2m04.amazontrust.com"
-    },
-    {
-     "id": "OCSP_stapling",
-     "severity": "OK",
-     "finding": "offered"
-    },
-    {
-     "id": "cert_ocspRevoked",
-     "severity": "OK",
-     "finding": "not revoked"
-    },
-    {
-     "id": "cert_mustStapleExtension",
-     "severity": "INFO",
-     "finding": "--"
-    },
-    {
-     "id": "DNS_CAArecord",
-     "severity": "LOW",
-     "finding": "--"
-    },
-    {
-     "id": "certificate_transparency",
-     "severity": "OK",
-     "finding": "yes (certificate extension)"
-    },
-    {
-     "id": "certs_countServer",
-     "severity": "INFO",
-     "finding": "3"
-    },
-    {
-     "id": "certs_list_ordering_problem",
-     "severity": "INFO",
-     "finding": "no"
-    },
-    {
-     "id": "cert_caIssuers",
-     "severity": "INFO",
-     "finding": "Amazon RSA 2048 M04 (Amazon from US)"
-    },
-    {
-     "id": "intermediate_cert <#1>",
-     "severity": "INFO",
-     "finding": "-----BEGIN CERTIFICATE-----\nMIIEXjCCA0agAwIBAgITB3MSTyqVLj7Rili9uF0bwM5fJzANBgkqhkiG9w0BAQsFADA5MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6b24gUm9vdCBDQSAxMB4XDTIyMDgyMzIyMjYzNVoXDTMwMDgyMzIyMjYzNVowPDELMAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEcMBoGA1UEAxMTQW1hem9uIFJTQSAyMDQ4IE0wNDCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAM3pVR6AlQOp4xe776FdePXyejgA38mYx1ou9/jrpV6Sfn+/oqBKgwhY6ePsQHHQayWBJdBnv4Wz363qRI4XUh9swBFJ11TnZ3LqOMvHmWq2+loA0QPtOfXdJ2fHBLrBrngtJ/GB0p5olAVYrSZgvQGP16Rf8ddtNyxEEhYm3HuhmNi+vSeAq1tLYJPAvRCXonTpWdSDxY6hvdmxlqTYi82AtBXSfpGQ58HHM0hw0C6aQakghrwWi5fGslLOqzpimNMIsT7cqa0GJx6JfKqJqmQQNplO2h8n9ZsFJgBowof01ppdoLAWg6caMOM0om/VILKaa30F9W/r8Qjah7ltGVkCAwEAAaOCAVowggFWMBIGA1UdEwEB/wQIMAYBAf8CAQAwDgYDVR0PAQH/BAQDAgGGMB0GA1UdJQQWMBQGCCsGAQUFBwMBBggrBgEFBQcDAjAdBgNVHQ4EFgQUH1KSYVaCVH+BZtgdPQqqMlyH3QgwHwYDVR0jBBgwFoAUhBjMhTTsvAyUlC4IWZzHshBOCggwewYIKwYBBQUHAQEEbzBtMC8GCCsGAQUFBzABhiNodHRwOi8vb2NzcC5yb290Y2ExLmFtYXpvbnRydXN0LmNvbTA6BggrBgEFBQcwAoYuaHR0cDovL2NydC5yb290Y2ExLmFtYXpvbnRydXN0LmNvbS9yb290Y2ExLmNlcjA/BgNVHR8EODA2MDSgMqAwhi5odHRwOi8vY3JsLnJvb3RjYTEuYW1hem9udHJ1c3QuY29tL3Jvb3RjYTEuY3JsMBMGA1UdIAQMMAowCAYGZ4EMAQIBMA0GCSqGSIb3DQEBCwUAA4IBAQA+1O5UsAaNuW3lHzJtpNGwBnZd9QEYFtxpiAnIaV4qApnGS9OCw5ZPwie7YSlDZF5yyFPsFhUC2Q9uJHY/CRV1b5hIiGH0+6+w5PgKiY1MWuWT8VAaJjFxvuhM7a/efN2TIw1Wd6WCl6YRisunjQOrSP+unqC8A540JNyZ1JOE3jVqat3OZBGgMvihdj2wY23EpwesrKiQzkHzmvSH67PVW4ycbPy08HVZnBxZ5NrlGG9bwXR3fNTaz+c+Ej6c5AnwI3qkOFgSkg3Y75cdFz6pO/olK+e3AqygAcv0WjzmkDPuBjssuZjCHMC56oH3GJkV29Di2j5prHJbwZjG1inU\n-----END CERTIFICATE-----"
-    },
-    {
-     "id": "intermediate_cert_fingerprintSHA256 <#1>",
-     "severity": "INFO",
-     "finding": "138BDF6E23AC971EB4E626B279DD6A26F057510F1DE394293A5EEA2860DE019B"
-    },
-    {
-     "id": "intermediate_cert_notBefore <#1>",
-     "severity": "INFO",
-     "finding": "2022-08-23 22:26"
-    },
-    {
-     "id": "intermediate_cert_notAfter <#1>",
-     "severity": "OK",
-     "finding": "2030-08-23 22:26"
-    },
-    {
-     "id": "intermediate_cert_expiration <#1>",
-     "severity": "OK",
-     "finding": "ok > 40 days"
-    },
-    {
-     "id": "intermediate_cert_chain <#1>",
-     "severity": "INFO",
-     "finding": "Amazon RSA 2048 M04 <-- Amazon Root CA 1"
-    },
-    {
-     "id": "intermediate_cert <#2>",
-     "severity": "INFO",
-     "finding": "-----BEGIN CERTIFICATE-----\nMIIEkjCCA3qgAwIBAgITBn+USionzfP6wq4rAfkI7rnExjANBgkqhkiG9w0BAQsFADCBmDELMAkGA1UEBhMCVVMxEDAOBgNVBAgTB0FyaXpvbmExEzARBgNVBAcTClNjb3R0c2RhbGUxJTAjBgNVBAoTHFN0YXJmaWVsZCBUZWNobm9sb2dpZXMsIEluYy4xOzA5BgNVBAMTMlN0YXJmaWVsZCBTZXJ2aWNlcyBSb290IENlcnRpZmljYXRlIEF1dGhvcml0eSAtIEcyMB4XDTE1MDUyNTEyMDAwMFoXDTM3MTIzMTAxMDAwMFowOTELMAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEZMBcGA1UEAxMQQW1hem9uIFJvb3QgQ0EgMTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALJ4gHHKeNXjca9HgFB0fW7Y14h29Jlo91ghYPl0hAEvrAIthtOgQ3pOsqTQNroBvo3bSMgHFzZM9O6II8c+6zf1tRn4SWiw3te5djgdYZ6k/oI2peVKVuRF4fn9tBb6dNqcmzU5L/qwIFAGbHrQgLKm+a/sRxmPUDgH3KKHOVj4utWp+UhnMJbulHheb4mjUcAwhmahRWa6VOujw5H5SNz/0egwLX0tdHA114gk957EWW67c4cX8jJGKLhD+rcdqsq08p8kDi1L93FcXmn/6pUCyziKrlA4b9v7LWIbxcceVOF34GfID5yHI9Y/QCB/IIDEgEw+OyQmjgSubJrIqg0CAwEAAaOCATEwggEtMA8GA1UdEwEB/wQFMAMBAf8wDgYDVR0PAQH/BAQDAgGGMB0GA1UdDgQWBBSEGMyFNOy8DJSULghZnMeyEE4KCDAfBgNVHSMEGDAWgBScXwDfqgHXMCs4iKK4bUqc8hGRgzB4BggrBgEFBQcBAQRsMGowLgYIKwYBBQUHMAGGImh0dHA6Ly9vY3NwLnJvb3RnMi5hbWF6b250cnVzdC5jb20wOAYIKwYBBQUHMAKGLGh0dHA6Ly9jcnQucm9vdGcyLmFtYXpvbnRydXN0LmNvbS9yb290ZzIuY2VyMD0GA1UdHwQ2MDQwMqAwoC6GLGh0dHA6Ly9jcmwucm9vdGcyLmFtYXpvbnRydXN0LmNvbS9yb290ZzIuY3JsMBEGA1UdIAQKMAgwBgYEVR0gADANBgkqhkiG9w0BAQsFAAOCAQEAYjdCXLwQtT6LLOkMm2xF4gcAevnFWAu5CIw+7bMlPLVvUOTNNWqnkzSWMiGpSESrnO09tKpzbeR/FoCJbM8oAxiDR3mjEH4wW6w7sGDgd9QIpuEdfF7Au/maeyKdpwAJfqxGF4PcnCZXmTA5YpaP7dreqsXMGz7KQ2hsVxa81Q4gLv7/wmpdLqBKbRRYh5TmOTFffHPLkIhqhBGWJ6bt2YFGpn6jcgAKUj6DiAdjd4lpFw85hdKrCEVN0FE6/V1dN2RMfjCyVSRCnTawXZwXgWHxyvkQAiSr6w10kY17RSlQOYiypok1JR4UakcjMS9cmvqtmg5iUaQqqcT5NJ0hGA==\n-----END CERTIFICATE-----"
-    },
-    {
-     "id": "intermediate_cert_fingerprintSHA256 <#2>",
-     "severity": "INFO",
-     "finding": "87DCD4DC74640A322CD205552506D1BE64F12596258096544986B4850BC72706"
-    },
-    {
-     "id": "intermediate_cert_notBefore <#2>",
-     "severity": "INFO",
-     "finding": "2015-05-25 12:00"
-    },
-    {
-     "id": "intermediate_cert_notAfter <#2>",
-     "severity": "OK",
-     "finding": "2037-12-31 01:00"
-    },
-    {
-     "id": "intermediate_cert_expiration <#2>",
-     "severity": "OK",
-     "finding": "ok > 40 days"
-    },
-    {
-     "id": "intermediate_cert_chain <#2>",
-     "severity": "INFO",
-     "finding": "Amazon Root CA 1 <-- Starfield Services Root Certificate Authority - G2"
-    },
-    {
-     "id": "intermediate_cert_badOCSP",
-     "severity": "OK",
-     "finding": "intermediate certificate(s) is/are ok"
-    }
-   ],
-   "vulnerabilities": [],
-   "cipherTests": [],
-   "browserSimulations": [],
-   "rating": []
-  },
   {
    "targetHost": "aws.amazon.com",
    "ip": "13.226.238.101",
@@ -840,7 +116,7 @@
     {
      "id": "TLS_session_ticket",
      "severity": "INFO",
-     "finding": "valid for 59345 seconds only (<daily)"
+     "finding": "valid for 59288 seconds only (<daily)"
     },
     {
      "id": "SSL_sessionID_support",
@@ -955,7 +231,369 @@
     {
      "id": "cert_expirationStatus",
      "severity": "OK",
-     "finding": "86 >= 60 days"
+     "finding": "85 >= 60 days"
+    },
+    {
+     "id": "cert_notBefore",
+     "severity": "INFO",
+     "finding": "2026-08-19 00:00"
+    },
+    {
+     "id": "cert_notAfter",
+     "severity": "OK",
+     "finding": "2027-03-04 23:59"
+    },
+    {
+     "id": "cert_extlifeSpan",
+     "severity": "OK",
+     "finding": "certificate has no extended life time according to browser forum"
+    },
+    {
+     "id": "cert_eTLS",
+     "severity": "INFO",
+     "finding": "not present"
+    },
+    {
+     "id": "cert_crlDistributionPoints",
+     "severity": "INFO",
+     "finding": "http://crl.r2m04.amazontrust.com/r2m04.crl"
+    },
+    {
+     "id": "cert_ocspURL",
+     "severity": "INFO",
+     "finding": "http://ocsp.r2m04.amazontrust.com"
+    },
+    {
+     "id": "OCSP_stapling",
+     "severity": "OK",
+     "finding": "offered"
+    },
+    {
+     "id": "cert_ocspRevoked",
+     "severity": "OK",
+     "finding": "not revoked"
+    },
+    {
+     "id": "cert_mustStapleExtension",
+     "severity": "INFO",
+     "finding": "--"
+    },
+    {
+     "id": "DNS_CAArecord",
+     "severity": "LOW",
+     "finding": "--"
+    },
+    {
+     "id": "certificate_transparency",
+     "severity": "OK",
+     "finding": "yes (certificate extension)"
+    },
+    {
+     "id": "certs_countServer",
+     "severity": "INFO",
+     "finding": "3"
+    },
+    {
+     "id": "certs_list_ordering_problem",
+     "severity": "INFO",
+     "finding": "no"
+    },
+    {
+     "id": "cert_caIssuers",
+     "severity": "INFO",
+     "finding": "Amazon RSA 2048 M04 (Amazon from US)"
+    },
+    {
+     "id": "intermediate_cert <#1>",
+     "severity": "INFO",
+     "finding": "-----BEGIN CERTIFICATE-----\nMIIEXjCCA0agAwIBAgITB3MSTyqVLj7Rili9uF0bwM5fJzANBgkqhkiG9w0BAQsFADA5MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6b24gUm9vdCBDQSAxMB4XDTIyMDgyMzIyMjYzNVoXDTMwMDgyMzIyMjYzNVowPDELMAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEcMBoGA1UEAxMTQW1hem9uIFJTQSAyMDQ4IE0wNDCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAM3pVR6AlQOp4xe776FdePXyejgA38mYx1ou9/jrpV6Sfn+/oqBKgwhY6ePsQHHQayWBJdBnv4Wz363qRI4XUh9swBFJ11TnZ3LqOMvHmWq2+loA0QPtOfXdJ2fHBLrBrngtJ/GB0p5olAVYrSZgvQGP16Rf8ddtNyxEEhYm3HuhmNi+vSeAq1tLYJPAvRCXonTpWdSDxY6hvdmxlqTYi82AtBXSfpGQ58HHM0hw0C6aQakghrwWi5fGslLOqzpimNMIsT7cqa0GJx6JfKqJqmQQNplO2h8n9ZsFJgBowof01ppdoLAWg6caMOM0om/VILKaa30F9W/r8Qjah7ltGVkCAwEAAaOCAVowggFWMBIGA1UdEwEB/wQIMAYBAf8CAQAwDgYDVR0PAQH/BAQDAgGGMB0GA1UdJQQWMBQGCCsGAQUFBwMBBggrBgEFBQcDAjAdBgNVHQ4EFgQUH1KSYVaCVH+BZtgdPQqqMlyH3QgwHwYDVR0jBBgwFoAUhBjMhTTsvAyUlC4IWZzHshBOCggwewYIKwYBBQUHAQEEbzBtMC8GCCsGAQUFBzABhiNodHRwOi8vb2NzcC5yb290Y2ExLmFtYXpvbnRydXN0LmNvbTA6BggrBgEFBQcwAoYuaHR0cDovL2NydC5yb290Y2ExLmFtYXpvbnRydXN0LmNvbS9yb290Y2ExLmNlcjA/BgNVHR8EODA2MDSgMqAwhi5odHRwOi8vY3JsLnJvb3RjYTEuYW1hem9udHJ1c3QuY29tL3Jvb3RjYTEuY3JsMBMGA1UdIAQMMAowCAYGZ4EMAQIBMA0GCSqGSIb3DQEBCwUAA4IBAQA+1O5UsAaNuW3lHzJtpNGwBnZd9QEYFtxpiAnIaV4qApnGS9OCw5ZPwie7YSlDZF5yyFPsFhUC2Q9uJHY/CRV1b5hIiGH0+6+w5PgKiY1MWuWT8VAaJjFxvuhM7a/efN2TIw1Wd6WCl6YRisunjQOrSP+unqC8A540JNyZ1JOE3jVqat3OZBGgMvihdj2wY23EpwesrKiQzkHzmvSH67PVW4ycbPy08HVZnBxZ5NrlGG9bwXR3fNTaz+c+Ej6c5AnwI3qkOFgSkg3Y75cdFz6pO/olK+e3AqygAcv0WjzmkDPuBjssuZjCHMC56oH3GJkV29Di2j5prHJbwZjG1inU\n-----END CERTIFICATE-----"
+    },
+    {
+     "id": "intermediate_cert_fingerprintSHA256 <#1>",
+     "severity": "INFO",
+     "finding": "138BDF6E23AC971EB4E626B279DD6A26F057510F1DE394293A5EEA2860DE019B"
+    },
+    {
+     "id": "intermediate_cert_notBefore <#1>",
+     "severity": "INFO",
+     "finding": "2022-08-23 22:26"
+    },
+    {
+     "id": "intermediate_cert_notAfter <#1>",
+     "severity": "OK",
+     "finding": "2030-08-23 22:26"
+    },
+    {
+     "id": "intermediate_cert_expiration <#1>",
+     "severity": "OK",
+     "finding": "ok > 40 days"
+    },
+    {
+     "id": "intermediate_cert_chain <#1>",
+     "severity": "INFO",
+     "finding": "Amazon RSA 2048 M04 <-- Amazon Root CA 1"
+    },
+    {
+     "id": "intermediate_cert <#2>",
+     "severity": "INFO",
+     "finding": "-----BEGIN CERTIFICATE-----\nMIIEkjCCA3qgAwIBAgITBn+USionzfP6wq4rAfkI7rnExjANBgkqhkiG9w0BAQsFADCBmDELMAkGA1UEBhMCVVMxEDAOBgNVBAgTB0FyaXpvbmExEzARBgNVBAcTClNjb3R0c2RhbGUxJTAjBgNVBAoTHFN0YXJmaWVsZCBUZWNobm9sb2dpZXMsIEluYy4xOzA5BgNVBAMTMlN0YXJmaWVsZCBTZXJ2aWNlcyBSb290IENlcnRpZmljYXRlIEF1dGhvcml0eSAtIEcyMB4XDTE1MDUyNTEyMDAwMFoXDTM3MTIzMTAxMDAwMFowOTELMAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEZMBcGA1UEAxMQQW1hem9uIFJvb3QgQ0EgMTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALJ4gHHKeNXjca9HgFB0fW7Y14h29Jlo91ghYPl0hAEvrAIthtOgQ3pOsqTQNroBvo3bSMgHFzZM9O6II8c+6zf1tRn4SWiw3te5djgdYZ6k/oI2peVKVuRF4fn9tBb6dNqcmzU5L/qwIFAGbHrQgLKm+a/sRxmPUDgH3KKHOVj4utWp+UhnMJbulHheb4mjUcAwhmahRWa6VOujw5H5SNz/0egwLX0tdHA114gk957EWW67c4cX8jJGKLhD+rcdqsq08p8kDi1L93FcXmn/6pUCyziKrlA4b9v7LWIbxcceVOF34GfID5yHI9Y/QCB/IIDEgEw+OyQmjgSubJrIqg0CAwEAAaOCATEwggEtMA8GA1UdEwEB/wQFMAMBAf8wDgYDVR0PAQH/BAQDAgGGMB0GA1UdDgQWBBSEGMyFNOy8DJSULghZnMeyEE4KCDAfBgNVHSMEGDAWgBScXwDfqgHXMCs4iKK4bUqc8hGRgzB4BggrBgEFBQcBAQRsMGowLgYIKwYBBQUHMAGGImh0dHA6Ly9vY3NwLnJvb3RnMi5hbWF6b250cnVzdC5jb20wOAYIKwYBBQUHMAKGLGh0dHA6Ly9jcnQucm9vdGcyLmFtYXpvbnRydXN0LmNvbS9yb290ZzIuY2VyMD0GA1UdHwQ2MDQwMqAwoC6GLGh0dHA6Ly9jcmwucm9vdGcyLmFtYXpvbnRydXN0LmNvbS9yb290ZzIuY3JsMBEGA1UdIAQKMAgwBgYEVR0gADANBgkqhkiG9w0BAQsFAAOCAQEAYjdCXLwQtT6LLOkMm2xF4gcAevnFWAu5CIw+7bMlPLVvUOTNNWqnkzSWMiGpSESrnO09tKpzbeR/FoCJbM8oAxiDR3mjEH4wW6w7sGDgd9QIpuEdfF7Au/maeyKdpwAJfqxGF4PcnCZXmTA5YpaP7dreqsXMGz7KQ2hsVxa81Q4gLv7/wmpdLqBKbRRYh5TmOTFffHPLkIhqhBGWJ6bt2YFGpn6jcgAKUj6DiAdjd4lpFw85hdKrCEVN0FE6/V1dN2RMfjCyVSRCnTawXZwXgWHxyvkQAiSr6w10kY17RSlQOYiypok1JR4UakcjMS9cmvqtmg5iUaQqqcT5NJ0hGA==\n-----END CERTIFICATE-----"
+    },
+    {
+     "id": "intermediate_cert_fingerprintSHA256 <#2>",
+     "severity": "INFO",
+     "finding": "87DCD4DC74640A322CD205552506D1BE64F12596258096544986B4850BC72706"
+    },
+    {
+     "id": "intermediate_cert_notBefore <#2>",
+     "severity": "INFO",
+     "finding": "2015-05-25 12:00"
+    },
+    {
+     "id": "intermediate_cert_notAfter <#2>",
+     "severity": "OK",
+     "finding": "2037-12-31 01:00"
+    },
+    {
+     "id": "intermediate_cert_expiration <#2>",
+     "severity": "OK",
+     "finding": "ok > 40 days"
+    },
+    {
+     "id": "intermediate_cert_chain <#2>",
+     "severity": "INFO",
+     "finding": "Amazon Root CA 1 <-- Starfield Services Root Certificate Authority - G2"
+    },
+    {
+     "id": "intermediate_cert_badOCSP",
+     "severity": "OK",
+     "finding": "intermediate certificate(s) is/are ok"
+    }
+   ],
+   "vulnerabilities": [],
+   "cipherTests": [],
+   "browserSimulations": [],
+   "rating": []
+  },
+  {
+   "targetHost": "aws.amazon.com",
+   "ip": "13.226.238.22",
+   "port": "443",
+   "rDNS": "server-13-226-238-22.iad61.r.cloudfront.net.",
+   "service": "HTTP",
+   "pretest": [
+    {
+     "id": "pre_128cipher",
+     "severity": "INFO",
+     "finding": "No 128 cipher limit bug"
+    }
+   ],
+   "protocols": [
+    {
+     "id": "SSLv2",
+     "severity": "OK",
+     "finding": "not offered"
+    },
+    {
+     "id": "SSLv3",
+     "severity": "OK",
+     "finding": "not offered"
+    },
+    {
+     "id": "TLS1",
+     "severity": "INFO",
+     "finding": "not offered"
+    },
+    {
+     "id": "TLS1_1",
+     "severity": "INFO",
+     "finding": "not offered"
+    },
+    {
+     "id": "TLS1_2",
+     "severity": "OK",
+     "finding": "offered"
+    },
+    {
+     "id": "TLS1_3",
+     "severity": "OK",
+     "finding": "offered with final"
+    },
+    {
+     "id": "NPN",
+     "severity": "INFO",
+     "finding": "not offered"
+    },
+    {
+     "id": "ALPN_HTTP2",
+     "severity": "OK",
+     "finding": "h2"
+    },
+    {
+     "id": "ALPN",
+     "severity": "INFO",
+     "finding": "http/1.1"
+    }
+   ],
+   "grease": [],
+   "ciphers": [],
+   "serverPreferences": [],
+   "fs": [
+    {
+     "id": "FS",
+     "severity": "OK",
+     "finding": "offered"
+    },
+    {
+     "id": "FS_ciphers",
+     "severity": "INFO",
+     "finding": "TLS_AES_256_GCM_SHA384 TLS_CHACHA20_POLY1305_SHA256 ECDHE-RSA-AES256-GCM-SHA384 ECDHE-RSA-AES256-SHA384 ECDHE-RSA-CHACHA20-POLY1305 TLS_AES_128_GCM_SHA256 ECDHE-RSA-AES128-GCM-SHA256 ECDHE-RSA-AES128-SHA256"
+    },
+    {
+     "id": "FS_KEMs",
+     "severity": "OK",
+     "finding": "SecP256r1MLKEM768 X25519MLKEM768"
+    },
+    {
+     "id": "FS_ECDHE_curves",
+     "severity": "OK",
+     "finding": "prime256v1 secp384r1 X25519"
+    },
+    {
+     "id": "FS_TLS12_sig_algs",
+     "severity": "INFO",
+     "finding": "RSA-PSS-RSAE+SHA256 RSA-PSS-RSAE+SHA384 RSA-PSS-RSAE+SHA512 RSA+SHA256 RSA+SHA384 RSA+SHA512 RSA+SHA224"
+    },
+    {
+     "id": "FS_TLS13_sig_algs",
+     "severity": "INFO",
+     "finding": "RSA-PSS-RSAE+SHA256 RSA-PSS-RSAE+SHA384 RSA-PSS-RSAE+SHA512"
+    }
+   ],
+   "serverDefaults": [
+    {
+     "id": "TLS_extensions",
+     "severity": "INFO",
+     "finding": "'server name/#0' 'status request/#5' 'EC point formats/#11' 'application layer protocol negotiation/#16' 'extended master secret/#23' 'session ticket/#35' 'supported versions/#43' 'key share/#51' 'renegotiation info/#65281'"
+    },
+    {
+     "id": "TLS_session_ticket",
+     "severity": "INFO",
+     "finding": "valid for 37562 seconds only (<daily)"
+    },
+    {
+     "id": "SSL_sessionID_support",
+     "severity": "INFO",
+     "finding": "yes"
+    },
+    {
+     "id": "sessionresumption_ticket",
+     "severity": "INFO",
+     "finding": "supported"
+    },
+    {
+     "id": "sessionresumption_ID",
+     "severity": "INFO",
+     "finding": "not supported"
+    },
+    {
+     "id": "TLS_timestamp",
+     "severity": "INFO",
+     "finding": "random"
+    },
+    {
+     "id": "certificate_compression",
+     "severity": "INFO",
+     "finding": "none"
+    },
+    {
+     "id": "clientAuth",
+     "severity": "INFO",
+     "finding": "none"
+    },
+    {
+     "id": "cert_numbers",
+     "severity": "INFO",
+     "finding": "1"
+    },
+    {
+     "id": "cert_signatureAlgorithm",
+     "severity": "OK",
+     "finding": "SHA256 with RSA"
+    },
+    {
+     "id": "cert_keySize",
+     "severity": "INFO",
+     "finding": "RSA 2048 bits (exponent is 65537)"
+    },
+    {
+     "id": "cert_keyUsage",
+     "severity": "INFO",
+     "finding": "Digital Signature, Key Encipherment"
+    },
+    {
+     "id": "cert_extKeyUsage",
+     "severity": "INFO",
+     "finding": "TLS Web Server Authentication"
+    },
+    {
+     "id": "cert_serialNumber",
+     "severity": "INFO",
+     "finding": "0A5DC90B87CF728CC49F8E0A7349C39A"
+    },
+    {
+     "id": "cert_serialNumberLen",
+     "severity": "INFO",
+     "finding": "16"
+    },
+    {
+     "id": "cert_fingerprintSHA1",
+     "severity": "INFO",
+     "finding": "0BAB7992BA61324CD7286DDF38A789666132E85A"
+    },
+    {
+     "id": "cert_fingerprintSHA256",
+     "severity": "INFO",
+     "finding": "F3B86D1250B710387C9892505CDE627CAB1E8B6875CE78DEA80F42107D6C3E0E"
+    },
+    {
+     "id": "cert",
+     "severity": "INFO",
+     "finding": "-----BEGIN CERTIFICATE-----\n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\n-----END CERTIFICATE-----"
+    },
+    {
+     "id": "cert_commonName",
+     "severity": "OK",
+     "finding": "aws.amazon.com"
+    },
+    {
+     "id": "cert_commonName_wo_SNI",
+     "severity": "INFO",
+     "finding": "request w/o SNI didn't succeed"
+    },
+    {
+     "id": "cert_subjectAltName",
+     "severity": "INFO",
+     "finding": "aws.amazon.com aws-us-west-2.amazon.com 1.aws-lbr.amazonaws.com www.aws.amazon.com amazonaws-china.com www.amazonaws-china.com aws-us-east-1.amazon.com"
+    },
+    {
+     "id": "cert_trust",
+     "severity": "OK",
+     "finding": "Ok via SAN and CN (SNI mandatory)"
+    },
+    {
+     "id": "cert_chain_of_trust",
+     "severity": "OK",
+     "finding": "passed."
+    },
+    {
+     "id": "cert_certificatePolicies_EV",
+     "severity": "INFO",
+     "finding": "no"
+    },
+    {
+     "id": "cert_expirationStatus",
+     "severity": "OK",
+     "finding": "85 >= 60 days"
     },
     {
      "id": "cert_notBefore",
@@ -1202,7 +840,7 @@
     {
      "id": "TLS_session_ticket",
      "severity": "INFO",
-     "finding": "valid for 70024 seconds only (<daily)"
+     "finding": "valid for 69858 seconds only (<daily)"
     },
     {
      "id": "SSL_sessionID_support",
@@ -1317,7 +955,369 @@
     {
      "id": "cert_expirationStatus",
      "severity": "OK",
-     "finding": "86 >= 60 days"
+     "finding": "85 >= 60 days"
+    },
+    {
+     "id": "cert_notBefore",
+     "severity": "INFO",
+     "finding": "2026-08-19 00:00"
+    },
+    {
+     "id": "cert_notAfter",
+     "severity": "OK",
+     "finding": "2027-03-04 23:59"
+    },
+    {
+     "id": "cert_extlifeSpan",
+     "severity": "OK",
+     "finding": "certificate has no extended life time according to browser forum"
+    },
+    {
+     "id": "cert_eTLS",
+     "severity": "INFO",
+     "finding": "not present"
+    },
+    {
+     "id": "cert_crlDistributionPoints",
+     "severity": "INFO",
+     "finding": "http://crl.r2m04.amazontrust.com/r2m04.crl"
+    },
+    {
+     "id": "cert_ocspURL",
+     "severity": "INFO",
+     "finding": "http://ocsp.r2m04.amazontrust.com"
+    },
+    {
+     "id": "OCSP_stapling",
+     "severity": "OK",
+     "finding": "offered"
+    },
+    {
+     "id": "cert_ocspRevoked",
+     "severity": "OK",
+     "finding": "not revoked"
+    },
+    {
+     "id": "cert_mustStapleExtension",
+     "severity": "INFO",
+     "finding": "--"
+    },
+    {
+     "id": "DNS_CAArecord",
+     "severity": "LOW",
+     "finding": "--"
+    },
+    {
+     "id": "certificate_transparency",
+     "severity": "OK",
+     "finding": "yes (certificate extension)"
+    },
+    {
+     "id": "certs_countServer",
+     "severity": "INFO",
+     "finding": "3"
+    },
+    {
+     "id": "certs_list_ordering_problem",
+     "severity": "INFO",
+     "finding": "no"
+    },
+    {
+     "id": "cert_caIssuers",
+     "severity": "INFO",
+     "finding": "Amazon RSA 2048 M04 (Amazon from US)"
+    },
+    {
+     "id": "intermediate_cert <#1>",
+     "severity": "INFO",
+     "finding": "-----BEGIN CERTIFICATE-----\nMIIEXjCCA0agAwIBAgITB3MSTyqVLj7Rili9uF0bwM5fJzANBgkqhkiG9w0BAQsFADA5MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6b24gUm9vdCBDQSAxMB4XDTIyMDgyMzIyMjYzNVoXDTMwMDgyMzIyMjYzNVowPDELMAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEcMBoGA1UEAxMTQW1hem9uIFJTQSAyMDQ4IE0wNDCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAM3pVR6AlQOp4xe776FdePXyejgA38mYx1ou9/jrpV6Sfn+/oqBKgwhY6ePsQHHQayWBJdBnv4Wz363qRI4XUh9swBFJ11TnZ3LqOMvHmWq2+loA0QPtOfXdJ2fHBLrBrngtJ/GB0p5olAVYrSZgvQGP16Rf8ddtNyxEEhYm3HuhmNi+vSeAq1tLYJPAvRCXonTpWdSDxY6hvdmxlqTYi82AtBXSfpGQ58HHM0hw0C6aQakghrwWi5fGslLOqzpimNMIsT7cqa0GJx6JfKqJqmQQNplO2h8n9ZsFJgBowof01ppdoLAWg6caMOM0om/VILKaa30F9W/r8Qjah7ltGVkCAwEAAaOCAVowggFWMBIGA1UdEwEB/wQIMAYBAf8CAQAwDgYDVR0PAQH/BAQDAgGGMB0GA1UdJQQWMBQGCCsGAQUFBwMBBggrBgEFBQcDAjAdBgNVHQ4EFgQUH1KSYVaCVH+BZtgdPQqqMlyH3QgwHwYDVR0jBBgwFoAUhBjMhTTsvAyUlC4IWZzHshBOCggwewYIKwYBBQUHAQEEbzBtMC8GCCsGAQUFBzABhiNodHRwOi8vb2NzcC5yb290Y2ExLmFtYXpvbnRydXN0LmNvbTA6BggrBgEFBQcwAoYuaHR0cDovL2NydC5yb290Y2ExLmFtYXpvbnRydXN0LmNvbS9yb290Y2ExLmNlcjA/BgNVHR8EODA2MDSgMqAwhi5odHRwOi8vY3JsLnJvb3RjYTEuYW1hem9udHJ1c3QuY29tL3Jvb3RjYTEuY3JsMBMGA1UdIAQMMAowCAYGZ4EMAQIBMA0GCSqGSIb3DQEBCwUAA4IBAQA+1O5UsAaNuW3lHzJtpNGwBnZd9QEYFtxpiAnIaV4qApnGS9OCw5ZPwie7YSlDZF5yyFPsFhUC2Q9uJHY/CRV1b5hIiGH0+6+w5PgKiY1MWuWT8VAaJjFxvuhM7a/efN2TIw1Wd6WCl6YRisunjQOrSP+unqC8A540JNyZ1JOE3jVqat3OZBGgMvihdj2wY23EpwesrKiQzkHzmvSH67PVW4ycbPy08HVZnBxZ5NrlGG9bwXR3fNTaz+c+Ej6c5AnwI3qkOFgSkg3Y75cdFz6pO/olK+e3AqygAcv0WjzmkDPuBjssuZjCHMC56oH3GJkV29Di2j5prHJbwZjG1inU\n-----END CERTIFICATE-----"
+    },
+    {
+     "id": "intermediate_cert_fingerprintSHA256 <#1>",
+     "severity": "INFO",
+     "finding": "138BDF6E23AC971EB4E626B279DD6A26F057510F1DE394293A5EEA2860DE019B"
+    },
+    {
+     "id": "intermediate_cert_notBefore <#1>",
+     "severity": "INFO",
+     "finding": "2022-08-23 22:26"
+    },
+    {
+     "id": "intermediate_cert_notAfter <#1>",
+     "severity": "OK",
+     "finding": "2030-08-23 22:26"
+    },
+    {
+     "id": "intermediate_cert_expiration <#1>",
+     "severity": "OK",
+     "finding": "ok > 40 days"
+    },
+    {
+     "id": "intermediate_cert_chain <#1>",
+     "severity": "INFO",
+     "finding": "Amazon RSA 2048 M04 <-- Amazon Root CA 1"
+    },
+    {
+     "id": "intermediate_cert <#2>",
+     "severity": "INFO",
+     "finding": "-----BEGIN CERTIFICATE-----\nMIIEkjCCA3qgAwIBAgITBn+USionzfP6wq4rAfkI7rnExjANBgkqhkiG9w0BAQsFADCBmDELMAkGA1UEBhMCVVMxEDAOBgNVBAgTB0FyaXpvbmExEzARBgNVBAcTClNjb3R0c2RhbGUxJTAjBgNVBAoTHFN0YXJmaWVsZCBUZWNobm9sb2dpZXMsIEluYy4xOzA5BgNVBAMTMlN0YXJmaWVsZCBTZXJ2aWNlcyBSb290IENlcnRpZmljYXRlIEF1dGhvcml0eSAtIEcyMB4XDTE1MDUyNTEyMDAwMFoXDTM3MTIzMTAxMDAwMFowOTELMAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEZMBcGA1UEAxMQQW1hem9uIFJvb3QgQ0EgMTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALJ4gHHKeNXjca9HgFB0fW7Y14h29Jlo91ghYPl0hAEvrAIthtOgQ3pOsqTQNroBvo3bSMgHFzZM9O6II8c+6zf1tRn4SWiw3te5djgdYZ6k/oI2peVKVuRF4fn9tBb6dNqcmzU5L/qwIFAGbHrQgLKm+a/sRxmPUDgH3KKHOVj4utWp+UhnMJbulHheb4mjUcAwhmahRWa6VOujw5H5SNz/0egwLX0tdHA114gk957EWW67c4cX8jJGKLhD+rcdqsq08p8kDi1L93FcXmn/6pUCyziKrlA4b9v7LWIbxcceVOF34GfID5yHI9Y/QCB/IIDEgEw+OyQmjgSubJrIqg0CAwEAAaOCATEwggEtMA8GA1UdEwEB/wQFMAMBAf8wDgYDVR0PAQH/BAQDAgGGMB0GA1UdDgQWBBSEGMyFNOy8DJSULghZnMeyEE4KCDAfBgNVHSMEGDAWgBScXwDfqgHXMCs4iKK4bUqc8hGRgzB4BggrBgEFBQcBAQRsMGowLgYIKwYBBQUHMAGGImh0dHA6Ly9vY3NwLnJvb3RnMi5hbWF6b250cnVzdC5jb20wOAYIKwYBBQUHMAKGLGh0dHA6Ly9jcnQucm9vdGcyLmFtYXpvbnRydXN0LmNvbS9yb290ZzIuY2VyMD0GA1UdHwQ2MDQwMqAwoC6GLGh0dHA6Ly9jcmwucm9vdGcyLmFtYXpvbnRydXN0LmNvbS9yb290ZzIuY3JsMBEGA1UdIAQKMAgwBgYEVR0gADANBgkqhkiG9w0BAQsFAAOCAQEAYjdCXLwQtT6LLOkMm2xF4gcAevnFWAu5CIw+7bMlPLVvUOTNNWqnkzSWMiGpSESrnO09tKpzbeR/FoCJbM8oAxiDR3mjEH4wW6w7sGDgd9QIpuEdfF7Au/maeyKdpwAJfqxGF4PcnCZXmTA5YpaP7dreqsXMGz7KQ2hsVxa81Q4gLv7/wmpdLqBKbRRYh5TmOTFffHPLkIhqhBGWJ6bt2YFGpn6jcgAKUj6DiAdjd4lpFw85hdKrCEVN0FE6/V1dN2RMfjCyVSRCnTawXZwXgWHxyvkQAiSr6w10kY17RSlQOYiypok1JR4UakcjMS9cmvqtmg5iUaQqqcT5NJ0hGA==\n-----END CERTIFICATE-----"
+    },
+    {
+     "id": "intermediate_cert_fingerprintSHA256 <#2>",
+     "severity": "INFO",
+     "finding": "87DCD4DC74640A322CD205552506D1BE64F12596258096544986B4850BC72706"
+    },
+    {
+     "id": "intermediate_cert_notBefore <#2>",
+     "severity": "INFO",
+     "finding": "2015-05-25 12:00"
+    },
+    {
+     "id": "intermediate_cert_notAfter <#2>",
+     "severity": "OK",
+     "finding": "2037-12-31 01:00"
+    },
+    {
+     "id": "intermediate_cert_expiration <#2>",
+     "severity": "OK",
+     "finding": "ok > 40 days"
+    },
+    {
+     "id": "intermediate_cert_chain <#2>",
+     "severity": "INFO",
+     "finding": "Amazon Root CA 1 <-- Starfield Services Root Certificate Authority - G2"
+    },
+    {
+     "id": "intermediate_cert_badOCSP",
+     "severity": "OK",
+     "finding": "intermediate certificate(s) is/are ok"
+    }
+   ],
+   "vulnerabilities": [],
+   "cipherTests": [],
+   "browserSimulations": [],
+   "rating": []
+  },
+  {
+   "targetHost": "aws.amazon.com",
+   "ip": "13.226.238.76",
+   "port": "443",
+   "rDNS": "server-13-226-238-76.iad61.r.cloudfront.net.",
+   "service": "HTTP",
+   "pretest": [
+    {
+     "id": "pre_128cipher",
+     "severity": "INFO",
+     "finding": "No 128 cipher limit bug"
+    }
+   ],
+   "protocols": [
+    {
+     "id": "SSLv2",
+     "severity": "OK",
+     "finding": "not offered"
+    },
+    {
+     "id": "SSLv3",
+     "severity": "OK",
+     "finding": "not offered"
+    },
+    {
+     "id": "TLS1",
+     "severity": "INFO",
+     "finding": "not offered"
+    },
+    {
+     "id": "TLS1_1",
+     "severity": "INFO",
+     "finding": "not offered"
+    },
+    {
+     "id": "TLS1_2",
+     "severity": "OK",
+     "finding": "offered"
+    },
+    {
+     "id": "TLS1_3",
+     "severity": "OK",
+     "finding": "offered with final"
+    },
+    {
+     "id": "NPN",
+     "severity": "INFO",
+     "finding": "not offered"
+    },
+    {
+     "id": "ALPN_HTTP2",
+     "severity": "OK",
+     "finding": "h2"
+    },
+    {
+     "id": "ALPN",
+     "severity": "INFO",
+     "finding": "http/1.1"
+    }
+   ],
+   "grease": [],
+   "ciphers": [],
+   "serverPreferences": [],
+   "fs": [
+    {
+     "id": "FS",
+     "severity": "OK",
+     "finding": "offered"
+    },
+    {
+     "id": "FS_ciphers",
+     "severity": "INFO",
+     "finding": "TLS_AES_256_GCM_SHA384 TLS_CHACHA20_POLY1305_SHA256 ECDHE-RSA-AES256-GCM-SHA384 ECDHE-RSA-AES256-SHA384 ECDHE-RSA-CHACHA20-POLY1305 TLS_AES_128_GCM_SHA256 ECDHE-RSA-AES128-GCM-SHA256 ECDHE-RSA-AES128-SHA256"
+    },
+    {
+     "id": "FS_KEMs",
+     "severity": "OK",
+     "finding": "SecP256r1MLKEM768 X25519MLKEM768"
+    },
+    {
+     "id": "FS_ECDHE_curves",
+     "severity": "OK",
+     "finding": "prime256v1 secp384r1 X25519"
+    },
+    {
+     "id": "FS_TLS12_sig_algs",
+     "severity": "INFO",
+     "finding": "RSA-PSS-RSAE+SHA256 RSA-PSS-RSAE+SHA384 RSA-PSS-RSAE+SHA512 RSA+SHA256 RSA+SHA384 RSA+SHA512 RSA+SHA224"
+    },
+    {
+     "id": "FS_TLS13_sig_algs",
+     "severity": "INFO",
+     "finding": "RSA-PSS-RSAE+SHA256 RSA-PSS-RSAE+SHA384 RSA-PSS-RSAE+SHA512"
+    }
+   ],
+   "serverDefaults": [
+    {
+     "id": "TLS_extensions",
+     "severity": "INFO",
+     "finding": "'server name/#0' 'status request/#5' 'EC point formats/#11' 'application layer protocol negotiation/#16' 'extended master secret/#23' 'session ticket/#35' 'supported versions/#43' 'key share/#51' 'renegotiation info/#65281'"
+    },
+    {
+     "id": "TLS_session_ticket",
+     "severity": "INFO",
+     "finding": "valid for 58952 seconds only (<daily)"
+    },
+    {
+     "id": "SSL_sessionID_support",
+     "severity": "INFO",
+     "finding": "yes"
+    },
+    {
+     "id": "sessionresumption_ticket",
+     "severity": "INFO",
+     "finding": "supported"
+    },
+    {
+     "id": "sessionresumption_ID",
+     "severity": "INFO",
+     "finding": "not supported"
+    },
+    {
+     "id": "TLS_timestamp",
+     "severity": "INFO",
+     "finding": "random"
+    },
+    {
+     "id": "certificate_compression",
+     "severity": "INFO",
+     "finding": "none"
+    },
+    {
+     "id": "clientAuth",
+     "severity": "INFO",
+     "finding": "none"
+    },
+    {
+     "id": "cert_numbers",
+     "severity": "INFO",
+     "finding": "1"
+    },
+    {
+     "id": "cert_signatureAlgorithm",
+     "severity": "OK",
+     "finding": "SHA256 with RSA"
+    },
+    {
+     "id": "cert_keySize",
+     "severity": "INFO",
+     "finding": "RSA 2048 bits (exponent is 65537)"
+    },
+    {
+     "id": "cert_keyUsage",
+     "severity": "INFO",
+     "finding": "Digital Signature, Key Encipherment"
+    },
+    {
+     "id": "cert_extKeyUsage",
+     "severity": "INFO",
+     "finding": "TLS Web Server Authentication"
+    },
+    {
+     "id": "cert_serialNumber",
+     "severity": "INFO",
+     "finding": "0A5DC90B87CF728CC49F8E0A7349C39A"
+    },
+    {
+     "id": "cert_serialNumberLen",
+     "severity": "INFO",
+     "finding": "16"
+    },
+    {
+     "id": "cert_fingerprintSHA1",
+     "severity": "INFO",
+     "finding": "0BAB7992BA61324CD7286DDF38A789666132E85A"
+    },
+    {
+     "id": "cert_fingerprintSHA256",
+     "severity": "INFO",
+     "finding": "F3B86D1250B710387C9892505CDE627CAB1E8B6875CE78DEA80F42107D6C3E0E"
+    },
+    {
+     "id": "cert",
+     "severity": "INFO",
+     "finding": "-----BEGIN CERTIFICATE-----\nMIIGUjCCBTqgAwIBAgIQCl3JC4fPcozEn44Kc0nDmjANBgkqhkiG9w0BAQsFADA8MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRwwGgYDVQQDExNBbWF6b24gUlNBIDIwNDggTTA0MB4XDTI2MDgxOTAwMDAwMFoXDTI3MDMwNDIzNTk1OVowGTEXMBUGA1UEAxMOYXdzLmFtYXpvbi5jb20wggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQC9RwTZBeIU6ZqE/rT724LDpFvfBkK6sginOI23JiRFqgmj7EGaT+8emtofOuXQdqkpVdP9ggQyDgqLz1hM8AAD2aqnRsiboqwtKHSBykm9YjXXrUJExiNcDvx1In+nhoBMWo41L+g+3nhCXpq3/d+DP9fBXk33j+7QQbR12v9aN9aIigk/YJKL3rkE/zhUpN4TDI6FjuS63Toj9KtSbpLa2BPI6/Yeamuh86lVFkQcKEMvppdx04dCBw2eDis4Q+jJnBa/9W2TxlK1JNddft2kz9XCgdhqrMBEwlA/7qlpsu5gnkloU2Yf0dmY7Z1RaZ0RpfMGfO2G0K085JV1kKmNAgMBAAGjggNxMIIDbTAfBgNVHSMEGDAWgBQfUpJhVoJUf4Fm2B09CqoyXIfdCDAdBgNVHQ4EFgQU9bn5LDygDiDpzVukuLdQiIOcYLIwgaoGA1UdEQSBojCBn4IOYXdzLmFtYXpvbi5jb22CGGF3cy11cy13ZXN0LTIuYW1hem9uLmNvbYIXMS5hd3MtbGJyLmFtYXpvbmF3cy5jb22CEnd3dy5hd3MuYW1hem9uLmNvbYITYW1hem9uYXdzLWNoaW5hLmNvbYIXd3d3LmFtYXpvbmF3cy1jaGluYS5jb22CGGF3cy11cy1lYXN0LTEuYW1hem9uLmNvbTATBgNVHSAEDDAKMAgGBmeBDAECATAOBgNVHQ8BAf8EBAMCBaAwEwYDVR0lBAwwCgYIKwYBBQUHAwEwOwYDVR0fBDQwMjAwoC6gLIYqaHR0cDovL2NybC5yMm0wNC5hbWF6b250cnVzdC5jb20vcjJtMDQuY3JsMHUGCCsGAQUFBwEBBGkwZzAtBggrBgEFBQcwAYYhaHR0cDovL29jc3AucjJtMDQuYW1hem9udHJ1c3QuY29tMDYGCCsGAQUFBzAChipodHRwOi8vY3J0LnIybTA0LmFtYXpvbnRydXN0LmNvbS9yMm0wNC5jZXIwDAYDVR0TAQH/BAIwADCCAYAGCisGAQQB1nkCBAIEggFwBIIBbAFqAHYATGPcmOWcHauI9h6KPd6uj6tEozd7X5uUw/uhnPzBviYAAAGgF2Ji5wAABAMARzBFAiEAqfNvV2sltBLYG7kY+F3s1heaGzIvFhvPHa0EFDuWxU8CICl+Z43SLA83IvJ8gMeMGzfiTIa5eO5EHNzDyMTZAKY6AHcARMK9DOkUDmSlyUoBkwpaobs1lw4A7hEWiWgqHETXtWYAAAGgF2JjLwAABAMASDBGAiEAyy3WyfS3FsLehVTs1NBOLY9aE7VV3OSHDRsfAqlrzcgCIQCefTrCao2nI/G5P2wUwGy6RspI9XzQ886khMeqQdtHFgB3AByfaCzp+vBFaVD4G5aKh93bMhDYTObIsuOCUkrEz1mfAAABoBdiYzsAAAQDAEgwRgIhAJaYsH8jWp/WbFADLKJBH70anL3ML2qZvovY25tXQ50IAiEAlpzY6l1yUEPdaOGFHz2gkHSCP8cK6WFre+aN8TvnrhAwDQYJKoZIhvcNAQELBQADggEBADdA5JmSQPi14q0rn+2RFKrFNp6ENIF+reuYNF0Q0nT7ZgsMotAaZED6WjJI0C8FrjFvkjkt2LEEjBc7zWEuV4HsYuAlF7X7DYxjVmJNqbSuK5vGbA3Iq+FAVrAOBnZ80YUtjUisNx1Y9iH+GldE4+9p5LG8scOp7IEqam1D866w31QjeO0VhEg0+ieCy+lG9RUvEgeMHJ1o2smQJThfDpDUpwfhtc1HesLBSe9nrL3O1xrLUpS+glShX+4ANLnjLVZGDzTS9eA48M5ACjP0njTEFefDRIUMxP8h0lXPMQTnRZuBJCExkR3/ubHGLrQsVfHUpo8iGEaWebFmuLIscEw=\n-----END CERTIFICATE-----"
+    },
+    {
+     "id": "cert_commonName",
+     "severity": "OK",
+     "finding": "aws.amazon.com"
+    },
+    {
+     "id": "cert_commonName_wo_SNI",
+     "severity": "INFO",
+     "finding": "request w/o SNI didn't succeed"
+    },
+    {
+     "id": "cert_subjectAltName",
+     "severity": "INFO",
+     "finding": "aws.amazon.com aws-us-west-2.amazon.com 1.aws-lbr.amazonaws.com www.aws.amazon.com amazonaws-china.com www.amazonaws-china.com aws-us-east-1.amazon.com"
+    },
+    {
+     "id": "cert_trust",
+     "severity": "OK",
+     "finding": "Ok via SAN and CN (SNI mandatory)"
+    },
+    {
+     "id": "cert_chain_of_trust",
+     "severity": "OK",
+     "finding": "passed."
+    },
+    {
+     "id": "cert_certificatePolicies_EV",
+     "severity": "INFO",
+     "finding": "no"
+    },
+    {
+     "id": "cert_expirationStatus",
+     "severity": "OK",
+     "finding": "85 >= 60 days"
     },
     {
      "id": "cert_notBefore",
@@ -1461,5 +1461,5 @@
    "rating": []
   }
  ],
- "scanTime": 451
+ "scanTime": 448
 }
