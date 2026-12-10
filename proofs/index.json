@@ -4,7 +4,7 @@
   "title": "www.apple.com TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "www.apple.com:443",
-  "checked": "2026-12-09T03:26:00Z",
+  "checked": "2026-12-10T03:26:53Z",
   "status": "ok",
   "summary": [
    [
@@ -39,7 +39,7 @@
   "title": "git-codecommit.us-east-1.amazonaws.com SSH algorithms",
   "kind": "ssh-server",
   "target": "git-codecommit.us-east-1.amazonaws.com:22",
-  "checked": "2026-12-09T03:26:03Z",
+  "checked": "2026-12-10T03:26:55Z",
   "status": "ok",
   "summary": [
    [
@@ -59,7 +59,7 @@
     "rsa-sha2-256, ssh-rsa"
    ]
   ],
-  "raw": "banner: SSH-2.0-AWSCodeCommit V2VkLCAwOSBEZWMgMjAyNiAwMzoyNTo1MCArMDAwMFNdbmA+PzE+vFL8R3+FYHrskHItDhA8+8rKhKsvVRZQ7jlqN3V1RDBwazlOZEhiaUhqYS90bG85YlJEUkQzWTlPQmFoT0FwNXZGZzA9\nkex: diffie-hellman-group14-sha1, diffie-hellman-group-exchange-sha256\nkey: rsa-sha2-256, ssh-rsa",
+  "raw": "banner: SSH-2.0-AWSCodeCommit VGh1LCAxMCBEZWMgMjAyNiAwMzoyNjo0NCArMDAwMGulAEsAlXblAw0E29RLom3dAGe8fVqsHrTWTL2Ysd/AQ0FJcTh6N1NnQStKY2pGN3NVTmg5ZUVPYkUyUXpnRXJRVXZ4WVpWbzVBZEk9\nkex: diffie-hellman-group14-sha1, diffie-hellman-group-exchange-sha256\nkey: rsa-sha2-256, ssh-rsa",
   "command": "ssh-audit -j -p 22 git-codecommit.us-east-1.amazonaws.com",
   "tool": "positronsecurity/ssh-audit@sha256:6d5dee75fe91b5f6279f683f0e7d4374d2ba83e2227c8d9a17097aac2775127d",
   "report": "proofs/reports/aws-codecommit-ssh.json",
@@ -70,7 +70,7 @@
   "title": "aws.amazon.com TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "aws.amazon.com:443",
-  "checked": "2026-12-09T03:26:05Z",
+  "checked": "2026-12-10T03:26:54Z",
   "status": "ok",
   "summary": [
    [
@@ -105,7 +105,7 @@
   "title": "ssh.dev.azure.com SSH algorithms",
   "kind": "ssh-server",
   "target": "ssh.dev.azure.com:22",
-  "checked": "2026-12-09T03:26:06Z",
+  "checked": "2026-12-10T03:26:53Z",
   "status": "ok",
   "summary": [
    [
@@ -136,7 +136,7 @@
   "title": "azure.microsoft.com TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "azure.microsoft.com:443",
-  "checked": "2026-12-09T03:25:59Z",
+  "checked": "2026-12-10T03:26:49Z",
   "status": "ok",
   "summary": [
    [
@@ -171,7 +171,7 @@
   "title": "bitbucket.org TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "bitbucket.org:443",
-  "checked": "2026-12-09T03:26:04Z",
+  "checked": "2026-12-10T03:26:53Z",
   "status": "ok",
   "summary": [
    [
@@ -188,7 +188,7 @@
    ],
    [
     "TLS 1.3 signature algorithms",
-    "ECDSA+SHA256 RSA-PSS-RSAE+SHA256 RSA-PSS-RSAE+SHA384 RSA-PSS-RSAE+SHA512"
+    "ECDSA+SHA384 RSA-PSS-RSAE+SHA256 RSA-PSS-RSAE+SHA384 RSA-PSS-RSAE+SHA512"
    ],
    [
     "Certificate hostCert#1",
@@ -196,21 +196,21 @@
    ],
    [
     "Certificate hostCert#2",
-    "key EC 256 bits (curve P-256); signed with ECDSA with SHA256"
+    "key EC 384 bits (curve P-384); signed with ECDSA with SHA384"
    ]
   ],
-  "raw": "SSLv2: not offered\nSSLv3: not offered\nTLS1: not offered\nTLS1_1: not offered\nTLS1_2: offered\nTLS1_3: offered with final\nFS_ciphers: TLS_AES_256_GCM_SHA384 TLS_CHACHA20_POLY1305_SHA256 ECDHE-RSA-AES256-GCM-SHA384 ECDHE-ECDSA-AES256-GCM-SHA384 ECDHE-ECDSA-CHACHA20-POLY1305 ECDHE-RSA-CHACHA20-POLY1305 TLS_AES_128_GCM_SHA256 ECDHE-RSA-AES128-GCM-SHA256 ECDHE-ECDSA-AES128-GCM-SHA256\nFS_KEMs: X25519MLKEM768\nFS_ECDHE_curves: prime256v1 secp384r1 X25519\nFS_TLS12_sig_algs: RSA-PSS-RSAE+SHA256 RSA+SHA256 RSA-PSS-RSAE+SHA384 RSA+SHA384 RSA-PSS-RSAE+SHA512 RSA+SHA512 RSA+SHA1 ECDSA+SHA256 ECDSA+SHA384 ECDSA+SHA512 ECDSA+SHA1\nFS_TLS13_sig_algs: ECDSA+SHA256 RSA-PSS-RSAE+SHA256 RSA-PSS-RSAE+SHA384 RSA-PSS-RSAE+SHA512\ncert_signatureAlgorithm <hostCert#1>: SHA256 with RSA\ncert_keySize <hostCert#1>: RSA 2048 bits (exponent is 65537)\ncert_chain_of_trust <hostCert#1>: passed.\ncert_caIssuers <hostCert#1>: Amazon RSA 2048 S24 (Amazon from US)\ncert_signatureAlgorithm <hostCert#2>: ECDSA with SHA256\ncert_keySize <hostCert#2>: EC 256 bits (curve P-256)\ncert_chain_of_trust <hostCert#2>: passed.\ncert_caIssuers <hostCert#2>: Amazon ECDSA 256 S17 (Amazon from US)",
+  "raw": "SSLv2: not offered\nSSLv3: not offered\nTLS1: not offered\nTLS1_1: not offered\nTLS1_2: offered\nTLS1_3: offered with final\nFS_ciphers: TLS_AES_256_GCM_SHA384 TLS_CHACHA20_POLY1305_SHA256 ECDHE-RSA-AES256-GCM-SHA384 ECDHE-ECDSA-AES256-GCM-SHA384 ECDHE-ECDSA-CHACHA20-POLY1305 ECDHE-RSA-CHACHA20-POLY1305 TLS_AES_128_GCM_SHA256 ECDHE-RSA-AES128-GCM-SHA256 ECDHE-ECDSA-AES128-GCM-SHA256\nFS_KEMs: X25519MLKEM768\nFS_ECDHE_curves: prime256v1 secp384r1 X25519\nFS_TLS12_sig_algs: RSA-PSS-RSAE+SHA256 RSA+SHA256 RSA-PSS-RSAE+SHA384 RSA+SHA384 RSA-PSS-RSAE+SHA512 RSA+SHA512 RSA+SHA1 ECDSA+SHA256 ECDSA+SHA384 ECDSA+SHA512 ECDSA+SHA1\nFS_TLS13_sig_algs: ECDSA+SHA384 RSA-PSS-RSAE+SHA256 RSA-PSS-RSAE+SHA384 RSA-PSS-RSAE+SHA512\ncert_signatureAlgorithm <hostCert#1>: SHA256 with RSA\ncert_keySize <hostCert#1>: RSA 2048 bits (exponent is 65537)\ncert_chain_of_trust <hostCert#1>: passed.\ncert_caIssuers <hostCert#1>: Amazon RSA 2048 S24 (Amazon from US)\ncert_signatureAlgorithm <hostCert#2>: ECDSA with SHA384\ncert_keySize <hostCert#2>: EC 384 bits (curve P-384)\ncert_chain_of_trust <hostCert#2>: passed.\ncert_caIssuers <hostCert#2>: Amazon ECDSA 384 S24 (Amazon from US)",
   "command": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults bitbucket.org:443",
   "tool": "testssl.sh 3.2.5",
   "report": "proofs/reports/bitbucket-https.json",
-  "changed": "2026-12-05T18:35:38Z"
+  "changed": "2026-12-10T03:26:53Z"
  },
  "bitbucket-ssh": {
   "id": "bitbucket-ssh",
   "title": "bitbucket.org SSH algorithms",
   "kind": "ssh-server",
   "target": "bitbucket.org:22",
-  "checked": "2026-12-09T03:26:03Z",
+  "checked": "2026-12-10T03:26:49Z",
   "status": "ok",
   "summary": [
    [
@@ -230,7 +230,7 @@
     "ssh-ed25519, ecdsa-sha2-nistp256, rsa-sha2-256, rsa-sha2-512, ssh-rsa"
    ]
   ],
-  "raw": "banner: SSH-2.0-conker_761dff656e-17539 1fb2b493a9ed\nkex: mlkem768x25519-sha256, curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256, ecdh-sha2-nistp384, ecdh-sha2-nistp521, diffie-hellman-group14-sha256, diffie-hellman-group14-sha1, diffie-hellman-group1-sha1\nkey: ssh-ed25519, ecdsa-sha2-nistp256, rsa-sha2-256, rsa-sha2-512, ssh-rsa",
+  "raw": "banner: SSH-2.0-conker_277d76b256-17574 2801d55b8777\nkex: mlkem768x25519-sha256, curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256, ecdh-sha2-nistp384, ecdh-sha2-nistp521, diffie-hellman-group14-sha256, diffie-hellman-group14-sha1, diffie-hellman-group1-sha1\nkey: ssh-ed25519, ecdsa-sha2-nistp256, rsa-sha2-256, rsa-sha2-512, ssh-rsa",
   "command": "ssh-audit -j -p 22 bitbucket.org",
   "tool": "positronsecurity/ssh-audit@sha256:6d5dee75fe91b5f6279f683f0e7d4374d2ba83e2227c8d9a17097aac2775127d",
   "report": "proofs/reports/bitbucket-ssh.json",
@@ -241,7 +241,7 @@
   "title": "api.cloudflare.com TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "api.cloudflare.com:443",
-  "checked": "2026-12-09T03:26:04Z",
+  "checked": "2026-12-10T03:26:55Z",
   "status": "ok",
   "summary": [
    [
@@ -280,7 +280,7 @@
   "title": "www.cloudflare.com TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "www.cloudflare.com:443",
-  "checked": "2026-12-09T03:26:19Z",
+  "checked": "2026-12-10T03:27:11Z",
   "status": "ok",
   "summary": [
    [
@@ -319,7 +319,7 @@
   "title": "pq.cloudflareresearch.com TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "pq.cloudflareresearch.com:443",
-  "checked": "2026-12-09T03:26:24Z",
+  "checked": "2026-12-10T03:27:06Z",
   "status": "ok",
   "summary": [
    [
@@ -358,7 +358,7 @@
   "title": "codeberg.org TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "codeberg.org:443",
-  "checked": "2026-12-09T03:26:28Z",
+  "checked": "2026-12-10T03:27:11Z",
   "status": "ok",
   "summary": [
    [
@@ -393,7 +393,7 @@
   "title": "codeberg.org SSH algorithms",
   "kind": "ssh-server",
   "target": "codeberg.org:22",
-  "checked": "2026-12-09T03:26:35Z",
+  "checked": "2026-12-10T03:27:36Z",
   "status": "ok",
   "summary": [
    [
@@ -424,7 +424,7 @@
   "title": "curl on Debian 12 (bookworm)",
   "kind": "tls-client",
   "target": "docker.io/library/buildpack-deps:bookworm-curl",
-  "checked": "2026-12-09T03:26:45Z",
+  "checked": "2026-12-10T03:27:52Z",
   "status": "ok",
   "summary": [
    [
@@ -463,7 +463,7 @@
   "title": "curl on Debian 13 (trixie)",
   "kind": "tls-client",
   "target": "docker.io/library/buildpack-deps:trixie-curl",
-  "checked": "2026-12-09T03:26:59Z",
+  "checked": "2026-12-10T03:28:16Z",
   "status": "ok",
   "summary": [
    [
@@ -502,12 +502,12 @@
   "title": "curl in the curlimages/curl image",
   "kind": "tls-client",
   "target": "docker.io/curlimages/curl:latest",
-  "checked": "2026-12-09T03:27:04Z",
+  "checked": "2026-12-10T03:28:15Z",
   "status": "ok",
   "summary": [
    [
     "Image",
-    "curlimages/curl@sha256:3fb7e13e5d179a845c97d78204f3f1064d1907037f26a3ebf91710571151fd93"
+    "curlimages/curl@sha256:7e4453d5b75226300a567e6b7b865d8c0da503d1550bbf5cd57849d69c8d9d4c"
    ],
    [
     "Post-quantum key share sent",
@@ -534,14 +534,14 @@
   "command": "docker.io/curlimages/curl:latest: curl -sk --max-time 20 https://capture:8443/",
   "tool": "TShark (Wireshark) 4.6.10",
   "report": "proofs/reports/curl-latest.txt",
-  "changed": "2026-12-05T16:31:48Z"
+  "changed": "2026-12-10T03:28:15Z"
  },
  "curl-ubuntu-jammy": {
   "id": "curl-ubuntu-jammy",
   "title": "curl on Ubuntu 22.04 (jammy)",
   "kind": "tls-client",
   "target": "docker.io/library/buildpack-deps:jammy-curl",
-  "checked": "2026-12-09T03:27:21Z",
+  "checked": "2026-12-10T03:28:26Z",
   "status": "ok",
   "summary": [
    [
@@ -580,7 +580,7 @@
   "title": "curl on Ubuntu 24.04 (noble)",
   "kind": "tls-client",
   "target": "docker.io/library/buildpack-deps:noble-curl",
-  "checked": "2026-12-09T03:27:18Z",
+  "checked": "2026-12-10T03:28:42Z",
   "status": "ok",
   "summary": [
    [
@@ -619,7 +619,7 @@
   "title": "ghcr.io TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "ghcr.io:443",
-  "checked": "2026-12-09T03:27:36Z",
+  "checked": "2026-12-10T03:28:35Z",
   "status": "ok",
   "summary": [
    [
@@ -654,7 +654,7 @@
   "title": "git over HTTPS in the alpine/git image",
   "kind": "tls-client",
   "target": "docker.io/alpine/git:latest",
-  "checked": "2026-12-09T03:27:34Z",
+  "checked": "2026-12-10T03:28:50Z",
   "status": "ok",
   "summary": [
    [
@@ -693,7 +693,7 @@
   "title": "gitea.com SSH algorithms",
   "kind": "ssh-server",
   "target": "gitea.com:22",
-  "checked": "2026-12-09T03:27:49Z",
+  "checked": "2026-12-10T03:28:45Z",
   "status": "ok",
   "summary": [
    [
@@ -724,7 +724,7 @@
   "title": "api.github.com TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "api.github.com:443",
-  "checked": "2026-12-09T03:27:52Z",
+  "checked": "2026-12-10T03:29:04Z",
   "status": "ok",
   "summary": [
    [
@@ -763,7 +763,7 @@
   "title": "github.com TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "github.com:443",
-  "checked": "2026-12-09T03:28:09Z",
+  "checked": "2026-12-10T03:29:05Z",
   "status": "ok",
   "summary": [
    [
@@ -802,7 +802,7 @@
   "title": "github.com SSH algorithms",
   "kind": "ssh-server",
   "target": "github.com:22",
-  "checked": "2026-12-09T03:28:25Z",
+  "checked": "2026-12-10T03:29:13Z",
   "status": "ok",
   "summary": [
    [
@@ -815,18 +815,18 @@
    ],
    [
     "Classical key exchange offered",
-    "curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256, ecdh-sha2-nistp384, ecdh-sha2-nistp521"
+    "curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256, ecdh-sha2-nistp384, ecdh-sha2-nistp521, diffie-hellman-group-exchange-sha256"
    ],
    [
     "Host key algorithms",
-    "ssh-ed25519, ecdsa-sha2-nistp256, rsa-sha2-512, rsa-sha2-256"
+    "ssh-ed25519, ecdsa-sha2-nistp256, rsa-sha2-512, rsa-sha2-256, ssh-rsa"
    ]
   ],
-  "raw": "banner: SSH-2.0-5704f3cd\nkex: mlkem768x25519-sha256, sntrup761x25519-sha512, sntrup761x25519-sha512@openssh.com, curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256, ecdh-sha2-nistp384, ecdh-sha2-nistp521\nkey: ssh-ed25519, ecdsa-sha2-nistp256, rsa-sha2-512, rsa-sha2-256",
+  "raw": "banner: SSH-2.0-53fa68c0\nkex: mlkem768x25519-sha256, sntrup761x25519-sha512, sntrup761x25519-sha512@openssh.com, curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256, ecdh-sha2-nistp384, ecdh-sha2-nistp521, diffie-hellman-group-exchange-sha256\nkey: ssh-ed25519, ecdsa-sha2-nistp256, rsa-sha2-512, rsa-sha2-256, ssh-rsa",
   "command": "ssh-audit -j -p 22 github.com",
   "tool": "positronsecurity/ssh-audit@sha256:6d5dee75fe91b5f6279f683f0e7d4374d2ba83e2227c8d9a17097aac2775127d",
   "report": "proofs/reports/github-ssh.json",
-  "changed": "2026-12-09T03:28:25Z"
+  "changed": "2026-12-10T03:29:13Z"
  },
  "github-webhooks": {
   "id": "github-webhooks",
@@ -872,7 +872,7 @@
   "title": "gitlab.com TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "gitlab.com:443",
-  "checked": "2026-12-09T03:28:47Z",
+  "checked": "2026-12-10T03:29:17Z",
   "status": "ok",
   "summary": [
    [
@@ -907,7 +907,7 @@
   "title": "gitlab.com SSH algorithms",
   "kind": "ssh-server",
   "target": "gitlab.com:22",
-  "checked": "2026-12-09T03:28:58Z",
+  "checked": "2026-12-10T03:29:55Z",
   "status": "ok",
   "summary": [
    [
@@ -938,7 +938,7 @@
   "title": "Go crypto/tls in the official golang image",
   "kind": "tls-client",
   "target": "docker.io/library/golang:latest",
-  "checked": "2026-12-09T03:29:05Z",
+  "checked": "2026-12-10T03:30:06Z",
   "status": "ok",
   "summary": [
    [
@@ -977,7 +977,7 @@
   "title": "www.google.com TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "www.google.com:443",
-  "checked": "2026-12-09T03:29:15Z",
+  "checked": "2026-12-10T03:30:19Z",
   "status": "ok",
   "summary": [
    [
@@ -1020,7 +1020,7 @@
   "title": "Java 21 (Eclipse Temurin) HttpsURLConnection",
   "kind": "tls-client",
   "target": "docker.io/library/eclipse-temurin:21-jdk",
-  "checked": "2026-12-09T03:29:36Z",
+  "checked": "2026-12-10T03:30:32Z",
   "status": "ok",
   "summary": [
    [
@@ -1059,7 +1059,7 @@
   "title": "Java 25 (Eclipse Temurin) HttpsURLConnection",
   "kind": "tls-client",
   "target": "docker.io/library/eclipse-temurin:25-jdk",
-  "checked": "2026-12-09T03:29:34Z",
+  "checked": "2026-12-10T03:30:30Z",
   "status": "ok",
   "summary": [
    [
@@ -1098,7 +1098,7 @@
   "title": "git.launchpad.net SSH algorithms",
   "kind": "ssh-server",
   "target": "git.launchpad.net:22",
-  "checked": "2026-12-09T03:29:56Z",
+  "checked": "2026-12-10T03:30:43Z",
   "status": "ok",
   "summary": [
    [
@@ -1129,7 +1129,7 @@
   "title": "acme-v02.api.letsencrypt.org TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "acme-v02.api.letsencrypt.org:443",
-  "checked": "2026-12-09T03:29:59Z",
+  "checked": "2026-12-10T03:30:54Z",
   "status": "ok",
   "summary": [
    [
@@ -1157,7 +1157,7 @@
     "key EC 384 bits (curve P-384); signed with ECDSA with SHA384"
    ]
   ],
-  "raw": "SSLv2: not offered\nSSLv3: not offered\nTLS1: not offered\nTLS1_1: not offered\nTLS1_2: offered\nTLS1_3: offered with final\nFS_ciphers: TLS_AES_256_GCM_SHA384 TLS_CHACHA20_POLY1305_SHA256 ECDHE-ECDSA-AES256-GCM-SHA384 ECDHE-ECDSA-AES256-SHA384 ECDHE-ECDSA-CHACHA20-POLY1305 TLS_AES_128_GCM_SHA256 ECDHE-ECDSA-AES128-GCM-SHA256 ECDHE-ECDSA-AES128-SHA256\nFS_KEMs: No KEMs offered, no PQ safe key exchange\nFS_ECDHE_curves: prime256v1 secp384r1 secp521r1 X25519 X448\nFS_TLS12_sig_algs: ECDSA+SHA256 ECDSA+SHA384 ECDSA+SHA512 ECDSA+SHA224\nFS_TLS13_sig_algs: ECDSA+SHA384\ncert_signatureAlgorithm <hostCert#1>: ECDSA with SHA384\ncert_keySize <hostCert#1>: EC 384 bits (curve P-384)\ncert_chain_of_trust <hostCert#1>: passed.\ncert_caIssuers <hostCert#1>: YE2 (Let's Encrypt from US)\ncert_signatureAlgorithm <hostCert#2>: ECDSA with SHA384\ncert_keySize <hostCert#2>: EC 384 bits (curve P-384)\ncert_chain_of_trust <hostCert#2>: passed.\ncert_caIssuers <hostCert#2>: YE1 (Let's Encrypt from US)",
+  "raw": "SSLv2: not offered\nSSLv3: not offered\nTLS1: not offered\nTLS1_1: not offered\nTLS1_2: offered\nTLS1_3: offered with final\nFS_ciphers: TLS_AES_256_GCM_SHA384 TLS_CHACHA20_POLY1305_SHA256 ECDHE-ECDSA-AES256-GCM-SHA384 ECDHE-ECDSA-AES256-SHA384 ECDHE-ECDSA-CHACHA20-POLY1305 TLS_AES_128_GCM_SHA256 ECDHE-ECDSA-AES128-GCM-SHA256 ECDHE-ECDSA-AES128-SHA256\nFS_KEMs: No KEMs offered, no PQ safe key exchange\nFS_ECDHE_curves: prime256v1 secp384r1 secp521r1 X25519 X448\nFS_TLS12_sig_algs: ECDSA+SHA256 ECDSA+SHA384 ECDSA+SHA512 ECDSA+SHA224\nFS_TLS13_sig_algs: ECDSA+SHA384\ncert_signatureAlgorithm <hostCert#1>: ECDSA with SHA384\ncert_keySize <hostCert#1>: EC 384 bits (curve P-384)\ncert_chain_of_trust <hostCert#1>: passed.\ncert_caIssuers <hostCert#1>: YE2 (Let's Encrypt from US)\ncert_signatureAlgorithm <hostCert#2>: ECDSA with SHA384\ncert_keySize <hostCert#2>: EC 384 bits (curve P-384)\ncert_chain_of_trust <hostCert#2>: passed.\ncert_caIssuers <hostCert#2>: YE2 (Let's Encrypt from US)",
   "command": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults acme-v02.api.letsencrypt.org:443",
   "tool": "testssl.sh 3.2.5",
   "report": "proofs/reports/letsencrypt-acme-https.json",
@@ -1168,7 +1168,7 @@
   "title": "login.microsoftonline.com TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "login.microsoftonline.com:443",
-  "checked": "2026-12-09T03:30:01Z",
+  "checked": "2026-12-10T03:30:55Z",
   "status": "ok",
   "summary": [
    [
@@ -1190,24 +1190,20 @@
    [
     "Certificate hostCert#1",
     "key RSA 2048 bits (exponent is 65537); signed with SHA256 with RSA"
-   ],
-   [
-    "Certificate hostCert#2",
-    "key RSA 2048 bits (exponent is 65537); signed with SHA384 with RSA"
    ]
   ],
-  "raw": "SSLv2: not offered\nSSLv3: not offered\nTLS1: not offered\nTLS1_1: not offered\nTLS1_2: offered\nTLS1_3: offered with final\nFS_ciphers: TLS_AES_256_GCM_SHA384 ECDHE-RSA-AES256-GCM-SHA384 ECDHE-RSA-AES256-SHA384 ECDHE-RSA-AES256-SHA TLS_AES_128_GCM_SHA256 ECDHE-RSA-AES128-GCM-SHA256 ECDHE-RSA-AES128-SHA256 ECDHE-RSA-AES128-SHA\nFS_KEMs: No KEMs offered, no PQ safe key exchange\nFS_ECDHE_curves: prime256v1 secp384r1\nFS_TLS12_sig_algs: RSA-PSS-RSAE+SHA256 RSA+SHA256 RSA-PSS-RSAE+SHA384 RSA+SHA384 RSA-PSS-RSAE+SHA512 RSA+SHA512 RSA+SHA1\nFS_TLS13_sig_algs: RSA-PSS-RSAE+SHA256 RSA-PSS-RSAE+SHA384 RSA-PSS-RSAE+SHA512\ncert_signatureAlgorithm <hostCert#1>: SHA256 with RSA\ncert_keySize <hostCert#1>: RSA 2048 bits (exponent is 65537)\ncert_chain_of_trust <hostCert#1>: passed.\ncert_caIssuers <hostCert#1>: DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc from US)\ncert_signatureAlgorithm <hostCert#2>: SHA384 with RSA\ncert_keySize <hostCert#2>: RSA 2048 bits (exponent is 65537)\ncert_chain_of_trust <hostCert#2>: passed.\ncert_caIssuers <hostCert#2>: Microsoft TLS G2 RSA CA OCSP 10 (Microsoft Corporation from US)",
+  "raw": "SSLv2: not offered\nSSLv3: not offered\nTLS1: not offered\nTLS1_1: not offered\nTLS1_2: offered\nTLS1_3: offered with final\nFS_ciphers: TLS_AES_256_GCM_SHA384 ECDHE-RSA-AES256-GCM-SHA384 ECDHE-RSA-AES256-SHA384 ECDHE-RSA-AES256-SHA TLS_AES_128_GCM_SHA256 ECDHE-RSA-AES128-GCM-SHA256 ECDHE-RSA-AES128-SHA256 ECDHE-RSA-AES128-SHA\nFS_KEMs: No KEMs offered, no PQ safe key exchange\nFS_ECDHE_curves: prime256v1 secp384r1\nFS_TLS12_sig_algs: RSA-PSS-RSAE+SHA256 RSA+SHA256 RSA-PSS-RSAE+SHA384 RSA+SHA384 RSA-PSS-RSAE+SHA512 RSA+SHA512 RSA+SHA1\nFS_TLS13_sig_algs: RSA-PSS-RSAE+SHA256 RSA-PSS-RSAE+SHA384 RSA-PSS-RSAE+SHA512\ncert_signatureAlgorithm: SHA256 with RSA\ncert_keySize: RSA 2048 bits (exponent is 65537)\ncert_chain_of_trust: passed.\ncert_caIssuers: DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc from US)",
   "command": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults login.microsoftonline.com:443",
   "tool": "testssl.sh 3.2.5",
   "report": "proofs/reports/microsoft-login-https.json",
-  "changed": "2026-12-09T03:30:01Z"
+  "changed": "2026-12-10T03:30:55Z"
  },
  "mozilla-https": {
   "id": "mozilla-https",
   "title": "www.mozilla.org TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "www.mozilla.org:443",
-  "checked": "2026-12-09T03:30:12Z",
+  "checked": "2026-12-10T03:30:58Z",
   "status": "ok",
   "summary": [
    [
@@ -1246,12 +1242,12 @@
   "title": "Node.js LTS https module in the official slim image",
   "kind": "tls-client",
   "target": "docker.io/library/node:lts-slim",
-  "checked": "2026-12-09T03:30:15Z",
+  "checked": "2026-12-10T03:31:03Z",
   "status": "ok",
   "summary": [
    [
     "Image",
-    "node@sha256:0266f6c9d930c7e62881a56f737231ea23fc02b0e96703da0784a09032f71389"
+    "node@sha256:d1bc497dd8ceb2b022365a924f667bca16d1cfe64079911ede70f426a8346818"
    ],
    [
     "Post-quantum key share sent",
@@ -1278,7 +1274,7 @@
   "command": "docker.io/library/node:lts-slim: node -e 'require(\"https\").get({host:\"capture\",port:8443,rejectUnauthorized:false},()=>{}).on(\"error\",()=>{})'",
   "tool": "TShark (Wireshark) 4.6.10",
   "report": "proofs/reports/node-lts-slim.txt",
-  "changed": "2026-12-05T16:31:52Z"
+  "changed": "2026-12-10T03:31:03Z"
  },
  "npm-registry-https": {
   "id": "npm-registry-https",
@@ -1324,7 +1320,7 @@
   "title": "cloudflare-dns.com (DNS over HTTPS) TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "cloudflare-dns.com:443",
-  "checked": "2026-12-09T03:30:34Z",
+  "checked": "2026-12-10T03:31:25Z",
   "status": "ok",
   "summary": [
    [
@@ -1359,7 +1355,7 @@
   "title": "PHP 8.3 streams in the official Debian-based image",
   "kind": "tls-client",
   "target": "docker.io/library/php:8.3-cli",
-  "checked": "2026-12-09T03:30:51Z",
+  "checked": "2026-12-10T03:32:13Z",
   "status": "ok",
   "summary": [
    [
@@ -1398,12 +1394,12 @@
   "title": "PHP 8.4 streams in the official Alpine-based image",
   "kind": "tls-client",
   "target": "docker.io/library/php:8.4-cli-alpine",
-  "checked": "2026-12-09T03:31:17Z",
+  "checked": "2026-12-10T03:32:28Z",
   "status": "ok",
   "summary": [
    [
     "Image",
-    "php@sha256:708cb240701dc45fe9bd12b530ad612b924c6d75ab6961194243b116c9344e40"
+    "php@sha256:27dfa2ee8fca616cd19da27b5e14393f0345e531a258d19182fbb0534b17353f"
    ],
    [
     "Post-quantum key share sent",
@@ -1430,14 +1426,14 @@
   "command": "docker.io/library/php:8.4-cli-alpine: php -r '@file_get_contents(\"https://capture:8443/\", false, stream_context_create([\"ssl\"=>[\"verify_peer\"=>false,\"verify_peer_name\"=>false]]));'",
   "tool": "TShark (Wireshark) 4.6.10",
   "report": "proofs/reports/php-8.4-alpine.txt",
-  "changed": "2026-12-09T03:31:17Z"
+  "changed": "2026-12-10T03:32:28Z"
  },
  "php-8.4-cli": {
   "id": "php-8.4-cli",
   "title": "PHP 8.4 streams in the official Debian-based image",
   "kind": "tls-client",
   "target": "docker.io/library/php:8.4-cli",
-  "checked": "2026-12-09T03:31:25Z",
+  "checked": "2026-12-10T03:32:39Z",
   "status": "ok",
   "summary": [
    [
@@ -1476,7 +1472,7 @@
   "title": "Python 3 urllib in the official slim image",
   "kind": "tls-client",
   "target": "docker.io/library/python:3-slim",
-  "checked": "2026-12-09T03:31:36Z",
+  "checked": "2026-12-10T03:32:43Z",
   "status": "ok",
   "summary": [
    [
@@ -1515,7 +1511,7 @@
   "title": "s3.amazonaws.com TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "s3.amazonaws.com:443",
-  "checked": "2026-12-09T03:31:35Z",
+  "checked": "2026-12-10T03:32:59Z",
   "status": "ok",
   "summary": [
    [
@@ -1539,7 +1535,7 @@
     "key RSA 2048 bits (exponent is 65537); signed with SHA256 with RSA"
    ]
   ],
-  "raw": "SSLv2: not offered\nSSLv3: not offered\nTLS1: not offered\nTLS1_1: not offered\nTLS1_2: offered\nTLS1_3: offered with final\nFS_ciphers: TLS_AES_256_GCM_SHA384 TLS_CHACHA20_POLY1305_SHA256 ECDHE-RSA-AES256-GCM-SHA384 ECDHE-RSA-AES256-SHA384 ECDHE-RSA-AES256-SHA ECDHE-RSA-CHACHA20-POLY1305 TLS_AES_128_GCM_SHA256 ECDHE-RSA-AES128-GCM-SHA256 ECDHE-RSA-AES128-SHA256 ECDHE-RSA-AES128-SHA\nFS_KEMs: SecP256r1MLKEM768 X25519MLKEM768\nFS_ECDHE_curves: prime256v1 secp384r1 secp521r1 X25519\nFS_TLS12_sig_algs: \nFS_TLS13_sig_algs: RSA-PSS-RSAE+SHA256 RSA-PSS-RSAE+SHA384 RSA-PSS-RSAE+SHA512\ncert_signatureAlgorithm: SHA256 with RSA\ncert_keySize: RSA 2048 bits (exponent is 65537)\ncert_chain_of_trust: passed.\ncert_caIssuers: Amazon RSA 2048 M01 (Amazon from US)",
+  "raw": "SSLv2: not offered\nSSLv3: not offered\nTLS1: not offered\nTLS1_1: not offered\nTLS1_2: offered\nTLS1_3: offered with final\nFS_ciphers: TLS_AES_256_GCM_SHA384 TLS_CHACHA20_POLY1305_SHA256 ECDHE-RSA-AES256-GCM-SHA384 ECDHE-RSA-AES256-SHA384 ECDHE-RSA-AES256-SHA ECDHE-RSA-CHACHA20-POLY1305 TLS_AES_128_GCM_SHA256 ECDHE-RSA-AES128-GCM-SHA256 ECDHE-RSA-AES128-SHA256 ECDHE-RSA-AES128-SHA\nFS_KEMs: SecP256r1MLKEM768 X25519MLKEM768\nFS_ECDHE_curves: prime256v1 secp384r1 secp521r1 X25519\nFS_TLS12_sig_algs: RSA-PSS-RSAE+SHA256 RSA-PSS-RSAE+SHA384 RSA-PSS-RSAE+SHA512 RSA+SHA256 RSA+SHA384 RSA+SHA512 RSA+SHA224 RSA+SHA1\nFS_TLS13_sig_algs: RSA-PSS-RSAE+SHA256 RSA-PSS-RSAE+SHA384 RSA-PSS-RSAE+SHA512\ncert_signatureAlgorithm: SHA256 with RSA\ncert_keySize: RSA 2048 bits (exponent is 65537)\ncert_chain_of_trust: passed.\ncert_caIssuers: Amazon RSA 2048 M01 (Amazon from US)",
   "command": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults s3.amazonaws.com:443",
   "tool": "testssl.sh 3.2.5",
   "report": "proofs/reports/s3-https.json",
@@ -1550,7 +1546,7 @@
   "title": "signal.org TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "signal.org:443",
-  "checked": "2026-12-09T03:31:53Z",
+  "checked": "2026-12-10T03:33:07Z",
   "status": "ok",
   "summary": [
    [
@@ -1589,7 +1585,7 @@
   "title": "git.sr.ht SSH algorithms",
   "kind": "ssh-server",
   "target": "git.sr.ht:22",
-  "checked": "2026-12-09T03:31:53Z",
+  "checked": "2026-12-10T03:34:02Z",
   "status": "ok",
   "summary": [
    [

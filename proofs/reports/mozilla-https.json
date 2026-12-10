@@ -7,14 +7,14 @@
   }
  ],
  "Invocation": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults --jsonfile-pretty /out/report.json www.mozilla.org:443",
- "at": "b8c5b5e223d1:/home/testssl/bin/openssl.Linux.x86_64",
+ "at": "394b2305f4d8:/home/testssl/bin/openssl.Linux.x86_64",
  "version": "3.2.5 ",
  "openssl": "OpenSSL 1.0.2-bad from Fri Mar 28 16:54:51 2025",
- "startTime": "1796787015",
+ "startTime": "1796873462",
  "scanResult": [
   {
    "targetHost": "www.mozilla.org",
-   "ip": "140.248.147.19",
+   "ip": "140.248.151.19",
    "port": "443",
    "rDNS": "--",
    "service": "HTTP",
@@ -131,12 +131,12 @@
     {
      "id": "sessionresumption_ID",
      "severity": "INFO",
-     "finding": "supported"
+     "finding": "not supported"
     },
     {
      "id": "TLS_timestamp",
      "severity": "INFO",
-     "finding": "off by 0 seconds from your localtime"
+     "finding": "off by -1 seconds from your localtime"
     },
     {
      "id": "certificate_compression",
@@ -231,7 +231,7 @@
     {
      "id": "cert_expirationStatus <hostCert#1>",
      "severity": "OK",
-     "finding": "40 >= 30 days"
+     "finding": "39 >= 30 days"
     },
     {
      "id": "cert_notBefore <hostCert#1>",
@@ -441,7 +441,7 @@
     {
      "id": "cert_expirationStatus <hostCert#2>",
      "severity": "HIGH",
-     "finding": "expires < 30 days (14)"
+     "finding": "expires < 30 days (13)"
     },
     {
      "id": "cert_notBefore <hostCert#2>",
@@ -550,5 +550,5 @@
    "rating": []
   }
  ],
- "scanTime": 27
+ "scanTime": 70
 }

@@ -16,11 +16,11 @@ Transport Layer Security
                     [This legacy_version field MUST be ignored. The supported_versions extension is present and MUST be used instead.]
                     [Severity level: Chat]
                     [Group: Deprecated]
-            Random: 44f77a049b3a850e0d7ce4dddbd7668309d3d15b5565490556dd862088e5db90
-                GMT Unix Time: Sep  1, 2006 00:08:36.000000000 UTC
-                Random Bytes: 9b3a850e0d7ce4dddbd7668309d3d15b5565490556dd862088e5db90
+            Random: 7fafc233a3db2b22a64e9e05f71c15fd4e83c23bc18f84a695a2feadfaa04a97
+                GMT Unix Time: Nov 19, 2037 06:29:07.000000000 UTC
+                Random Bytes: a3db2b22a64e9e05f71c15fd4e83c23bc18f84a695a2feadfaa04a97
             Session ID Length: 32
-            Session ID: 4af0b48f39dcf8bf718ba3cc9aa3003aca775bbd9061c0077391b48fc18ef416
+            Session ID: 60a5f7fb561bf1e46a6acd4bbcad1910cb1e619623668cfdccf23fa9bff77504
             Cipher Suites Length: 34
             Cipher Suites (17 suites)
                 Cipher Suite: TLS_AES_256_GCM_SHA384 (0x1302)
@@ -190,11 +190,11 @@ Transport Layer Security
                     Key Share Entry: Group: X25519MLKEM768, Key Exchange length: 1216
                         Group: X25519MLKEM768 (4588)
                         Key Exchange Length: 1216
-                        Key Exchange […]: 6810357b60c1104195700506da37cc5bb842e626885d84b0e1d709dedcc506484c2b794c64c2846ec706b2701244561043847b1e1988da34133643878acb3853f57143d97599c0425fe051bac23ef8d71e411419ba4612b9595ecc821614ec4e0d028a9d95a64a2c1ccb7277336
+                        Key Exchange […]: cfc33353d460b7969a05b45970070c95c30b0f8b59fa202ca27399abb7c8da3083b41a95b38130f366c1e324162be5427675c058d808db8c26c02420e239c4f724c0f5ba53a5d3a3cfe160e98648a2a590b09b96b5f01e67c46969ac2a515c23ab392133dc6d89eb653636444b4
                     Key Share Entry: Group: x25519, Key Exchange length: 32
                         Group: x25519 (29)
                         Key Exchange Length: 32
-                        Key Exchange: 1a5b8f7dd3c9c573a337eaf3d408dfd61b0ec5f71e2a930b45184de96c5e6153
+                        Key Exchange: 42b255fe1550a5fa05e9608217be08c184c9adc17be4eec5803cefbd1a168370
             Extension: compress_certificate (len=5)
                 Type: compress_certificate (27)
                 Length: 5

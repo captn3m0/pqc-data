@@ -7,10 +7,10 @@
   }
  ],
  "Invocation": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults --jsonfile-pretty /out/report.json acme-v02.api.letsencrypt.org:443",
- "at": "118d2928d3ad:/home/testssl/bin/openssl.Linux.x86_64",
+ "at": "e1ac4b58f1b4:/home/testssl/bin/openssl.Linux.x86_64",
  "version": "3.2.5 ",
  "openssl": "OpenSSL 1.0.2-bad from Fri Mar 28 16:54:51 2025",
- "startTime": "1796787003",
+ "startTime": "1796873457",
  "scanResult": [
   {
    "targetHost": "acme-v02.api.letsencrypt.org",
@@ -136,7 +136,7 @@
     {
      "id": "sessionresumption_ID",
      "severity": "INFO",
-     "finding": "supported"
+     "finding": "not supported"
     },
     {
      "id": "TLS_timestamp",
@@ -181,7 +181,7 @@
     {
      "id": "cert_serialNumber <hostCert#1>",
      "severity": "INFO",
-     "finding": "065B0089AE0FD0E1C64DDB3CEA54BD810366"
+     "finding": "0633A0A0323D9715737B6FAAEAB5FF6355A0"
     },
     {
      "id": "cert_serialNumberLen <hostCert#1>",
@@ -191,17 +191,17 @@
     {
      "id": "cert_fingerprintSHA1 <hostCert#1>",
      "severity": "INFO",
-     "finding": "A1851DAC439CC00CD0ADDDD74DE92F298FB6F8EF"
+     "finding": "4D77F9CCF7F5C816E6355484F1DB60DE3D347581"
     },
     {
      "id": "cert_fingerprintSHA256 <hostCert#1>",
      "severity": "INFO",
-     "finding": "BBFD633F8E05243059C76BC2E252A6F29861AF27F942A761F7AE8E8CC5B5A33A"
+     "finding": "6DCE77348F380F83651CD91919904272DEBA7CD5146F13FD08FF36E7872FB91E"
     },
     {
      "id": "cert <hostCert#1>",
      "severity": "INFO",
-     "finding": "-----BEGIN CERTIFICATE-----\nMIIEcTCCA/igAwIBAgISBlsAia4P0OHGTds86lS9gQNmMAoGCCqGSM49BAMDMDMxCzAJBgNVBAYTAlVTMRYwFAYDVQQKEw1MZXQncyBFbmNyeXB0MQwwCgYDVQQDEwNZRTIwHhcNMjYxMjA3MTQwODQ1WhcNMjcwMzA3MTQwODQ0WjAnMSUwIwYDVQQDExxhY21lLXYwMi5hcGkubGV0c2VuY3J5cHQub3JnMHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEUpjrd7nzqMdzGMpqzGjmXzwzvFe81kcmoZAm+a55DRngJRU23LKR2J/bBMpldFEQTCUvB+Z6zhGfuO7q45ObI0UJ6k9Hdajqs3Ma7M2fv0E5L6RYso2b/clZNUy15Axvo4IC2TCCAtUwDgYDVR0PAQH/BAQDAgeAMBMGA1UdJQQMMAoGCCsGAQUFBwMBMAwGA1UdEwEB/wQCMAAwHQYDVR0OBBYEFPFKH2clrVbnJ1XSeweoijw17lugMB8GA1UdIwQYMBaAFLlZ8o7PIvCG0zdI/3YUGLqC2FWHMDMGCCsGAQUFBwEBBCcwJTAjBggrBgEFBQcwAoYXaHR0cDovL3llMi5pLmxlbmNyLm9yZy8wgckGA1UdEQSBwTCBvoIeYWNtZS12MDItMS5hcGkubGV0c2VuY3J5cHQub3Jngh5hY21lLXYwMi0yLmFwaS5sZXRzZW5jcnlwdC5vcmeCHmFjbWUtdjAyLTMuYXBpLmxldHNlbmNyeXB0Lm9yZ4IeYWNtZS12MDItNC5hcGkubGV0c2VuY3J5cHQub3Jngh5hY21lLXYwMi01LmFwaS5sZXRzZW5jcnlwdC5vcmeCHGFjbWUtdjAyLmFwaS5sZXRzZW5jcnlwdC5vcmcwEwYDVR0gBAwwCjAIBgZngQwBAgEwLwYDVR0fBCgwJjAkoCKgIIYeaHR0cDovL3llMi5jLmxlbmNyLm9yZy8xMDMuY3JsMIIBFwYKKwYBBAHWeQIEAgSCAQcEggEDAQEAfwCOykcLrN5q86IGsKR6hLdG/h/Gv5U+JeabTuQCSPPG6AAAAaJRC3gWAAgAAAUAZQA6tgQDAEgwRgIhAJMxk8g9oHAup77nrFZB7V0bNBejfNmo+8+xUL9Pz3c4AiEAhbQx5ofdOHa00xjsIny1J6hPOFsgZlhNm8Kzo8DVi3YAfgBE6CL8K6sOku7Q6frWlmRgJ3bQF2DgiQUJySOhsD/DfwAAAaJRC3abAAgAAAUANdAg7AQDAEcwRQIhAL66+E9NhsQQVEhNi23rhMRG2vEev8Y4bseM7TVl015cAiAiSUtrvSWLDmGfnseKWstWFfFpe/J2GUeUvF3RhF4RdjAKBggqhkjOPQQDAwNnADBkAjALRym86QaVjRjsp654Diu465/ZuWi02Lj21sVSmOAXhVmPot/j1pre0ekg11BkiisCMG2mLGtTH1igkuPu1jKrF+u2z0m7H7MJlPUUi8NoXFCpICLYdS/RnmlXdpBUey9qcA==\n-----END CERTIFICATE-----"
+     "finding": "-----BEGIN CERTIFICATE-----\nMIIEXTCCA+SgAwIBAgISBjOgoDI9lxVze2+q6rX/Y1WgMAoGCCqGSM49BAMDMDMxCzAJBgNVBAYTAlVTMRYwFAYDVQQKEw1MZXQncyBFbmNyeXB0MQwwCgYDVQQDEwNZRTIwHhcNMjYxMjA3MTQwODQ1WhcNMjcwMzA3MTQwODQ0WjAnMSUwIwYDVQQDExxhY21lLXYwMi5hcGkubGV0c2VuY3J5cHQub3JnMHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEverV2kRkqUnarqTH6Hgt/vMOx2xr3LrCCC5MkRTBHssxfAAyKWt8sQbfPHISoIzg4HI1JqJeow/tST3LHNvI/pterwSl0wSdMpZe5SoynFR9kgZYDnrb58caQ7ttx3Rwo4ICxTCCAsEwDgYDVR0PAQH/BAQDAgeAMBMGA1UdJQQMMAoGCCsGAQUFBwMBMAwGA1UdEwEB/wQCMAAwHQYDVR0OBBYEFGIYV694ESOt45UkNwbz72rB73M8MB8GA1UdIwQYMBaAFLlZ8o7PIvCG0zdI/3YUGLqC2FWHMDMGCCsGAQUFBwEBBCcwJTAjBggrBgEFBQcwAoYXaHR0cDovL3llMi5pLmxlbmNyLm9yZy8wgckGA1UdEQSBwTCBvoIeYWNtZS12MDItMS5hcGkubGV0c2VuY3J5cHQub3Jngh5hY21lLXYwMi0yLmFwaS5sZXRzZW5jcnlwdC5vcmeCHmFjbWUtdjAyLTMuYXBpLmxldHNlbmNyeXB0Lm9yZ4IeYWNtZS12MDItNC5hcGkubGV0c2VuY3J5cHQub3Jngh5hY21lLXYwMi01LmFwaS5sZXRzZW5jcnlwdC5vcmeCHGFjbWUtdjAyLmFwaS5sZXRzZW5jcnlwdC5vcmcwEwYDVR0gBAwwCjAIBgZngQwBAgEwLgYDVR0fBCcwJTAjoCGgH4YdaHR0cDovL3llMi5jLmxlbmNyLm9yZy8zMy5jcmwwggEEBgorBgEEAdZ5AgQCBIH1BIHyAPAAdwBMY9yY5Zwdq4j2Hoo93q6Pq0SjN3tfm5TD+6Gc/MG+JgAAAaJRC3deAAAEAwBIMEYCIQCLack5Vy7ylIJwnidVsdnMnGqRzWclOPeMhQuf66xSEgIhAK0u21FK1XryfSAei4QgIfqmUs82ystw2DzyDtzOP8UtAHUAHJ9oLOn68EVpUPgbloqH3dsyENhM5siy44JSSsTPWZ8AAAGiUQt3XAAABAMARjBEAiAPUI2yjL57OL9y871ahcoAXxQvK+s0vwRZfzIsPq6dCQIgJdKlfMCtJ3sbHr3FqZ9AN4BA67eelJBvoSjCmtNoa78wCgYIKoZIzj0EAwMDZwAwZAIwdSpHVFMooTLjlZrrvDg2hD7/cU3c8Ew33XHVz0Xh4ru2BJ6EcJOkXqlqUadbm8nsAjBuFJN0ucJ5K2KvLuyusPhcL9NAlCHoSVBYMK739lDPXvqW8J3TL4QgHujRRz0lQQ0=\n-----END CERTIFICATE-----"
     },
     {
      "id": "cert_commonName <hostCert#1>",
@@ -236,7 +236,7 @@
     {
      "id": "cert_expirationStatus <hostCert#1>",
      "severity": "OK",
-     "finding": "88 >= 30 days"
+     "finding": "87 >= 30 days"
     },
     {
      "id": "cert_notBefore <hostCert#1>",
@@ -261,7 +261,7 @@
     {
      "id": "cert_crlDistributionPoints <hostCert#1>",
      "severity": "INFO",
-     "finding": "http://ye2.c.lencr.org/103.crl"
+     "finding": "http://ye2.c.lencr.org/33.crl"
     },
     {
      "id": "cert_ocspURL <hostCert#1>",
@@ -421,7 +421,7 @@
     {
      "id": "cert_serialNumber <hostCert#2>",
      "severity": "INFO",
-     "finding": "064313D3C97368A82E7529408E8423E11D99"
+     "finding": "05103D067C3538DA50FEB21D0BCD43A744A6"
     },
     {
      "id": "cert_serialNumberLen <hostCert#2>",
@@ -431,17 +431,17 @@
     {
      "id": "cert_fingerprintSHA1 <hostCert#2>",
      "severity": "INFO",
-     "finding": "E15E49497F5314709C1A0B613B1C1687308E2767"
+     "finding": "EAD0B6CFF233D4C8AAE4E8DD6333F6C22C4F5BB1"
     },
     {
      "id": "cert_fingerprintSHA256 <hostCert#2>",
      "severity": "INFO",
-     "finding": "D59C7964D0ADB609ACEABEA4199502222E4DC875584B4D22D704A6D09EEB6B59"
+     "finding": "8D044B37EB725A0722F2E94893F406CA99A1BA94804B235CA5B4CD136F255EBC"
     },
     {
      "id": "cert <hostCert#2>",
      "severity": "INFO",
-     "finding": "-----BEGIN CERTIFICATE-----\nMIIEcTCCA/egAwIBAgISBkMT08lzaKgudSlAjoQj4R2ZMAoGCCqGSM49BAMDMDMxCzAJBgNVBAYTAlVTMRYwFAYDVQQKEw1MZXQncyBFbmNyeXB0MQwwCgYDVQQDEwNZRTEwHhcNMjYxMjA3MTQwODQ1WhcNMjcwMzA3MTQwODQ0WjAnMSUwIwYDVQQDExxhY21lLXYwMi5hcGkubGV0c2VuY3J5cHQub3JnMHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEXHrRRLNzW9VcdyijWvB4cN1KyuSQFL0gBQxwybG1MggwrnePO2HrG3lZqj4Bwrqh5v8B1pKahIV8DUmq/o9dhlTZZIt/8o5SPU+a3dSO4yikdtyVwDyCQEPJaPOfZ+xqo4IC2DCCAtQwDgYDVR0PAQH/BAQDAgeAMBMGA1UdJQQMMAoGCCsGAQUFBwMBMAwGA1UdEwEB/wQCMAAwHQYDVR0OBBYEFPoIZxoYFO2qLclLIbla2etkiJkGMB8GA1UdIwQYMBaAFLsgykcL/tflnPmPCSqjjDdFsbzYMDMGCCsGAQUFBwEBBCcwJTAjBggrBgEFBQcwAoYXaHR0cDovL3llMS5pLmxlbmNyLm9yZy8wgckGA1UdEQSBwTCBvoIeYWNtZS12MDItMS5hcGkubGV0c2VuY3J5cHQub3Jngh5hY21lLXYwMi0yLmFwaS5sZXRzZW5jcnlwdC5vcmeCHmFjbWUtdjAyLTMuYXBpLmxldHNlbmNyeXB0Lm9yZ4IeYWNtZS12MDItNC5hcGkubGV0c2VuY3J5cHQub3Jngh5hY21lLXYwMi01LmFwaS5sZXRzZW5jcnlwdC5vcmeCHGFjbWUtdjAyLmFwaS5sZXRzZW5jcnlwdC5vcmcwEwYDVR0gBAwwCjAIBgZngQwBAgEwLgYDVR0fBCcwJTAjoCGgH4YdaHR0cDovL3llMS5jLmxlbmNyLm9yZy8yNi5jcmwwggEXBgorBgEEAdZ5AgQCBIIBBwSCAQMBAQB/ABqLnWuN15HRzQVJ7bYDVdYGtk+tMNtx/niPD8fI+8SxAAABolELd9EACAAABQAptG1BBAMASDBGAiEA/U9UGrddvX3cAopGrhHkBW41RT30LiYS6BpW0i5eKOECIQCbVRZt8ZcVfJk9HAN84eXleyQh+TdbSrnMy7eGaZJ76AB+AI7KRwus3mrzogawpHqEt0b+H8a/lT4l5ptO5AJI88boAAABolELeBYACAAABQBlADqfBAMARzBFAiBWgu7Au77OGvbXu80UNXaU7LHUJaEHXxPCtl4jFJtYmAIhAKtwGclXOYSA11h6zNkueYiCXJQu8SSDMRNRPtWFC5XBMAoGCCqGSM49BAMDA2gAMGUCMExNC/0H16Ddg9lFzom48MGWJzalRkddOX7K63qng2DsovzpGN1DGv0z6TSIMh/w7QIxAM5gJjRMWcAkjNEWu4q5MD/HqBOj6CoqWGlX/uktaCXOkrhaXDuZROkp//0FX1lUxw==\n-----END CERTIFICATE-----"
+     "finding": "-----BEGIN CERTIFICATE-----\nMIIEcjCCA/egAwIBAgISBRA9Bnw1ONpQ/rIdC81Dp0SmMAoGCCqGSM49BAMDMDMxCzAJBgNVBAYTAlVTMRYwFAYDVQQKEw1MZXQncyBFbmNyeXB0MQwwCgYDVQQDEwNZRTIwHhcNMjYxMjA3MTQwODQ1WhcNMjcwMzA3MTQwODQ0WjAnMSUwIwYDVQQDExxhY21lLXYwMi5hcGkubGV0c2VuY3J5cHQub3JnMHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEp6lCPY5qSKC6BG6dLfSiNgfIq+bJHWrD+H++RUFFoKBDCmUtVNJ0xrmQyhrP19inikqUEKyp8HZtZfZ2Ux6VJ7U6FtVd5jIDwZKPeChbEIYLmUpVFMsX5t9stHMZrB7Qo4IC2DCCAtQwDgYDVR0PAQH/BAQDAgeAMBMGA1UdJQQMMAoGCCsGAQUFBwMBMAwGA1UdEwEB/wQCMAAwHQYDVR0OBBYEFKo0RkGceCPsAWsMpKHiF+h/J+otMB8GA1UdIwQYMBaAFLlZ8o7PIvCG0zdI/3YUGLqC2FWHMDMGCCsGAQUFBwEBBCcwJTAjBggrBgEFBQcwAoYXaHR0cDovL3llMi5pLmxlbmNyLm9yZy8wgckGA1UdEQSBwTCBvoIeYWNtZS12MDItMS5hcGkubGV0c2VuY3J5cHQub3Jngh5hY21lLXYwMi0yLmFwaS5sZXRzZW5jcnlwdC5vcmeCHmFjbWUtdjAyLTMuYXBpLmxldHNlbmNyeXB0Lm9yZ4IeYWNtZS12MDItNC5hcGkubGV0c2VuY3J5cHQub3Jngh5hY21lLXYwMi01LmFwaS5sZXRzZW5jcnlwdC5vcmeCHGFjbWUtdjAyLmFwaS5sZXRzZW5jcnlwdC5vcmcwEwYDVR0gBAwwCjAIBgZngQwBAgEwLgYDVR0fBCcwJTAjoCGgH4YdaHR0cDovL3llMi5jLmxlbmNyLm9yZy8zOS5jcmwwggEXBgorBgEEAdZ5AgQCBIIBBwSCAQMBAQB+AKKBABhzThduHUfglUDzgbpUZpfNY6hDUHFuuAlO2vENAAABolELdvsACAAABQBhLhgyBAMARzBFAiAmKbOcu+MvhpPh7y1TSVL6WxSvnhsuPLUorWGFXkBfrQIhALUWsJ2mKf+3lUlA2mg7mUVyB6/MeEN3isqTH+L3/m6+AH8AROgi/CurDpLu0On61pZkYCd20Bdg4IkFCckjobA/w38AAAGiUQt2iAAIAAAFADXQIOIEAwBIMEYCIQDMSCftQYVWsSNv1ptqVP/t8SDGM0zAtQe/P38xI+8V1wIhAPqGxL9Pk74NVlcW4uDusBAac816qd9yDW+mq4lEB5tGMAoGCCqGSM49BAMDA2kAMGYCMQCJj38Df16F5MHhCOA5vqWCfZ9m4FBIxV6/aqr0NP0HBaWwkxaIrM4d3JtmL9Om1msCMQDzWL36MAkZ/BB0wzMg2x2yKZ4C4iX2tsuWcLBCHQS1mt07R+eAcIHq7q8rEhr69Nk=\n-----END CERTIFICATE-----"
     },
     {
      "id": "cert_commonName <hostCert#2>",
@@ -476,7 +476,7 @@
     {
      "id": "cert_expirationStatus <hostCert#2>",
      "severity": "OK",
-     "finding": "88 >= 30 days"
+     "finding": "87 >= 30 days"
     },
     {
      "id": "cert_notBefore <hostCert#2>",
@@ -501,7 +501,7 @@
     {
      "id": "cert_crlDistributionPoints <hostCert#2>",
      "severity": "INFO",
-     "finding": "http://ye1.c.lencr.org/26.crl"
+     "finding": "http://ye2.c.lencr.org/39.crl"
     },
     {
      "id": "cert_ocspURL <hostCert#2>",
@@ -541,17 +541,17 @@
     {
      "id": "cert_caIssuers <hostCert#2>",
      "severity": "INFO",
-     "finding": "YE1 (Let's Encrypt from US)"
+     "finding": "YE2 (Let's Encrypt from US)"
     },
     {
      "id": "intermediate_cert <#1> <hostCert#2>",
      "severity": "INFO",
-     "finding": "-----BEGIN CERTIFICATE-----\nMIICizCCAhGgAwIBAgIQXd1w3TH4AchcGGp6BLgK/jAKBggqhkjOPQQDAzAuMQswCQYDVQQGEwJVUzENMAsGA1UEChMESVNSRzEQMA4GA1UEAxMHUm9vdCBZRTAeFw0yNTA5MDMwMDAwMDBaFw0yODA5MDIyMzU5NTlaMDMxCzAJBgNVBAYTAlVTMRYwFAYDVQQKEw1MZXQncyBFbmNyeXB0MQwwCgYDVQQDEwNZRTEwdjAQBgcqhkjOPQIBBgUrgQQAIgNiAAQHZVB1/mimla2hfSurylScjPMZaOJXLz/NnAc2sylm8WDyhU9Ccp+zASQi5vSwGGJjSGklkD9fdPR8GpyDIOIjCEfrnbt/v+ZSEPLLEGbaM6EccDbN7p9xteIm2Avf+ryjge4wgeswDgYDVR0PAQH/BAQDAgGGMBMGA1UdJQQMMAoGCCsGAQUFBwMBMBIGA1UdEwEB/wQIMAYBAf8CAQAwHQYDVR0OBBYEFLsgykcL/tflnPmPCSqjjDdFsbzYMB8GA1UdIwQYMBaAFKPIJlqOoUzQNWP8myPIOq5W809WMDIGCCsGAQUFBwEBBCYwJDAiBggrBgEFBQcwAoYWaHR0cDovL3llLmkubGVuY3Iub3JnLzATBgNVHSAEDDAKMAgGBmeBDAECATAnBgNVHR8EIDAeMBygGqAYhhZodHRwOi8veWUuYy5sZW5jci5vcmcvMAoGCCqGSM49BAMDA2gAMGUCMQDgjUEahFT/h3DRakqiPZpLvPgfZwkt6K2EOMmh1nvEzl83eMLYcod4GCl3b0J1Nn0CMBNYmEQJb4CEG5WoOe7aRn/LVKu6saHmHEynI7ysIPd8zQsK1HdmhlHKlw9Z5GpGvA==\n-----END CERTIFICATE-----"
+     "finding": "-----BEGIN CERTIFICATE-----\nMIICjDCCAhGgAwIBAgIQTfOxXdbAeExQfNN7WObxFTAKBggqhkjOPQQDAzAuMQswCQYDVQQGEwJVUzENMAsGA1UEChMESVNSRzEQMA4GA1UEAxMHUm9vdCBZRTAeFw0yNTA5MDMwMDAwMDBaFw0yODA5MDIyMzU5NTlaMDMxCzAJBgNVBAYTAlVTMRYwFAYDVQQKEw1MZXQncyBFbmNyeXB0MQwwCgYDVQQDEwNZRTIwdjAQBgcqhkjOPQIBBgUrgQQAIgNiAARxmrQzkdbEEL3MqXt3dJQttYc47axkdDTHud5TPqM2z5uSD5cmk0WrHlWXvnlvqBLqiB34kluxIbmMyAiq3/YD6e80/vV259K8XQIdjFXloYOa0mIU71f7HQ09PvYDlw+jge4wgeswDgYDVR0PAQH/BAQDAgGGMBMGA1UdJQQMMAoGCCsGAQUFBwMBMBIGA1UdEwEB/wQIMAYBAf8CAQAwHQYDVR0OBBYEFLlZ8o7PIvCG0zdI/3YUGLqC2FWHMB8GA1UdIwQYMBaAFKPIJlqOoUzQNWP8myPIOq5W809WMDIGCCsGAQUFBwEBBCYwJDAiBggrBgEFBQcwAoYWaHR0cDovL3llLmkubGVuY3Iub3JnLzATBgNVHSAEDDAKMAgGBmeBDAECATAnBgNVHR8EIDAeMBygGqAYhhZodHRwOi8veWUuYy5sZW5jci5vcmcvMAoGCCqGSM49BAMDA2kAMGYCMQDIcnw5dcZLN9ffynXnnkLD/itSJEycJPb3sRkzeqBowup7vOsAwaqoCnNn/jh9wycCMQCJM6CPlaOC4pQYYbJtVPYbDKrIb2EKk5NpOpE6/XttQYZV/3gilB9l+Cc/DOVwmyg=\n-----END CERTIFICATE-----"
     },
     {
      "id": "intermediate_cert_fingerprintSHA256 <#1> <hostCert#2>",
      "severity": "INFO",
-     "finding": "A2372D06431E9716365EEED47EC020351497D182FCC038E457E58168A03CAC07"
+     "finding": "97658DE8C68DFA98ACE1E5028A63D54A1AAE911B3E21471076C6850CD08CBAB4"
     },
     {
      "id": "intermediate_cert_notBefore <#1> <hostCert#2>",
@@ -571,7 +571,7 @@
     {
      "id": "intermediate_cert_chain <#1> <hostCert#2>",
      "severity": "INFO",
-     "finding": "YE1 <-- Root YE"
+     "finding": "YE2 <-- Root YE"
     },
     {
      "id": "intermediate_cert <#2> <hostCert#2>",
