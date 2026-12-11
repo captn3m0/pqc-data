@@ -7,14 +7,14 @@
   }
  ],
  "Invocation": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults --jsonfile-pretty /out/report.json cloudflare-dns.com:443",
- "at": "903c4dc1e16f:/home/testssl/bin/openssl.Linux.x86_64",
+ "at": "a56a53d2e6e6:/home/testssl/bin/openssl.Linux.x86_64",
  "version": "3.2.5 ",
  "openssl": "OpenSSL 1.0.2-bad from Fri Mar 28 16:54:51 2025",
- "startTime": "1796873489",
+ "startTime": "1796959890",
  "scanResult": [
   {
    "targetHost": "cloudflare-dns.com",
-   "ip": "104.16.248.249",
+   "ip": "104.16.249.249",
    "port": "443",
    "rDNS": "--",
    "service": "HTTP",
@@ -231,7 +231,7 @@
     {
      "id": "cert_expirationStatus",
      "severity": "HIGH",
-     "finding": "expires < 30 days (11)"
+     "finding": "expires < 30 days (10)"
     },
     {
      "id": "cert_notBefore",
@@ -346,7 +346,7 @@
   },
   {
    "targetHost": "cloudflare-dns.com",
-   "ip": "104.16.249.249",
+   "ip": "104.16.248.249",
    "port": "443",
    "rDNS": "--",
    "service": "HTTP",
@@ -563,7 +563,7 @@
     {
      "id": "cert_expirationStatus",
      "severity": "HIGH",
-     "finding": "expires < 30 days (11)"
+     "finding": "expires < 30 days (10)"
     },
     {
      "id": "cert_notBefore",
@@ -677,5 +677,5 @@
    "rating": []
   }
  ],
- "scanTime": 138
+ "scanTime": 140
 }

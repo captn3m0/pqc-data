@@ -7,10 +7,10 @@
   }
  ],
  "Invocation": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults --jsonfile-pretty /out/report.json gitlab.com:443",
- "at": "3f28baf2327f:/home/testssl/bin/openssl.Linux.x86_64",
+ "at": "c0d1e854da0a:/home/testssl/bin/openssl.Linux.x86_64",
  "version": "3.2.5 ",
  "openssl": "OpenSSL 1.0.2-bad from Fri Mar 28 16:54:51 2025",
- "startTime": "1796873361",
+ "startTime": "1796959773",
  "scanResult": [
   {
    "targetHost": "gitlab.com",
@@ -131,7 +131,7 @@
     {
      "id": "sessionresumption_ID",
      "severity": "INFO",
-     "finding": "not supported"
+     "finding": "supported"
     },
     {
      "id": "TLS_timestamp",
@@ -231,7 +231,7 @@
     {
      "id": "cert_expirationStatus",
      "severity": "OK",
-     "finding": "153 >= 60 days"
+     "finding": "152 >= 60 days"
     },
     {
      "id": "cert_notBefore",
@@ -281,7 +281,7 @@
     {
      "id": "DNS_CAArecord",
      "severity": "OK",
-     "finding": "issue=amazon.com, issue=amazonaws.com, issue=amazontrust.com, issue=awstrust.com, issue=comodoca.com, issue=digicert.com;, issue=globalsign.com, issue=letsencrypt.org, issue=pki.goog;, issue=sectigo.com, issue=ssl.com, issuewild=comodoca.com"
+     "finding": "iodef=mailto:security@gitlab.com, issue=amazon.com, issue=amazonaws.com, issue=amazontrust.com, issue=awstrust.com, issue=comodoca.com, issue=digicert.com;, issue=globalsign.com, issue=letsencrypt.org, issue=pki.goog;, issue=sectigo.com, issue=ssl.com, issuewild=comodoca.com"
     },
     {
      "id": "certificate_transparency",
@@ -375,5 +375,5 @@
    "rating": []
   }
  ],
- "scanTime": 79
+ "scanTime": 29
 }

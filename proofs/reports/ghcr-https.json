@@ -7,16 +7,16 @@
   }
  ],
  "Invocation": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults --jsonfile-pretty /out/report.json ghcr.io:443",
- "at": "1f1edcb32418:/home/testssl/bin/openssl.Linux.x86_64",
+ "at": "6dbc5f85309b:/home/testssl/bin/openssl.Linux.x86_64",
  "version": "3.2.5 ",
  "openssl": "OpenSSL 1.0.2-bad from Fri Mar 28 16:54:51 2025",
- "startTime": "1796873317",
+ "startTime": "1796959715",
  "scanResult": [
   {
    "targetHost": "ghcr.io",
-   "ip": "140.82.114.33",
+   "ip": "140.82.112.34",
    "port": "443",
-   "rDNS": "lb-140-82-114-33-iad.github.com.",
+   "rDNS": "lb-140-82-112-34-iad.github.com.",
    "service": "HTTP",
    "pretest": [
     {
@@ -236,7 +236,7 @@
     {
      "id": "cert_expirationStatus",
      "severity": "OK",
-     "finding": "85 >= 60 days"
+     "finding": "84 >= 60 days"
     },
     {
      "id": "cert_notBefore",
@@ -281,7 +281,7 @@
     {
      "id": "DNS_CAArecord",
      "severity": "OK",
-     "finding": "issue=digicert.com, issue=sectigo.com, issuewild=digicert.com, issuewild=sectigo.com"
+     "finding": "issue=digicert.com, issue=letsencrypt.org, issue=sectigo.com, issuewild=digicert.com, issuewild=letsencrypt.org, issuewild=sectigo.com"
     },
     {
      "id": "certificate_transparency",
@@ -375,5 +375,5 @@
    "rating": []
   }
  ],
- "scanTime": 25
+ "scanTime": 64
 }
