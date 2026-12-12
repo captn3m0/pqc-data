@@ -16,11 +16,11 @@ Transport Layer Security
                     [This legacy_version field MUST be ignored. The supported_versions extension is present and MUST be used instead.]
                     [Severity level: Chat]
                     [Group: Deprecated]
-            Random: d9a11e050c165fafb42e7cf9923fc00712af3e44da199aedc3022611040aa70d
-                GMT Unix Time: Sep 13, 2085 10:20:53.000000000 UTC
-                Random Bytes: 0c165fafb42e7cf9923fc00712af3e44da199aedc3022611040aa70d
+            Random: 36d8bcef6a58661818a2ced4e5dbc46ff587f15b901ca9fa236c2087729fdc5a
+                GMT Unix Time: Feb 28, 1999 03:50:07.000000000 UTC
+                Random Bytes: 6a58661818a2ced4e5dbc46ff587f15b901ca9fa236c2087729fdc5a
             Session ID Length: 32
-            Session ID: f0be10896ba29f6dffef6f2762e870ab0c3dd3625d135e8f79491b24de0239a8
+            Session ID: b643628e55548657bd40519a430fec2c7a4b4e95fe2e2208d67dcc364071f700
             Cipher Suites Length: 104
             Cipher Suites (52 suites)
                 Cipher Suite: TLS_AES_256_GCM_SHA384 (0x1302)
@@ -225,11 +225,11 @@ Transport Layer Security
                     Key Share Entry: Group: X25519MLKEM768, Key Exchange length: 1216
                         Group: X25519MLKEM768 (4588)
                         Key Exchange Length: 1216
-                        Key Exchange […]: 56b3484f7117781c86b492c6cce659aa19c07e7192ef315ac9e10a53698cd9948e093152a5f5485e5953466949c205309a08bec355577072b819d87b322b65607c8b955cc86568054f0bcb5b27cc32f3882ca58a503a7b2d029e7c768802c0c6ba758899376cadc72901c835c06
+                        Key Exchange […]: 32a26d4f001d998bb669db72cb185306f95f4c9707374669890b53ebbb1f3becabe9e240159acd6236cd71324aec594671c0977c224188d9a9d1c3ae594156b5f4493ae43de18c04c55c1ab9746504dc30590100414ac558b0c38ec24dc8c911d818b0813328ec1b99aa32142a5
                     Key Share Entry: Group: x25519, Key Exchange length: 32
                         Group: x25519 (29)
                         Key Exchange Length: 32
-                        Key Exchange: 51ba5143b895e7c452844009fcba34263ebe16ae139781506a168f4760d6b043
+                        Key Exchange: 9939dffc8e7ba985d42084ec8b086780854d749159b77b8581866dfa2a067a1b
             [JA4: t13d521100_b262b3658495_8e6e362c5eac]
             [JA4_r […]: t13d521100_002f,0032,0033,0035,0038,0039,003c,003d,0040,0067,006a,006b,009c,009d,009e,009f,00a2,00a3,1301,1302,1303,c009,c00a,c013,c014,c023,c024,c027,c028,c02b,c02c,c02f,c030,c050,c051,c052,c053,c056,c057,c05c,c05d,c060,c061,]
             [JA3 Fullstring […]: 771,4866-4867-4865-49199-49195-49200-49196-158-49191-103-49192-107-163-159-52393-52392-52394-49325-49311-49245-49249-49239-49235-162-49324-49310-49244-49248-49238-49234-49188-106-49187-64-49162-49172-57-56-49161-49171]
