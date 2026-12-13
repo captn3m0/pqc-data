@@ -7,16 +7,16 @@
   }
  ],
  "Invocation": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults --jsonfile-pretty /out/report.json www.apple.com:443",
- "at": "af6341e0337a:/home/testssl/bin/openssl.Linux.x86_64",
+ "at": "5a5aba9b191e:/home/testssl/bin/openssl.Linux.x86_64",
  "version": "3.2.5 ",
  "openssl": "OpenSSL 1.0.2-bad from Fri Mar 28 16:54:51 2025",
- "startTime": "1797045906",
+ "startTime": "1797132372",
  "scanResult": [
   {
    "targetHost": "www.apple.com",
-   "ip": "23.60.175.51",
+   "ip": "23.45.136.241",
    "port": "443",
-   "rDNS": "a23-60-175-51.deploy.static.akamaitechnologies.com.",
+   "rDNS": "a23-45-136-241.deploy.static.akamaitechnologies.com.",
    "service": "HTTP",
    "pretest": [
     {
@@ -231,7 +231,7 @@
     {
      "id": "cert_expirationStatus",
      "severity": "OK",
-     "finding": "152 >= 60 days"
+     "finding": "151 >= 60 days"
     },
     {
      "id": "cert_notBefore",
@@ -345,5 +345,5 @@
    "rating": []
   }
  ],
- "scanTime": 33
+ "scanTime": 23
 }

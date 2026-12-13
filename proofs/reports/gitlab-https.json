@@ -7,10 +7,10 @@
   }
  ],
  "Invocation": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults --jsonfile-pretty /out/report.json gitlab.com:443",
- "at": "fcc377f0a252:/home/testssl/bin/openssl.Linux.x86_64",
+ "at": "5e34dca714ee:/home/testssl/bin/openssl.Linux.x86_64",
  "version": "3.2.5 ",
  "openssl": "OpenSSL 1.0.2-bad from Fri Mar 28 16:54:51 2025",
- "startTime": "1797046072",
+ "startTime": "1797132487",
  "scanResult": [
   {
    "targetHost": "gitlab.com",
@@ -231,7 +231,7 @@
     {
      "id": "cert_expirationStatus",
      "severity": "OK",
-     "finding": "151 >= 60 days"
+     "finding": "150 >= 60 days"
     },
     {
      "id": "cert_notBefore",
@@ -375,5 +375,5 @@
    "rating": []
   }
  ],
- "scanTime": 31
+ "scanTime": 30
 }
