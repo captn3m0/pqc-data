@@ -7,16 +7,16 @@
   }
  ],
  "Invocation": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults --jsonfile-pretty /out/report.json api.github.com:443",
- "at": "ee890a24ffa8:/home/testssl/bin/openssl.Linux.x86_64",
+ "at": "5bf1702b987f:/home/testssl/bin/openssl.Linux.x86_64",
  "version": "3.2.5 ",
  "openssl": "OpenSSL 1.0.2-bad from Fri Mar 28 16:54:51 2025",
- "startTime": "1797132469",
+ "startTime": "1797219008",
  "scanResult": [
   {
    "targetHost": "api.github.com",
-   "ip": "140.82.114.5",
+   "ip": "172.182.252.137",
    "port": "443",
-   "rDNS": "lb-140-82-114-5-iad.github.com.",
+   "rDNS": "--",
    "service": "HTTP",
    "pretest": [
     {
@@ -236,7 +236,7 @@
     {
      "id": "cert_expirationStatus <hostCert#1>",
      "severity": "OK",
-     "finding": "82 >= 60 days"
+     "finding": "81 >= 60 days"
     },
     {
      "id": "cert_notBefore <hostCert#1>",
@@ -451,7 +451,7 @@
     {
      "id": "cert_expirationStatus <hostCert#2>",
      "severity": "MEDIUM",
-     "finding": "expires < 60 days (43)"
+     "finding": "expires < 60 days (42)"
     },
     {
      "id": "cert_notBefore <hostCert#2>",
@@ -590,5 +590,5 @@
    "rating": []
   }
  ],
- "scanTime": 25
+ "scanTime": 26
 }

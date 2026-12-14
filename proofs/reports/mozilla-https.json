@@ -7,14 +7,14 @@
   }
  ],
  "Invocation": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults --jsonfile-pretty /out/report.json www.mozilla.org:443",
- "at": "2bce6901a3c3:/home/testssl/bin/openssl.Linux.x86_64",
+ "at": "899e9d80cd57:/home/testssl/bin/openssl.Linux.x86_64",
  "version": "3.2.5 ",
  "openssl": "OpenSSL 1.0.2-bad from Fri Mar 28 16:54:51 2025",
- "startTime": "1797132538",
+ "startTime": "1797219123",
  "scanResult": [
   {
    "targetHost": "www.mozilla.org",
-   "ip": "151.101.163.19",
+   "ip": "140.248.151.19",
    "port": "443",
    "rDNS": "--",
    "service": "HTTP",
@@ -231,7 +231,7 @@
     {
      "id": "cert_expirationStatus <hostCert#1>",
      "severity": "OK",
-     "finding": "36 >= 30 days"
+     "finding": "35 >= 30 days"
     },
     {
      "id": "cert_notBefore <hostCert#1>",
@@ -386,7 +386,7 @@
     {
      "id": "cert_serialNumber <hostCert#2>",
      "severity": "INFO",
-     "finding": "787EBCC1405424C2092667E13412958CAF24"
+     "finding": "7880ECD085A7D6DC1442E9B58844D787708C"
     },
     {
      "id": "cert_serialNumberLen <hostCert#2>",
@@ -396,17 +396,17 @@
     {
      "id": "cert_fingerprintSHA1 <hostCert#2>",
      "severity": "INFO",
-     "finding": "51CCDCD498FDF003731DE19102F24BD3E53F40AC"
+     "finding": "726D38B493D25F4DAC5EA743DEBDDF811F73038C"
     },
     {
      "id": "cert_fingerprintSHA256 <hostCert#2>",
      "severity": "INFO",
-     "finding": "59113FD242435A1C1C8591FB75447E5228EE63D13B0C489B3B1CD1538F7E5CA9"
+     "finding": "34DEDD9571E1BD6CBCF3915FEA04B3CAE490FDA83451428D375709EB0870E06D"
     },
     {
      "id": "cert <hostCert#2>",
      "severity": "INFO",
-     "finding": "-----BEGIN CERTIFICATE-----\nMIIFrDCCBJSgAwIBAgISeH68wUBUJMIJJmfhNBKVjK8kMA0GCSqGSIb3DQEBCwUAMEUxCzAJBgNVBAYTAlVTMRIwEAYDVQQKEwlDZXJ0YWlubHkxIjAgBgNVBAMTGUNlcnRhaW5seSBJbnRlcm1lZGlhdGUgUjEwHhcNMjYxMTIzMTIxNzU5WhcNMjYxMjIzMTIxNzU4WjAaMRgwFgYDVQQDEw93d3cubW96aWxsYS5vcmcwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDR71jSMgKS0Thre77aHU5qhSTMMgyQ5YE4DCHs7Uk+Bq26MaXztxp+A7F34GwOrtyYfYqEofLId43n+QM0HLqri2VyL1Uz8vIydUqIPlp2F7UVJIbtyhHQqBLZrHnuNxIPbPj9x00P4JglK2pvcwaVXLseFcFPj4jYN31Xz0tv+HkW9+phxR0oWAhQxHizHXt6do4CaDbxURKhwdpJ79IoiqQzO3YMnznckIA/GK57DSd0FOPRLFlwjgQ9ERGcBy5GcLIsQmp32+O+LWwVkZ9WfuGZmlcZc6CgPNxoYLTB+yuFcJfEu1tpwF2gHI//Nuu40KkhGsilXT6f2XhxBqt5AgMBAAGjggK/MIICuzAOBgNVHQ8BAf8EBAMCBaAwEwYDVR0lBAwwCgYIKwYBBQUHAwEwDAYDVR0TAQH/BAIwADAdBgNVHQ4EFgQUrMgr/UPgIIDtN2BnH4SNKIRJT5gwHwYDVR0jBBgwFoAUvZed36HYGyWZ4wwEBolkEtdlJMcwNwYIKwYBBQUHAQEEKzApMCcGCCsGAQUFBzAChhtodHRwOi8vaW50LXIxLmNlcnRhaW5seS5jb20wgasGA1UdEQSBozCBoIITYXJjaGl2ZS5tb3ppbGxhLm9yZ4IiZG93bmxvYWQtaW5zdGFsbGVyLmNkbi5tb3ppbGxhLm5ldIIYZG93bmxvYWQuY2RuLm1vemlsbGEubmV0ghRyZWxlYXNlcy5tb3ppbGxhLm9yZ4ITd3d3LWRldi5hbGxpem9tLm9yZ4IPd3d3LmFsbGl6b20ub3Jngg93d3cubW96aWxsYS5vcmcwEwYDVR0gBAwwCjAIBgZngQwBAgEwQgYDVR0fBDswOTA3oDWgM4YxaHR0cDovL2NybHMuY2VydGFpbmx5LmNvbS8xNzE4MjI2MjQ1MzAwMjUxNC8xLmNybDCCAQQGCisGAQQB1nkCBAIEgfUEgfIA8AB1AMIxfldFGaNF7n843rKQQevHwiFaIr9/1bWtdprZDlLNAAABogiNBxoAAAQDAEYwRAIgULeay7DKoqdvNsqA4uLCgTKTk//uAr/+8RKSKXfDCxwCIBsohN7BsD2/AGeiQFBdKZLuoW/kYoQtCH0loo64CF6AAHcAr2eIO1ewTt2Pptl+9i6o64EKx3Fg8CReVdYML+eFhzoAAAGiCI0H9QAABAMASDBGAiEAsHq7hRscDUoTM8UTztqGsPJDf0RH4GUV5/33BPcRuTUCIQDm1iHpTpA4FkMvX3659sP/bPxdI3/YRzTOHchwU6dJZDANBgkqhkiG9w0BAQsFAAOCAQEAbtFiChWW29Yuy2KBAESHjazGvpkXBd+Q3Jc2HQbueQ68MsiW5EKmC9HmY31AWOgorm2d9/5X3J2xVansGwpFxNHlJJfp/FWEzskuF6VUxjZ10JMItg1o5VkmKU1TVr5ZJ2TwUP4C6tm6WS0ja1jLAV3tzIwYBiHQIQa6W2NEqXPs2Nx2R3a2cre04m395aLgdHZt2zEp42XnAPGQKeb8p8aFk6gkJI5/Oaomk1yHt9Qp1roxiCDUTDbvchGGPtjCK7YYGtpeQ1TNWFAJokV73vB2jK4sKhtOpsN4aWNmNNmB+oHHfbWv3g4NDGPvS6k3IujP/YtcIIXl7+B2CizQ3Q==\n-----END CERTIFICATE-----"
+     "finding": "-----BEGIN CERTIFICATE-----\nMIIFwDCCBKigAwIBAgISeIDs0IWn1twUQum1iETXh3CMMA0GCSqGSIb3DQEBCwUAMEUxCzAJBgNVBAYTAlVTMRIwEAYDVQQKEwlDZXJ0YWlubHkxIjAgBgNVBAMTGUNlcnRhaW5seSBJbnRlcm1lZGlhdGUgUjEwHhcNMjYxMjEzMTEyMzIwWhcNMjcwMTEyMTEyMzE5WjAaMRgwFgYDVQQDEw93d3cubW96aWxsYS5vcmcwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQCy27IbX+jhE+0E0cbpbM6GDUQklYHajS2i8UtxCMtiLBvYvA3b1+IJiio9u2lPibSCS8D0ynUzl+EnBlrz7aOjjM9e0J4zGlZiIvPFeNON5195/ChoB6uw3AeTJW0Us4eu7zOjDAZNUpWjoShxJ1gKD6i42j8zO2dD1KY3x17HGwwMK9EtIExD9/H6zynhi8/ihuuV7SOzN7yMIm+6Ly2ZPJmvqPaoM7eOmlwVo9A4kZn2iRQprKIpUzEQi8t4mNxrYHoDW008c5zQtOpTuUWsIOVerkyXktEJ1GG1dKoP+it5fOGpIGimmKv1xzMHFQ/ixRVIbFf4VamPH9uCNvHpAgMBAAGjggLTMIICzzAOBgNVHQ8BAf8EBAMCBaAwEwYDVR0lBAwwCgYIKwYBBQUHAwEwDAYDVR0TAQH/BAIwADAdBgNVHQ4EFgQUxhm7m72CM1uCoRGvRFCV23UmXi4wHwYDVR0jBBgwFoAUvZed36HYGyWZ4wwEBolkEtdlJMcwNwYIKwYBBQUHAQEEKzApMCcGCCsGAQUFBzAChhtodHRwOi8vaW50LXIxLmNlcnRhaW5seS5jb20wgasGA1UdEQSBozCBoIITYXJjaGl2ZS5tb3ppbGxhLm9yZ4IiZG93bmxvYWQtaW5zdGFsbGVyLmNkbi5tb3ppbGxhLm5ldIIYZG93bmxvYWQuY2RuLm1vemlsbGEubmV0ghRyZWxlYXNlcy5tb3ppbGxhLm9yZ4ITd3d3LWRldi5hbGxpem9tLm9yZ4IPd3d3LmFsbGl6b20ub3Jngg93d3cubW96aWxsYS5vcmcwEwYDVR0gBAwwCjAIBgZngQwBAgEwQgYDVR0fBDswOTA3oDWgM4YxaHR0cDovL2NybHMuY2VydGFpbmx5LmNvbS8xNzE4MjI2MjQ1MzAwMjUxNC8zLmNybDCCARgGCisGAQQB1nkCBAIEggEIBIIBBAECAH8AWW5sM4aUsllyolbIoOjdkEp26Ag92oc7AQg4KBQ87lkAAAGib1osuAAIAAAFAENBIdwEAwBIMEYCIQCC8G89EC2JMWKQQ7GWBpAbQ7vmSI6YCpbflyx3PAFKDgIhAOKYc/gBcLyGhPCpjAIj5MSt9ngHzcPNbQtoUx0mzG++AH8AjspHC6zeavOiBrCkeoS3Rv4fxr+VPiXmm07kAkjzxugAAAGib1ovJwAIAAAFAGs9Oo0EAwBIMEYCIQD7dXMhsGsA3eNCd18fzksUJz1d2w8lB4407BwE+zYUBgIhAPsU6mrwCfD4fTM4itB55mYXQoND3LdePmhdcIIz/ynrMA0GCSqGSIb3DQEBCwUAA4IBAQAlMkPdQrCHYMh5SgcIEBD9z3FZGyAas8YZ/uH1wWKWx8m6VbIiyU0exq/cR08iGU9xx2IDP6AJytSdePBds8HZQXcZoGzHXW9X/vgXiJSGdcxQStwOfmfFZ6OKEb4L/Ob/+csw+Y2rS5k9DXkN3RfuUGtFGC6dzWiJN2XajuqBn3Cgfo0iqGnwtMvFyRqUm88krIWJT6zMvqKVc6wrm5XkIfaRm9BJys/J5jVnzJd6iSal6S5IYMX/rOUvXq5bUtaj+QuX2580RcHB3KdOQ17L2q1yRBY3ZS2perYvL3IyBJDDD0GGkGYqwuvnEaYUkiqZfNd4QrpMQFoabZ+3Vjuk\n-----END CERTIFICATE-----"
     },
     {
      "id": "cert_commonName <hostCert#2>",
@@ -441,17 +441,17 @@
     {
      "id": "cert_expirationStatus <hostCert#2>",
      "severity": "HIGH",
-     "finding": "expires < 30 days (10)"
+     "finding": "expires < 30 days (29)"
     },
     {
      "id": "cert_notBefore <hostCert#2>",
      "severity": "INFO",
-     "finding": "2026-11-23 12:17"
+     "finding": "2026-12-13 11:23"
     },
     {
      "id": "cert_notAfter <hostCert#2>",
      "severity": "HIGH",
-     "finding": "2026-12-23 12:17"
+     "finding": "2027-01-12 11:23"
     },
     {
      "id": "cert_extlifeSpan <hostCert#2>",
@@ -466,7 +466,7 @@
     {
      "id": "cert_crlDistributionPoints <hostCert#2>",
      "severity": "INFO",
-     "finding": "http://crls.certainly.com/17182262453002514/1.crl"
+     "finding": "http://crls.certainly.com/17182262453002514/3.crl"
     },
     {
      "id": "cert_ocspURL <hostCert#2>",
@@ -550,5 +550,5 @@
    "rating": []
   }
  ],
- "scanTime": 34
+ "scanTime": 23
 }
