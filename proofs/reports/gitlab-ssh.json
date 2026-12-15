@@ -75,16 +75,6 @@
    "hostkey": "ecdsa-sha2-nistp256"
   },
   {
-   "hash": "p8vZBUOR0XQz6sYiaWSMLmh0t9i8srqYKool/Xfdfqw",
-   "hash_alg": "SHA256",
-   "hostkey": "ssh-dss"
-  },
-  {
-   "hash": "7a:47:81:3a:ee:89:89:64:33:ca:44:52:3d:30:d4:87",
-   "hash_alg": "MD5",
-   "hostkey": "ssh-dss"
-  },
-  {
    "hash": "eUXGGm1YGsMAS7vkcx6JOJdOGHPem5gQp4taiCfCLB8",
    "hash_alg": "SHA256",
    "hostkey": "ssh-ed25519"
@@ -219,21 +209,6 @@
   }
  ],
  "key": [
-  {
-   "algorithm": "ssh-dss",
-   "notes": {
-    "fail": [
-     "using small 1024-bit modulus"
-    ],
-    "info": [
-     "disabled in OpenSSH 7.0: https://www.openssh.com/txt/release-7.0",
-     "available since OpenSSH 2.1.0, Dropbear SSH 0.28"
-    ],
-    "warn": [
-     "using weak random number generator could reveal the key"
-    ]
-   }
-  },
   {
    "algorithm": "ecdsa-sha2-nistp256",
    "notes": {
