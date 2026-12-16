@@ -7,10 +7,10 @@
   }
  ],
  "Invocation": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults --jsonfile-pretty /out/report.json codeberg.org:443",
- "at": "3708c509990e:/home/testssl/bin/openssl.Linux.x86_64",
+ "at": "2910dfebc30d:/home/testssl/bin/openssl.Linux.x86_64",
  "version": "3.2.5 ",
  "openssl": "OpenSSL 1.0.2-bad from Fri Mar 28 16:54:51 2025",
- "startTime": "1797305204",
+ "startTime": "1797391180",
  "scanResult": [
   {
    "targetHost": "codeberg.org",
@@ -236,7 +236,7 @@
     {
      "id": "cert_expirationStatus",
      "severity": "OK",
-     "finding": "65 >= 30 days"
+     "finding": "64 >= 30 days"
     },
     {
      "id": "cert_notBefore",
@@ -405,5 +405,5 @@
    "rating": []
   }
  ],
- "scanTime": 70
+ "scanTime": 83
 }
