@@ -16,11 +16,11 @@ Transport Layer Security
                     [This legacy_version field MUST be ignored. The supported_versions extension is present and MUST be used instead.]
                     [Severity level: Chat]
                     [Group: Deprecated]
-            Random: 8be5ae31133301c61ce7e5013c396389ca8b8299db0a02d65f4246e76a24daef
-                GMT Unix Time: May 17, 2044 08:09:21.000000000 UTC
-                Random Bytes: 133301c61ce7e5013c396389ca8b8299db0a02d65f4246e76a24daef
+            Random: 9a7162206635f49fb92b7f0a882d701bf1f35a9f0cbda1edd406cb00b617aa39
+                GMT Unix Time: Feb  9, 2052 20:05:52.000000000 UTC
+                Random Bytes: 6635f49fb92b7f0a882d701bf1f35a9f0cbda1edd406cb00b617aa39
             Session ID Length: 32
-            Session ID: aada6cc7c5659d1dfb76d2eeef1424e24560094cc63323f83fc805b7b58a31dd
+            Session ID: a49eca2dbd714b50e14930096148e625403c10744f821d9a854fafef0eb21051
             Cipher Suites Length: 62
             Cipher Suites (31 suites)
                 Cipher Suite: TLS_AES_256_GCM_SHA384 (0x1302)
@@ -194,7 +194,7 @@ Transport Layer Security
                     Key Share Entry: Group: x25519, Key Exchange length: 32
                         Group: x25519 (29)
                         Key Exchange Length: 32
-                        Key Exchange: 88283deb4353f76a893587af84544b71bd759425bb3f79d9fdca5623b9593f42
+                        Key Exchange: dbf7256dd13726f47abc391cab484f404150656f5d7f6cd95ddb59cb90ba480a
             Extension: padding (len=182)
                 Type: padding (21)
                 Length: 182
