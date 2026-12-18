@@ -878,7 +878,7 @@
    ],
    [
     "Post-quantum host key types offered",
-    "none"
+    "ssh-mldsa44-ed25519"
    ],
    [
     "Classical key exchange offered",
@@ -886,14 +886,14 @@
    ],
    [
     "Host key algorithms",
-    "ecdsa-sha2-nistp256, rsa-sha2-256, rsa-sha2-512, ssh-ed25519, ssh-rsa"
+    "ecdsa-sha2-nistp256, rsa-sha2-256, rsa-sha2-512, ssh-ed25519, ssh-mldsa44-ed25519, ssh-rsa"
    ]
   ],
-  "raw": "banner: SSH-2.0-GitLab-SSHD\nkex: curve25519-sha256, curve25519-sha256@libssh.org, diffie-hellman-group14-sha1, diffie-hellman-group14-sha256, ecdh-sha2-nistp256, ecdh-sha2-nistp384, ecdh-sha2-nistp521, mlkem768x25519-sha256\nkey: ecdsa-sha2-nistp256, rsa-sha2-256, rsa-sha2-512, ssh-ed25519, ssh-rsa",
+  "raw": "banner: SSH-2.0-GitLab-SSHD\nkex: curve25519-sha256, curve25519-sha256@libssh.org, diffie-hellman-group14-sha1, diffie-hellman-group14-sha256, ecdh-sha2-nistp256, ecdh-sha2-nistp384, ecdh-sha2-nistp521, mlkem768x25519-sha256\nkey: ecdsa-sha2-nistp256, rsa-sha2-256, rsa-sha2-512, ssh-ed25519, ssh-mldsa44-ed25519, ssh-rsa",
   "command": "ssh-audit --skip-rate-test -j -p 22 gitlab.com",
   "tool": "ssh-audit 3.9",
   "report": "proofs/reports/gitlab-ssh.json",
-  "changed": "2026-12-15"
+  "changed": "2026-12-18"
  },
  "golang-latest": {
   "id": "golang-latest",

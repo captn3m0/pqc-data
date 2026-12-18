@@ -251,6 +251,14 @@
    }
   },
   {
+   "algorithm": "ssh-mldsa44-ed25519",
+   "notes": {
+    "fail": [
+     "using unknown algorithm"
+    ]
+   }
+  },
+  {
    "algorithm": "ssh-rsa",
    "keysize": 2048,
    "notes": {
