@@ -14,7 +14,7 @@ A proof is a recorded observation of what a server or client does on the wire.
 
 | Kind | Fields | What it records |
 |---|---|---|
-| `tls-server` | `target: host:port` | A [testssl.sh](https://testssl.sh/) report: protocols, key agreement groups and certificates. |
+| `tls-server` | `target: host:port` | A [testssl.sh](https://testssl.sh/) scan: protocols, key agreement groups and certificate key types. |
 | `ssh-server` | `target: host:port` | An [ssh-audit](https://github.com/jtesta/ssh-audit) report: key exchange and host key algorithms. |
 | `tls-client` | `image`, `command` | A Wireshark (`tshark`) dissection of the first handshake message a client in a container image sends. |
 | `manual` | `target` | A capture made by hand for a client that cannot run in a container, such as a hosted service's outbound connections. Not refreshed by the schedule. |
@@ -23,8 +23,15 @@ For `tls-client`, the command must make one TLS connection to
 `https://capture:8443/`. The capture endpoint records the ClientHello
 and closes the connection, so the client will report an error.
 
-The full report from each tool is kept in `proofs/reports/`. The index
-holds a short summary taken from it, the tool name and the command.
+The index holds a short summary, an excerpt, the tool name and the
+command. SSH and client proofs also keep a report in `proofs/reports/`.
+
+Results keep only what is stable from run to run, so a commit means
+something changed. Addresses, timestamps, image digests, tool patch
+versions, certificate dates and serials, and the random bytes in a
+handshake are dropped. Lists are sorted where order carries no meaning.
+Certificates are reduced to key types and whether any is post-quantum,
+because load-balanced servers present different ones.
 
 ## Running locally
 
@@ -40,9 +47,10 @@ uv run python runner/proof.py index results proofs
 and on demand. A `repository_dispatch` event of type `release` also
 starts a run, for wiring up release notifications.
 
-A recipe that fails keeps its last good result. When a result changes,
-the workflow calls the site's build hook, if `NETLIFY_BUILD_HOOK` is set
-as a repository secret.
+A recipe that fails keeps its last good result, marked with
+`failing_since`. `changed` is the date the result last changed. When
+the index changes, the workflow calls the site's build hook, if
+`NETLIFY_BUILD_HOOK` is set as a repository secret.
 
 ## Adding a proof
 

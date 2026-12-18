@@ -16,11 +16,7 @@ Transport Layer Security
                     [This legacy_version field MUST be ignored. The supported_versions extension is present and MUST be used instead.]
                     [Severity level: Chat]
                     [Group: Deprecated]
-            Random: 057dfedabeeb5d9aee9c0ee3e9661b2ef935abe84af804cf79f3e2809e63ca95
-                GMT Unix Time: Dec  2, 1972 11:22:02.000000000 UTC
-                Random Bytes: beeb5d9aee9c0ee3e9661b2ef935abe84af804cf79f3e2809e63ca95
             Session ID Length: 32
-            Session ID: 018c1794e4b108014c13bfa09d04f804dae8f7627cf47f56792419b881a71f18
             Cipher Suites Length: 136
             Cipher Suites (68 suites)
                 Cipher Suite: TLS_AES_256_GCM_SHA384 (0x1302)
@@ -241,11 +237,9 @@ Transport Layer Security
                     Key Share Entry: Group: X25519MLKEM768, Key Exchange length: 1216
                         Group: X25519MLKEM768 (4588)
                         Key Exchange Length: 1216
-                        Key Exchange […]: 2d793f2004a3f9e210880cbd5f0cb398913c979494d57101a151a30d9ca60027a8362400009a1e1f5951a1753e33a726360a91992b0597883511151252281135c91314e8c4430192c314c8d6c3668681054120c116144191641569dca8e98a4939101555233e6c773b55e826d66
                     Key Share Entry: Group: x25519, Key Exchange length: 32
                         Group: x25519 (29)
                         Key Exchange Length: 32
-                        Key Exchange: 0ec19ee59ed18e1de89fe91696b5dbe7fab342ca83d457e1cf13e7213d50656e
             [JA4: t13d681100_13e0e9e1c501_8e6e362c5eac]
             [JA4_r […]: t13d681100_002f,0032,0033,0035,0038,0039,003c,003d,0040,0041,0044,0045,0067,006a,006b,0084,0087,0088,009c,009d,009e,009f,00a2,00a3,00ba,00bd,00be,00c0,00c3,00c4,1301,1302,1303,c009,c00a,c013,c014,c023,c024,c027,c028,c02b,c02c,]
             [JA3 Fullstring […]: 771,4866-4867-4865-49199-49195-49200-49196-158-162-163-159-49191-49187-49171-49161-49192-49188-49172-49162-103-51-64-107-56-57-156-157-49324-49310-50-49308-60-47-49325-49311-106-49309-61-53-52393-52392-52394-49245-492]

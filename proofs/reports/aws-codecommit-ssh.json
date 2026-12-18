@@ -1,11 +1,6 @@
 {
- "additional_notes": [
-  "Potentially insufficient connection throttling detected, resulting in possible vulnerability to the DHEat DoS attack (CVE-2002-20001).  38 connections were created in 0.113 seconds, or 336.6 conns/sec; server must respond with a rate less than 20.0 conns/sec per IPv4/IPv6 source address to be considered safe.  For rate-throttling options, please see <https://www.ssh-audit.com/hardening_guides.html>.  Be aware that using 'PerSourceMaxStartups 1' properly protects the server from this attack, but will cause this test to yield a false positive.  Suppress this test and message with the --skip-rate-test option."
- ],
  "banner": {
-  "comments": "RnJpLCAxOCBEZWMgMjAyNiAwMzoxOTozMCArMDAwMCv2oUddgPdYQETx5mR96GWFLi/PU1e9i/uVGuse6tNq805leE1iY2dzaEhodjF2U0w1Zml4VTY4M2JibXlBckhrd0tZQ01TTmQrQ3c9",
   "protocol": "2.0",
-  "raw": "SSH-2.0-AWSCodeCommit RnJpLCAxOCBEZWMgMjAyNiAwMzoxOTozMCArMDAwMCv2oUddgPdYQETx5mR96GWFLi/PU1e9i/uVGuse6tNq805leE1iY2dzaEhodjF2U0w1Zml4VTY4M2JibXlBckhrd0tZQ01TTmQrQ3c9",
   "software": "AWSCodeCommit"
  },
  "compression": [
@@ -32,32 +27,17 @@
  ],
  "fingerprints": [
   {
-   "hash": "eLMY1j0DKA4uvDZcl/KgtIayZANwX6t8+8isPtotBoY",
-   "hash_alg": "SHA256",
+   "hash": "a6:9c:7d:bc:35:f5:d4:5f:8b:ba:6f:c8:bc:d4:83:84",
+   "hash_alg": "MD5",
    "hostkey": "ssh-rsa"
   },
   {
-   "hash": "a6:9c:7d:bc:35:f5:d4:5f:8b:ba:6f:c8:bc:d4:83:84",
-   "hash_alg": "MD5",
+   "hash": "eLMY1j0DKA4uvDZcl/KgtIayZANwX6t8+8isPtotBoY",
+   "hash_alg": "SHA256",
    "hostkey": "ssh-rsa"
   }
  ],
  "kex": [
-  {
-   "algorithm": "diffie-hellman-group14-sha1",
-   "notes": {
-    "fail": [
-     "using broken SHA-1 hash algorithm"
-    ],
-    "info": [
-     "available since OpenSSH 3.9, Dropbear SSH 0.53"
-    ],
-    "warn": [
-     "2048-bit modulus only provides 112-bits of symmetric strength",
-     "does not provide protection against post-quantum attacks"
-    ]
-   }
-  },
   {
    "algorithm": "diffie-hellman-group-exchange-sha256",
    "keysize": 1024,
@@ -69,6 +49,21 @@
      "available since OpenSSH 4.4"
     ],
     "warn": [
+     "does not provide protection against post-quantum attacks"
+    ]
+   }
+  },
+  {
+   "algorithm": "diffie-hellman-group14-sha1",
+   "notes": {
+    "fail": [
+     "using broken SHA-1 hash algorithm"
+    ],
+    "info": [
+     "available since OpenSSH 3.9, Dropbear SSH 0.53"
+    ],
+    "warn": [
+     "2048-bit modulus only provides 112-bits of symmetric strength",
      "does not provide protection against post-quantum attacks"
     ]
    }
@@ -123,6 +118,20 @@
  ],
  "mac": [
   {
+   "algorithm": "hmac-sha1",
+   "notes": {
+    "fail": [
+     "using broken SHA-1 hash algorithm"
+    ],
+    "info": [
+     "available since OpenSSH 2.1.0, Dropbear SSH 0.28"
+    ],
+    "warn": [
+     "using encrypt-and-MAC mode"
+    ]
+   }
+  },
+  {
    "algorithm": "hmac-sha2-256",
    "notes": {
     "info": [
@@ -138,20 +147,6 @@
    "notes": {
     "info": [
      "available since OpenSSH 5.9, Dropbear SSH 2013.56"
-    ],
-    "warn": [
-     "using encrypt-and-MAC mode"
-    ]
-   }
-  },
-  {
-   "algorithm": "hmac-sha1",
-   "notes": {
-    "fail": [
-     "using broken SHA-1 hash algorithm"
-    ],
-    "info": [
-     "available since OpenSSH 2.1.0, Dropbear SSH 0.28"
     ],
     "warn": [
      "using encrypt-and-MAC mode"
