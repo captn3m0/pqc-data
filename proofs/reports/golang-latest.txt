@@ -16,11 +16,11 @@ Transport Layer Security
                     [This legacy_version field MUST be ignored. The supported_versions extension is present and MUST be used instead.]
                     [Severity level: Chat]
                     [Group: Deprecated]
-            Random: 1a3f055e143a46f1e97465f7d3085284d35be009d67ae21ffa59587798632af4
-                GMT Unix Time: Dec 15, 1983 12:02:38.000000000 UTC
-                Random Bytes: 143a46f1e97465f7d3085284d35be009d67ae21ffa59587798632af4
+            Random: 43516dc2107da397595f934d40de54a2251b0ba0a8b65323f581650ff405c87e
+                GMT Unix Time: Oct 15, 2005 20:59:46.000000000 UTC
+                Random Bytes: 107da397595f934d40de54a2251b0ba0a8b65323f581650ff405c87e
             Session ID Length: 32
-            Session ID: 38e2dd38c737c870647e387366036d60250246159325a611547d55b694ba002c
+            Session ID: 2336057d52cef2ab75231ff2193f24addf3cff063b3ac698fe63f1dcf1938e86
             Cipher Suites Length: 26
             Cipher Suites (13 suites)
                 Cipher Suite: TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256 (0xc02b)
@@ -182,11 +182,11 @@ Transport Layer Security
                     Key Share Entry: Group: X25519MLKEM768, Key Exchange length: 1216
                         Group: X25519MLKEM768 (4588)
                         Key Exchange Length: 1216
-                        Key Exchange […]: 09d94eae77685f10ba961badb1460664627e9d449e8e2c60d1c89a9b55104c40b67ea5431c5146aa32a22134b463d08645cb7d06e05042c9032c215c6529877db1a24d2430c4316b9fa68a3a0baa1e5a9954ab689999aef2eb80b8a630d357c4050163ff992a6bd2bed68520e8f
+                        Key Exchange […]: 0b8b1d5a10498af53f09c59d6521554f73b98b723ed2088494c818d89678170647236296ec0a0cfcd18710a8ad62eb1d50504604e15b966c4a2caba5185a29176b815c1893f74543ff8494405b68b366ca88216f0964b480fa8d43f13199d39319a26378d7998e646a480380d8f
                     Key Share Entry: Group: secp384r1, Key Exchange length: 97
                         Group: secp384r1 (24)
                         Key Exchange Length: 97
-                        Key Exchange: 04083d00d9d33d7e1400fd4d209864c54de73003112edb75fc1ceb0442c3767ec60a4b86508eea58a1e2b0d40362655a6b82fa00f3ee950fd0bd0ed3b3d60d8acca3467e015c85122fa4174818055ba198721efbdbe7df530113eec58e863a8484
+                        Key Exchange: 0479d4ee4581e2ae1f4eeed492279bc1991980c4fc4e75c804d1963132f5bea40d3d6f7848868b8af516ed89042607893ba1e2e681da2c0bdfc6b9b0a8b26916a012fe4979663683d739b286c34fe4d24cd9c078ab1f5477db79385d191bf9808e
             [JA4: t13d131100_f57a46bbacb6_f50d94e863eb]
             [JA4_r: t13d131100_1301,1302,1303,c009,c00a,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0012,0017,002b,0032,0033,ff01_0904,0905,0906,0804,0403,0807,0805,0806,0401,0501,0601,0503,0603]
             [JA3 Fullstring: 771,49195-49199-49196-49200-52393-52392-49161-49171-49162-49172-4865-4866-4867,0-11-65281-23-18-5-10-13-50-43-51,4588-4587-4589-24-25-29-23,0]

@@ -4,7 +4,7 @@
   "title": "www.apple.com TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "www.apple.com:443",
-  "checked": "2026-12-17T03:18:26Z",
+  "checked": "2026-12-18T03:19:41Z",
   "status": "ok",
   "summary": [
    [
@@ -39,7 +39,7 @@
   "title": "git-codecommit.us-east-1.amazonaws.com SSH algorithms",
   "kind": "ssh-server",
   "target": "git-codecommit.us-east-1.amazonaws.com:22",
-  "checked": "2026-12-17T03:18:25Z",
+  "checked": "2026-12-18T03:19:40Z",
   "status": "ok",
   "summary": [
    [
@@ -59,7 +59,7 @@
     "rsa-sha2-256, ssh-rsa"
    ]
   ],
-  "raw": "banner: SSH-2.0-AWSCodeCommit VGh1LCAxNyBEZWMgMjAyNiAwMzoxODoxOSArMDAwMBNTbMHA9dqXhVLknf8jk/mZgSG84ucd1ggHFuDHsx1MYVNUWGNtbTZ4R2M5R2U1UzY5SUV2clRmYXdRNDJEVUx5MmN5d1JjU3JEekk9\nkex: diffie-hellman-group14-sha1, diffie-hellman-group-exchange-sha256\nkey: rsa-sha2-256, ssh-rsa",
+  "raw": "banner: SSH-2.0-AWSCodeCommit RnJpLCAxOCBEZWMgMjAyNiAwMzoxOTozMCArMDAwMCv2oUddgPdYQETx5mR96GWFLi/PU1e9i/uVGuse6tNq805leE1iY2dzaEhodjF2U0w1Zml4VTY4M2JibXlBckhrd0tZQ01TTmQrQ3c9\nkex: diffie-hellman-group14-sha1, diffie-hellman-group-exchange-sha256\nkey: rsa-sha2-256, ssh-rsa",
   "command": "ssh-audit -j -p 22 git-codecommit.us-east-1.amazonaws.com",
   "tool": "positronsecurity/ssh-audit@sha256:6d5dee75fe91b5f6279f683f0e7d4374d2ba83e2227c8d9a17097aac2775127d",
   "report": "proofs/reports/aws-codecommit-ssh.json",
@@ -70,7 +70,7 @@
   "title": "aws.amazon.com TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "aws.amazon.com:443",
-  "checked": "2026-12-17T03:18:27Z",
+  "checked": "2026-12-18T03:19:42Z",
   "status": "ok",
   "summary": [
    [
@@ -105,7 +105,7 @@
   "title": "ssh.dev.azure.com SSH algorithms",
   "kind": "ssh-server",
   "target": "ssh.dev.azure.com:22",
-  "checked": "2026-12-17T03:18:30Z",
+  "checked": "2026-12-18T03:19:41Z",
   "status": "ok",
   "summary": [
    [
@@ -136,7 +136,7 @@
   "title": "azure.microsoft.com TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "azure.microsoft.com:443",
-  "checked": "2026-12-17T03:18:32Z",
+  "checked": "2026-12-18T03:19:41Z",
   "status": "ok",
   "summary": [
    [
@@ -171,7 +171,7 @@
   "title": "bitbucket.org TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "bitbucket.org:443",
-  "checked": "2026-12-17T03:18:32Z",
+  "checked": "2026-12-18T03:19:47Z",
   "status": "ok",
   "summary": [
    [
@@ -210,7 +210,7 @@
   "title": "bitbucket.org SSH algorithms",
   "kind": "ssh-server",
   "target": "bitbucket.org:22",
-  "checked": "2026-12-17T03:18:30Z",
+  "checked": "2026-12-18T03:19:44Z",
   "status": "ok",
   "summary": [
    [
@@ -230,7 +230,7 @@
     "ssh-ed25519, ecdsa-sha2-nistp256, rsa-sha2-256, rsa-sha2-512, ssh-rsa"
    ]
   ],
-  "raw": "banner: SSH-2.0-conker_29a93a6629-17750 fdafe22071e7\nkex: mlkem768x25519-sha256, curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256, ecdh-sha2-nistp384, ecdh-sha2-nistp521, diffie-hellman-group14-sha256, diffie-hellman-group14-sha1, diffie-hellman-group1-sha1\nkey: ssh-ed25519, ecdsa-sha2-nistp256, rsa-sha2-256, rsa-sha2-512, ssh-rsa",
+  "raw": "banner: SSH-2.0-conker_29a93a6629-17750 47e3cd192132\nkex: mlkem768x25519-sha256, curve25519-sha256, curve25519-sha256@libssh.org, ecdh-sha2-nistp256, ecdh-sha2-nistp384, ecdh-sha2-nistp521, diffie-hellman-group14-sha256, diffie-hellman-group14-sha1, diffie-hellman-group1-sha1\nkey: ssh-ed25519, ecdsa-sha2-nistp256, rsa-sha2-256, rsa-sha2-512, ssh-rsa",
   "command": "ssh-audit -j -p 22 bitbucket.org",
   "tool": "positronsecurity/ssh-audit@sha256:6d5dee75fe91b5f6279f683f0e7d4374d2ba83e2227c8d9a17097aac2775127d",
   "report": "proofs/reports/bitbucket-ssh.json",
@@ -241,7 +241,7 @@
   "title": "api.cloudflare.com TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "api.cloudflare.com:443",
-  "checked": "2026-12-17T03:18:26Z",
+  "checked": "2026-12-18T03:19:45Z",
   "status": "ok",
   "summary": [
    [
@@ -280,7 +280,7 @@
   "title": "www.cloudflare.com TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "www.cloudflare.com:443",
-  "checked": "2026-12-17T03:18:37Z",
+  "checked": "2026-12-18T03:19:50Z",
   "status": "ok",
   "summary": [
    [
@@ -319,7 +319,7 @@
   "title": "pq.cloudflareresearch.com TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "pq.cloudflareresearch.com:443",
-  "checked": "2026-12-17T03:18:42Z",
+  "checked": "2026-12-18T03:19:51Z",
   "status": "ok",
   "summary": [
    [
@@ -358,7 +358,7 @@
   "title": "codeberg.org TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "codeberg.org:443",
-  "checked": "2026-12-17T03:18:47Z",
+  "checked": "2026-12-18T03:20:01Z",
   "status": "ok",
   "summary": [
    [
@@ -393,7 +393,7 @@
   "title": "codeberg.org SSH algorithms",
   "kind": "ssh-server",
   "target": "codeberg.org:22",
-  "checked": "2026-12-17T03:18:58Z",
+  "checked": "2026-12-18T03:20:15Z",
   "status": "ok",
   "summary": [
    [
@@ -424,7 +424,7 @@
   "title": "curl on Debian 12 (bookworm)",
   "kind": "tls-client",
   "target": "docker.io/library/buildpack-deps:bookworm-curl",
-  "checked": "2026-12-17T03:19:13Z",
+  "checked": "2026-12-18T03:20:22Z",
   "status": "ok",
   "summary": [
    [
@@ -454,7 +454,7 @@
   ],
   "raw": "Version: TLS 1.0 (0x0301)\nVersion: TLS 1.2 (0x0303)\nSupported Group: x25519 (0x001d)\nSupported Group: secp256r1 (0x0017)\nSupported Group: x448 (0x001e)\nSupported Group: secp521r1 (0x0019)\nSupported Group: secp384r1 (0x0018)\nSupported Group: ffdhe2048 (0x0100)\nSupported Group: ffdhe3072 (0x0101)\nSupported Group: ffdhe4096 (0x0102)\nSupported Group: ffdhe6144 (0x0103)\nSupported Group: ffdhe8192 (0x0104)\nSignature Algorithm: ecdsa_secp256r1_sha256 (0x0403)\nSignature Algorithm: ecdsa_secp384r1_sha384 (0x0503)\nSignature Algorithm: ecdsa_secp521r1_sha512 (0x0603)\nSignature Algorithm: ed25519 (0x0807)\nSignature Algorithm: ed448 (0x0808)\nSignature Algorithm: rsa_pss_pss_sha256 (0x0809)\nSignature Algorithm: rsa_pss_pss_sha384 (0x080a)\nSignature Algorithm: rsa_pss_pss_sha512 (0x080b)\nSignature Algorithm: rsa_pss_rsae_sha256 (0x0804)\nSignature Algorithm: rsa_pss_rsae_sha384 (0x0805)\nSignature Algorithm: rsa_pss_rsae_sha512 (0x0806)\nSignature Algorithm: rsa_pkcs1_sha256 (0x0401)\nSignature Algorithm: rsa_pkcs1_sha384 (0x0501)\nSignature Algorithm: rsa_pkcs1_sha512 (0x0601)\nSignature Algorithm: SHA224 ECDSA (0x0303)\nSignature Algorithm: SHA224 RSA (0x0301)\nSignature Algorithm: SHA224 DSA (0x0302)\nSignature Algorithm: SHA256 DSA (0x0402)\nSignature Algorithm: SHA384 DSA (0x0502)\nSignature Algorithm: SHA512 DSA (0x0602)\nSupported Version: TLS 1.3 (0x0304)\nSupported Version: TLS 1.2 (0x0303)\nSupported Version: TLS 1.1 (0x0302)\nSupported Version: TLS 1.0 (0x0301)\nKey Share Entry: Group: x25519, Key Exchange length: 32",
   "command": "docker.io/library/buildpack-deps:bookworm-curl: curl -sk --max-time 20 https://capture:8443/",
-  "tool": "TShark (Wireshark) 4.6.10",
+  "tool": "TShark (Wireshark) 4.6.11",
   "report": "proofs/reports/curl-debian-bookworm.txt",
   "changed": "2026-12-05T17:01:27Z"
  },
@@ -463,7 +463,7 @@
   "title": "curl on Debian 13 (trixie)",
   "kind": "tls-client",
   "target": "docker.io/library/buildpack-deps:trixie-curl",
-  "checked": "2026-12-17T03:19:27Z",
+  "checked": "2026-12-18T03:20:33Z",
   "status": "ok",
   "summary": [
    [
@@ -493,7 +493,7 @@
   ],
   "raw": "Version: TLS 1.0 (0x0301)\nVersion: TLS 1.2 (0x0303)\nSupported Group: X25519MLKEM768 (0x11ec)\nSupported Group: x25519 (0x001d)\nSupported Group: secp256r1 (0x0017)\nSupported Group: x448 (0x001e)\nSupported Group: secp384r1 (0x0018)\nSupported Group: secp521r1 (0x0019)\nSupported Group: ffdhe2048 (0x0100)\nSupported Group: ffdhe3072 (0x0101)\nSignature Algorithm: mldsa65 (0x0905)\nSignature Algorithm: mldsa87 (0x0906)\nSignature Algorithm: mldsa44 (0x0904)\nSignature Algorithm: ecdsa_secp256r1_sha256 (0x0403)\nSignature Algorithm: ecdsa_secp384r1_sha384 (0x0503)\nSignature Algorithm: ecdsa_secp521r1_sha512 (0x0603)\nSignature Algorithm: ed25519 (0x0807)\nSignature Algorithm: ed448 (0x0808)\nSignature Algorithm: ecdsa_brainpoolP256r1tls13_sha256 (0x081a)\nSignature Algorithm: ecdsa_brainpoolP384r1tls13_sha384 (0x081b)\nSignature Algorithm: ecdsa_brainpoolP512r1tls13_sha512 (0x081c)\nSignature Algorithm: rsa_pss_pss_sha256 (0x0809)\nSignature Algorithm: rsa_pss_pss_sha384 (0x080a)\nSignature Algorithm: rsa_pss_pss_sha512 (0x080b)\nSignature Algorithm: rsa_pss_rsae_sha256 (0x0804)\nSignature Algorithm: rsa_pss_rsae_sha384 (0x0805)\nSignature Algorithm: rsa_pss_rsae_sha512 (0x0806)\nSignature Algorithm: rsa_pkcs1_sha256 (0x0401)\nSignature Algorithm: rsa_pkcs1_sha384 (0x0501)\nSignature Algorithm: rsa_pkcs1_sha512 (0x0601)\nSignature Algorithm: SHA224 ECDSA (0x0303)\nSignature Algorithm: SHA224 RSA (0x0301)\nSignature Algorithm: SHA224 DSA (0x0302)\nSignature Algorithm: SHA256 DSA (0x0402)\nSignature Algorithm: SHA384 DSA (0x0502)\nSignature Algorithm: SHA512 DSA (0x0602)\nSupported Version: TLS 1.3 (0x0304)\nSupported Version: TLS 1.2 (0x0303)\nKey Share Entry: Group: X25519MLKEM768, Key Exchange length: 1216\nKey Share Entry: Group: x25519, Key Exchange length: 32",
   "command": "docker.io/library/buildpack-deps:trixie-curl: curl -sk --max-time 20 https://capture:8443/",
-  "tool": "TShark (Wireshark) 4.6.10",
+  "tool": "TShark (Wireshark) 4.6.11",
   "report": "proofs/reports/curl-debian-trixie.txt",
   "changed": "2026-12-05T17:01:22Z"
  },
@@ -502,7 +502,7 @@
   "title": "curl in the curlimages/curl image",
   "kind": "tls-client",
   "target": "docker.io/curlimages/curl:latest",
-  "checked": "2026-12-17T03:19:42Z",
+  "checked": "2026-12-18T03:20:38Z",
   "status": "ok",
   "summary": [
    [
@@ -532,7 +532,7 @@
   ],
   "raw": "Version: TLS 1.0 (0x0301)\nVersion: TLS 1.2 (0x0303)\nSupported Group: X25519MLKEM768 (0x11ec)\nSupported Group: x25519 (0x001d)\nSupported Group: secp256r1 (0x0017)\nSupported Group: x448 (0x001e)\nSupported Group: secp384r1 (0x0018)\nSupported Group: secp521r1 (0x0019)\nSupported Group: ffdhe2048 (0x0100)\nSupported Group: ffdhe3072 (0x0101)\nSignature Algorithm: mldsa65 (0x0905)\nSignature Algorithm: mldsa87 (0x0906)\nSignature Algorithm: mldsa44 (0x0904)\nSignature Algorithm: ecdsa_secp256r1_sha256 (0x0403)\nSignature Algorithm: ecdsa_secp384r1_sha384 (0x0503)\nSignature Algorithm: ecdsa_secp521r1_sha512 (0x0603)\nSignature Algorithm: ed25519 (0x0807)\nSignature Algorithm: ed448 (0x0808)\nSignature Algorithm: ecdsa_brainpoolP256r1tls13_sha256 (0x081a)\nSignature Algorithm: ecdsa_brainpoolP384r1tls13_sha384 (0x081b)\nSignature Algorithm: ecdsa_brainpoolP512r1tls13_sha512 (0x081c)\nSignature Algorithm: rsa_pss_pss_sha256 (0x0809)\nSignature Algorithm: rsa_pss_pss_sha384 (0x080a)\nSignature Algorithm: rsa_pss_pss_sha512 (0x080b)\nSignature Algorithm: rsa_pss_rsae_sha256 (0x0804)\nSignature Algorithm: rsa_pss_rsae_sha384 (0x0805)\nSignature Algorithm: rsa_pss_rsae_sha512 (0x0806)\nSignature Algorithm: rsa_pkcs1_sha256 (0x0401)\nSignature Algorithm: rsa_pkcs1_sha384 (0x0501)\nSignature Algorithm: rsa_pkcs1_sha512 (0x0601)\nSignature Algorithm: SHA224 ECDSA (0x0303)\nSignature Algorithm: SHA224 RSA (0x0301)\nSignature Algorithm: SHA224 DSA (0x0302)\nSignature Algorithm: SHA256 DSA (0x0402)\nSignature Algorithm: SHA384 DSA (0x0502)\nSignature Algorithm: SHA512 DSA (0x0602)\nSupported Version: TLS 1.3 (0x0304)\nSupported Version: TLS 1.2 (0x0303)\nKey Share Entry: Group: X25519MLKEM768, Key Exchange length: 1216\nKey Share Entry: Group: x25519, Key Exchange length: 32",
   "command": "docker.io/curlimages/curl:latest: curl -sk --max-time 20 https://capture:8443/",
-  "tool": "TShark (Wireshark) 4.6.10",
+  "tool": "TShark (Wireshark) 4.6.11",
   "report": "proofs/reports/curl-latest.txt",
   "changed": "2026-12-10T03:28:15Z"
  },
@@ -541,12 +541,12 @@
   "title": "curl on Ubuntu 22.04 (jammy)",
   "kind": "tls-client",
   "target": "docker.io/library/buildpack-deps:jammy-curl",
-  "checked": "2026-12-17T03:19:50Z",
+  "checked": "2026-12-18T03:20:47Z",
   "status": "ok",
   "summary": [
    [
     "Image",
-    "buildpack-deps@sha256:118d2c27a53f1e4d4e7b5404618c0fcd6bc3c92714a0b2a0a642d1baa86efc80"
+    "buildpack-deps@sha256:7ffb201b4d17c94f131d020656f5d1fba684a9f9eb3f63d92ebc7ff173d9ea91"
    ],
    [
     "Post-quantum key share sent",
@@ -571,16 +571,16 @@
   ],
   "raw": "Version: TLS 1.0 (0x0301)\nVersion: TLS 1.2 (0x0303)\nSupported Group: x25519 (0x001d)\nSupported Group: secp256r1 (0x0017)\nSupported Group: x448 (0x001e)\nSupported Group: secp521r1 (0x0019)\nSupported Group: secp384r1 (0x0018)\nSupported Group: ffdhe2048 (0x0100)\nSupported Group: ffdhe3072 (0x0101)\nSupported Group: ffdhe4096 (0x0102)\nSupported Group: ffdhe6144 (0x0103)\nSupported Group: ffdhe8192 (0x0104)\nSignature Algorithm: ecdsa_secp256r1_sha256 (0x0403)\nSignature Algorithm: ecdsa_secp384r1_sha384 (0x0503)\nSignature Algorithm: ecdsa_secp521r1_sha512 (0x0603)\nSignature Algorithm: ed25519 (0x0807)\nSignature Algorithm: ed448 (0x0808)\nSignature Algorithm: rsa_pss_pss_sha256 (0x0809)\nSignature Algorithm: rsa_pss_pss_sha384 (0x080a)\nSignature Algorithm: rsa_pss_pss_sha512 (0x080b)\nSignature Algorithm: rsa_pss_rsae_sha256 (0x0804)\nSignature Algorithm: rsa_pss_rsae_sha384 (0x0805)\nSignature Algorithm: rsa_pss_rsae_sha512 (0x0806)\nSignature Algorithm: rsa_pkcs1_sha256 (0x0401)\nSignature Algorithm: rsa_pkcs1_sha384 (0x0501)\nSignature Algorithm: rsa_pkcs1_sha512 (0x0601)\nSignature Algorithm: SHA224 ECDSA (0x0303)\nSignature Algorithm: SHA224 RSA (0x0301)\nSignature Algorithm: SHA224 DSA (0x0302)\nSignature Algorithm: SHA256 DSA (0x0402)\nSignature Algorithm: SHA384 DSA (0x0502)\nSignature Algorithm: SHA512 DSA (0x0602)\nSupported Version: TLS 1.3 (0x0304)\nSupported Version: TLS 1.2 (0x0303)\nKey Share Entry: Group: x25519, Key Exchange length: 32",
   "command": "docker.io/library/buildpack-deps:jammy-curl: curl -sk --max-time 20 https://capture:8443/",
-  "tool": "TShark (Wireshark) 4.6.10",
+  "tool": "TShark (Wireshark) 4.6.11",
   "report": "proofs/reports/curl-ubuntu-jammy.txt",
-  "changed": "2026-12-17T03:19:50Z"
+  "changed": "2026-12-18T03:20:47Z"
  },
  "curl-ubuntu-noble": {
   "id": "curl-ubuntu-noble",
   "title": "curl on Ubuntu 24.04 (noble)",
   "kind": "tls-client",
   "target": "docker.io/library/buildpack-deps:noble-curl",
-  "checked": "2026-12-17T03:19:49Z",
+  "checked": "2026-12-18T03:20:59Z",
   "status": "ok",
   "summary": [
    [
@@ -610,7 +610,7 @@
   ],
   "raw": "Version: TLS 1.0 (0x0301)\nVersion: TLS 1.2 (0x0303)\nSupported Group: x25519 (0x001d)\nSupported Group: secp256r1 (0x0017)\nSupported Group: x448 (0x001e)\nSupported Group: secp521r1 (0x0019)\nSupported Group: secp384r1 (0x0018)\nSupported Group: ffdhe2048 (0x0100)\nSupported Group: ffdhe3072 (0x0101)\nSupported Group: ffdhe4096 (0x0102)\nSupported Group: ffdhe6144 (0x0103)\nSupported Group: ffdhe8192 (0x0104)\nSignature Algorithm: ecdsa_secp256r1_sha256 (0x0403)\nSignature Algorithm: ecdsa_secp384r1_sha384 (0x0503)\nSignature Algorithm: ecdsa_secp521r1_sha512 (0x0603)\nSignature Algorithm: ed25519 (0x0807)\nSignature Algorithm: ed448 (0x0808)\nSignature Algorithm: rsa_pss_pss_sha256 (0x0809)\nSignature Algorithm: rsa_pss_pss_sha384 (0x080a)\nSignature Algorithm: rsa_pss_pss_sha512 (0x080b)\nSignature Algorithm: rsa_pss_rsae_sha256 (0x0804)\nSignature Algorithm: rsa_pss_rsae_sha384 (0x0805)\nSignature Algorithm: rsa_pss_rsae_sha512 (0x0806)\nSignature Algorithm: rsa_pkcs1_sha256 (0x0401)\nSignature Algorithm: rsa_pkcs1_sha384 (0x0501)\nSignature Algorithm: rsa_pkcs1_sha512 (0x0601)\nSignature Algorithm: SHA224 ECDSA (0x0303)\nSignature Algorithm: SHA224 RSA (0x0301)\nSignature Algorithm: SHA224 DSA (0x0302)\nSignature Algorithm: SHA256 DSA (0x0402)\nSignature Algorithm: SHA384 DSA (0x0502)\nSignature Algorithm: SHA512 DSA (0x0602)\nSupported Version: TLS 1.3 (0x0304)\nSupported Version: TLS 1.2 (0x0303)\nKey Share Entry: Group: x25519, Key Exchange length: 32",
   "command": "docker.io/library/buildpack-deps:noble-curl: curl -sk --max-time 20 https://capture:8443/",
-  "tool": "TShark (Wireshark) 4.6.10",
+  "tool": "TShark (Wireshark) 4.6.11",
   "report": "proofs/reports/curl-ubuntu-noble.txt",
   "changed": "2026-12-17T03:19:49Z"
  },
@@ -619,7 +619,7 @@
   "title": "ghcr.io TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "ghcr.io:443",
-  "checked": "2026-12-17T03:19:52Z",
+  "checked": "2026-12-18T03:20:58Z",
   "status": "ok",
   "summary": [
    [
@@ -654,7 +654,7 @@
   "title": "git over HTTPS in the alpine/git image",
   "kind": "tls-client",
   "target": "docker.io/alpine/git:latest",
-  "checked": "2026-12-17T03:20:05Z",
+  "checked": "2026-12-18T03:21:04Z",
   "status": "ok",
   "summary": [
    [
@@ -684,7 +684,7 @@
   ],
   "raw": "Version: TLS 1.0 (0x0301)\nVersion: TLS 1.2 (0x0303)\nSupported Group: X25519MLKEM768 (0x11ec)\nSupported Group: x25519 (0x001d)\nSupported Group: secp256r1 (0x0017)\nSupported Group: x448 (0x001e)\nSupported Group: secp384r1 (0x0018)\nSupported Group: secp521r1 (0x0019)\nSupported Group: ffdhe2048 (0x0100)\nSupported Group: ffdhe3072 (0x0101)\nSignature Algorithm: mldsa65 (0x0905)\nSignature Algorithm: mldsa87 (0x0906)\nSignature Algorithm: mldsa44 (0x0904)\nSignature Algorithm: ecdsa_secp256r1_sha256 (0x0403)\nSignature Algorithm: ecdsa_secp384r1_sha384 (0x0503)\nSignature Algorithm: ecdsa_secp521r1_sha512 (0x0603)\nSignature Algorithm: ed25519 (0x0807)\nSignature Algorithm: ed448 (0x0808)\nSignature Algorithm: ecdsa_brainpoolP256r1tls13_sha256 (0x081a)\nSignature Algorithm: ecdsa_brainpoolP384r1tls13_sha384 (0x081b)\nSignature Algorithm: ecdsa_brainpoolP512r1tls13_sha512 (0x081c)\nSignature Algorithm: rsa_pss_pss_sha256 (0x0809)\nSignature Algorithm: rsa_pss_pss_sha384 (0x080a)\nSignature Algorithm: rsa_pss_pss_sha512 (0x080b)\nSignature Algorithm: rsa_pss_rsae_sha256 (0x0804)\nSignature Algorithm: rsa_pss_rsae_sha384 (0x0805)\nSignature Algorithm: rsa_pss_rsae_sha512 (0x0806)\nSignature Algorithm: rsa_pkcs1_sha256 (0x0401)\nSignature Algorithm: rsa_pkcs1_sha384 (0x0501)\nSignature Algorithm: rsa_pkcs1_sha512 (0x0601)\nSignature Algorithm: SHA224 ECDSA (0x0303)\nSignature Algorithm: SHA224 RSA (0x0301)\nSignature Algorithm: SHA224 DSA (0x0302)\nSignature Algorithm: SHA256 DSA (0x0402)\nSignature Algorithm: SHA384 DSA (0x0502)\nSignature Algorithm: SHA512 DSA (0x0602)\nSupported Version: TLS 1.3 (0x0304)\nSupported Version: TLS 1.2 (0x0303)\nKey Share Entry: Group: X25519MLKEM768, Key Exchange length: 1216\nKey Share Entry: Group: x25519, Key Exchange length: 32",
   "command": "docker.io/alpine/git:latest: GIT_SSL_NO_VERIFY=1 git ls-remote https://capture:8443/x.git",
-  "tool": "TShark (Wireshark) 4.6.10",
+  "tool": "TShark (Wireshark) 4.6.11",
   "report": "proofs/reports/git-alpine.txt",
   "changed": "2026-12-14T03:29:50Z"
  },
@@ -693,7 +693,7 @@
   "title": "gitea.com SSH algorithms",
   "kind": "ssh-server",
   "target": "gitea.com:22",
-  "checked": "2026-12-17T03:20:13Z",
+  "checked": "2026-12-18T03:21:07Z",
   "status": "ok",
   "summary": [
    [
@@ -724,7 +724,7 @@
   "title": "api.github.com TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "api.github.com:443",
-  "checked": "2026-12-17T03:20:14Z",
+  "checked": "2026-12-18T03:21:15Z",
   "status": "ok",
   "summary": [
    [
@@ -763,7 +763,7 @@
   "title": "github.com TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "github.com:443",
-  "checked": "2026-12-17T03:20:19Z",
+  "checked": "2026-12-18T03:21:22Z",
   "status": "ok",
   "summary": [
    [
@@ -802,7 +802,7 @@
   "title": "github.com SSH algorithms",
   "kind": "ssh-server",
   "target": "github.com:22",
-  "checked": "2026-12-17T03:20:20Z",
+  "checked": "2026-12-18T03:21:21Z",
   "status": "ok",
   "summary": [
    [
@@ -872,7 +872,7 @@
   "title": "gitlab.com TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "gitlab.com:443",
-  "checked": "2026-12-17T03:20:26Z",
+  "checked": "2026-12-18T03:21:26Z",
   "status": "ok",
   "summary": [
    [
@@ -907,7 +907,7 @@
   "title": "gitlab.com SSH algorithms",
   "kind": "ssh-server",
   "target": "gitlab.com:22",
-  "checked": "2026-12-17T03:20:27Z",
+  "checked": "2026-12-18T03:21:46Z",
   "status": "ok",
   "summary": [
    [
@@ -938,7 +938,7 @@
   "title": "Go crypto/tls in the official golang image",
   "kind": "tls-client",
   "target": "docker.io/library/golang:latest",
-  "checked": "2026-12-17T03:20:44Z",
+  "checked": "2026-12-18T03:21:59Z",
   "status": "ok",
   "summary": [
    [
@@ -968,7 +968,7 @@
   ],
   "raw": "Version: TLS 1.0 (0x0301)\nVersion: TLS 1.2 (0x0303)\nSupported Group: X25519MLKEM768 (0x11ec)\nSupported Group: SecP256r1MLKEM768 (0x11eb)\nSupported Group: SecP384r1MLKEM1024 (0x11ed)\nSupported Group: secp384r1 (0x0018)\nSupported Group: secp521r1 (0x0019)\nSupported Group: x25519 (0x001d)\nSupported Group: secp256r1 (0x0017)\nSignature Algorithm: mldsa44 (0x0904)\nSignature Algorithm: mldsa65 (0x0905)\nSignature Algorithm: mldsa87 (0x0906)\nSignature Algorithm: rsa_pss_rsae_sha256 (0x0804)\nSignature Algorithm: ecdsa_secp256r1_sha256 (0x0403)\nSignature Algorithm: ed25519 (0x0807)\nSignature Algorithm: rsa_pss_rsae_sha384 (0x0805)\nSignature Algorithm: rsa_pss_rsae_sha512 (0x0806)\nSignature Algorithm: rsa_pkcs1_sha256 (0x0401)\nSignature Algorithm: rsa_pkcs1_sha384 (0x0501)\nSignature Algorithm: rsa_pkcs1_sha512 (0x0601)\nSignature Algorithm: ecdsa_secp384r1_sha384 (0x0503)\nSignature Algorithm: ecdsa_secp521r1_sha512 (0x0603)\nSignature Algorithm: rsa_pss_rsae_sha256 (0x0804)\nSignature Algorithm: ecdsa_secp256r1_sha256 (0x0403)\nSignature Algorithm: ed25519 (0x0807)\nSignature Algorithm: rsa_pss_rsae_sha384 (0x0805)\nSignature Algorithm: rsa_pss_rsae_sha512 (0x0806)\nSignature Algorithm: rsa_pkcs1_sha256 (0x0401)\nSignature Algorithm: rsa_pkcs1_sha384 (0x0501)\nSignature Algorithm: rsa_pkcs1_sha512 (0x0601)\nSignature Algorithm: ecdsa_secp384r1_sha384 (0x0503)\nSignature Algorithm: ecdsa_secp521r1_sha512 (0x0603)\nSignature Algorithm: rsa_pkcs1_sha1 (0x0201)\nSignature Algorithm: ecdsa_sha1 (0x0203)\nSupported Version: TLS 1.3 (0x0304)\nSupported Version: TLS 1.2 (0x0303)\nKey Share Entry: Group: X25519MLKEM768, Key Exchange length: 1216\nKey Share Entry: Group: secp384r1, Key Exchange length: 97",
   "command": "docker.io/library/golang:latest: printf 'package main\\nimport (\"crypto/tls\";\"net/http\";\"time\")\\nfunc main(){c:=&http.Client{Timeout:20*time.Second,Transport:&http.Transport{TLSClientConfig:&tls.Config{InsecureSkipVerify:true}}};c.Get(\"https://capture:8443/\")}\\n' > /tmp/m.go && go run /tmp/m.go",
-  "tool": "TShark (Wireshark) 4.6.10",
+  "tool": "TShark (Wireshark) 4.6.11",
   "report": "proofs/reports/golang-latest.txt",
   "changed": "2026-12-12T03:27:57Z"
  },
@@ -977,7 +977,7 @@
   "title": "www.google.com TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "www.google.com:443",
-  "checked": "2026-12-17T03:20:54Z",
+  "checked": "2026-12-18T03:22:04Z",
   "status": "ok",
   "summary": [
    [
@@ -1020,7 +1020,7 @@
   "title": "Java 21 (Eclipse Temurin) HttpsURLConnection",
   "kind": "tls-client",
   "target": "docker.io/library/eclipse-temurin:21-jdk",
-  "checked": "2026-12-17T03:21:02Z",
+  "checked": "2026-12-18T03:22:11Z",
   "status": "ok",
   "summary": [
    [
@@ -1050,7 +1050,7 @@
   ],
   "raw": "Version: TLS 1.0 (0x0301)\nVersion: TLS 1.2 (0x0303)\nSupported Group: x25519 (0x001d)\nSupported Group: secp256r1 (0x0017)\nSupported Group: secp384r1 (0x0018)\nSupported Group: secp521r1 (0x0019)\nSupported Group: x448 (0x001e)\nSupported Group: ffdhe2048 (0x0100)\nSupported Group: ffdhe3072 (0x0101)\nSupported Group: ffdhe4096 (0x0102)\nSupported Group: ffdhe6144 (0x0103)\nSupported Group: ffdhe8192 (0x0104)\nSignature Algorithm: ecdsa_secp256r1_sha256 (0x0403)\nSignature Algorithm: ecdsa_secp384r1_sha384 (0x0503)\nSignature Algorithm: ecdsa_secp521r1_sha512 (0x0603)\nSignature Algorithm: ed25519 (0x0807)\nSignature Algorithm: ed448 (0x0808)\nSignature Algorithm: rsa_pss_rsae_sha256 (0x0804)\nSignature Algorithm: rsa_pss_rsae_sha384 (0x0805)\nSignature Algorithm: rsa_pss_rsae_sha512 (0x0806)\nSignature Algorithm: rsa_pss_pss_sha256 (0x0809)\nSignature Algorithm: rsa_pss_pss_sha384 (0x080a)\nSignature Algorithm: rsa_pss_pss_sha512 (0x080b)\nSignature Algorithm: rsa_pkcs1_sha256 (0x0401)\nSignature Algorithm: rsa_pkcs1_sha384 (0x0501)\nSignature Algorithm: rsa_pkcs1_sha512 (0x0601)\nSignature Algorithm: SHA256 DSA (0x0402)\nSignature Algorithm: SHA224 ECDSA (0x0303)\nSignature Algorithm: SHA224 RSA (0x0301)\nSignature Algorithm: SHA224 DSA (0x0302)\nSupported Version: TLS 1.3 (0x0304)\nSupported Version: TLS 1.2 (0x0303)\nSignature Algorithm: ecdsa_secp256r1_sha256 (0x0403)\nSignature Algorithm: ecdsa_secp384r1_sha384 (0x0503)\nSignature Algorithm: ecdsa_secp521r1_sha512 (0x0603)\nSignature Algorithm: ed25519 (0x0807)\nSignature Algorithm: ed448 (0x0808)\nSignature Algorithm: rsa_pss_rsae_sha256 (0x0804)\nSignature Algorithm: rsa_pss_rsae_sha384 (0x0805)\nSignature Algorithm: rsa_pss_rsae_sha512 (0x0806)\nSignature Algorithm: rsa_pss_pss_sha256 (0x0809)\nSignature Algorithm: rsa_pss_pss_sha384 (0x080a)\nSignature Algorithm: rsa_pss_pss_sha512 (0x080b)\nSignature Algorithm: rsa_pkcs1_sha256 (0x0401)\nSignature Algorithm: rsa_pkcs1_sha384 (0x0501)\nSignature Algorithm: rsa_pkcs1_sha512 (0x0601)\nSignature Algorithm: SHA256 DSA (0x0402)\nSignature Algorithm: SHA224 ECDSA (0x0303)\nSignature Algorithm: SHA224 RSA (0x0301)\nSignature Algorithm: SHA224 DSA (0x0302)\nSignature Algorithm: ecdsa_sha1 (0x0203)\nSignature Algorithm: rsa_pkcs1_sha1 (0x0201)\nSignature Algorithm: SHA1 DSA (0x0202)\nKey Share Entry: Group: x25519, Key Exchange length: 32\nKey Share Entry: Group: secp256r1, Key Exchange length: 65",
   "command": "docker.io/library/eclipse-temurin:21-jdk: printf 'import java.net.*;\\npublic class M { public static void main(String[] a) throws Exception { try { new URI(\"https://capture:8443/\").toURL().openStream(); } catch (Exception e) {} } }\\n' > /tmp/M.java && java /tmp/M.java",
-  "tool": "TShark (Wireshark) 4.6.10",
+  "tool": "TShark (Wireshark) 4.6.11",
   "report": "proofs/reports/java-temurin-21.txt",
   "changed": "2026-12-11T03:30:11Z"
  },
@@ -1059,7 +1059,7 @@
   "title": "Java 25 (Eclipse Temurin) HttpsURLConnection",
   "kind": "tls-client",
   "target": "docker.io/library/eclipse-temurin:25-jdk",
-  "checked": "2026-12-17T03:21:00Z",
+  "checked": "2026-12-18T03:22:16Z",
   "status": "ok",
   "summary": [
    [
@@ -1089,7 +1089,7 @@
   ],
   "raw": "Version: TLS 1.0 (0x0301)\nVersion: TLS 1.2 (0x0303)\nSupported Group: X25519MLKEM768 (0x11ec)\nSupported Group: x25519 (0x001d)\nSupported Group: secp256r1 (0x0017)\nSupported Group: secp384r1 (0x0018)\nSupported Group: secp521r1 (0x0019)\nSupported Group: x448 (0x001e)\nSupported Group: ffdhe2048 (0x0100)\nSupported Group: ffdhe3072 (0x0101)\nSupported Group: ffdhe4096 (0x0102)\nSupported Group: ffdhe6144 (0x0103)\nSupported Group: ffdhe8192 (0x0104)\nSignature Algorithm: ecdsa_secp256r1_sha256 (0x0403)\nSignature Algorithm: ecdsa_secp384r1_sha384 (0x0503)\nSignature Algorithm: ecdsa_secp521r1_sha512 (0x0603)\nSignature Algorithm: ed25519 (0x0807)\nSignature Algorithm: ed448 (0x0808)\nSignature Algorithm: rsa_pss_rsae_sha256 (0x0804)\nSignature Algorithm: rsa_pss_rsae_sha384 (0x0805)\nSignature Algorithm: rsa_pss_rsae_sha512 (0x0806)\nSignature Algorithm: rsa_pss_pss_sha256 (0x0809)\nSignature Algorithm: rsa_pss_pss_sha384 (0x080a)\nSignature Algorithm: rsa_pss_pss_sha512 (0x080b)\nSignature Algorithm: rsa_pkcs1_sha256 (0x0401)\nSignature Algorithm: rsa_pkcs1_sha384 (0x0501)\nSignature Algorithm: rsa_pkcs1_sha512 (0x0601)\nSignature Algorithm: SHA256 DSA (0x0402)\nSignature Algorithm: SHA224 ECDSA (0x0303)\nSignature Algorithm: SHA224 RSA (0x0301)\nSignature Algorithm: SHA224 DSA (0x0302)\nSupported Version: TLS 1.3 (0x0304)\nSupported Version: TLS 1.2 (0x0303)\nSignature Algorithm: ecdsa_secp256r1_sha256 (0x0403)\nSignature Algorithm: ecdsa_secp384r1_sha384 (0x0503)\nSignature Algorithm: ecdsa_secp521r1_sha512 (0x0603)\nSignature Algorithm: ed25519 (0x0807)\nSignature Algorithm: ed448 (0x0808)\nSignature Algorithm: rsa_pss_rsae_sha256 (0x0804)\nSignature Algorithm: rsa_pss_rsae_sha384 (0x0805)\nSignature Algorithm: rsa_pss_rsae_sha512 (0x0806)\nSignature Algorithm: rsa_pss_pss_sha256 (0x0809)\nSignature Algorithm: rsa_pss_pss_sha384 (0x080a)\nSignature Algorithm: rsa_pss_pss_sha512 (0x080b)\nSignature Algorithm: rsa_pkcs1_sha256 (0x0401)\nSignature Algorithm: rsa_pkcs1_sha384 (0x0501)\nSignature Algorithm: rsa_pkcs1_sha512 (0x0601)\nSignature Algorithm: SHA256 DSA (0x0402)\nSignature Algorithm: SHA224 ECDSA (0x0303)\nSignature Algorithm: SHA224 RSA (0x0301)\nSignature Algorithm: SHA224 DSA (0x0302)\nSignature Algorithm: ecdsa_sha1 (0x0203)\nSignature Algorithm: rsa_pkcs1_sha1 (0x0201)\nSignature Algorithm: SHA1 DSA (0x0202)\nKey Share Entry: Group: X25519MLKEM768, Key Exchange length: 1216\nKey Share Entry: Group: x25519, Key Exchange length: 32",
   "command": "docker.io/library/eclipse-temurin:25-jdk: printf 'import java.net.*;\\npublic class M { public static void main(String[] a) throws Exception { try { new URI(\"https://capture:8443/\").toURL().openStream(); } catch (Exception e) {} } }\\n' > /tmp/M.java && java /tmp/M.java",
-  "tool": "TShark (Wireshark) 4.6.10",
+  "tool": "TShark (Wireshark) 4.6.11",
   "report": "proofs/reports/java-temurin-25.txt",
   "changed": "2026-12-11T03:30:20Z"
  },
@@ -1098,7 +1098,7 @@
   "title": "git.launchpad.net SSH algorithms",
   "kind": "ssh-server",
   "target": "git.launchpad.net:22",
-  "checked": "2026-12-17T03:21:18Z",
+  "checked": "2026-12-18T03:22:35Z",
   "status": "ok",
   "summary": [
    [
@@ -1129,7 +1129,7 @@
   "title": "acme-v02.api.letsencrypt.org TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "acme-v02.api.letsencrypt.org:443",
-  "checked": "2026-12-17T03:21:20Z",
+  "checked": "2026-12-18T03:22:33Z",
   "status": "ok",
   "summary": [
    [
@@ -1151,20 +1151,24 @@
    [
     "Certificate hostCert#1",
     "key EC 384 bits (curve P-384); signed with ECDSA with SHA384"
+   ],
+   [
+    "Certificate hostCert#2",
+    "key EC 384 bits (curve P-384); signed with ECDSA with SHA384"
    ]
   ],
-  "raw": "SSLv2: not offered\nSSLv3: not offered\nTLS1: not offered\nTLS1_1: not offered\nTLS1_2: offered\nTLS1_3: offered with final\nFS_ciphers: TLS_AES_256_GCM_SHA384 TLS_CHACHA20_POLY1305_SHA256 ECDHE-ECDSA-AES256-GCM-SHA384 ECDHE-ECDSA-AES256-SHA384 ECDHE-ECDSA-CHACHA20-POLY1305 TLS_AES_128_GCM_SHA256 ECDHE-ECDSA-AES128-GCM-SHA256 ECDHE-ECDSA-AES128-SHA256\nFS_KEMs: No KEMs offered, no PQ safe key exchange\nFS_ECDHE_curves: prime256v1 secp384r1 secp521r1 X25519 X448\nFS_TLS12_sig_algs: ECDSA+SHA256 ECDSA+SHA384 ECDSA+SHA512 ECDSA+SHA224\nFS_TLS13_sig_algs: ECDSA+SHA384\ncert_signatureAlgorithm: ECDSA with SHA384\ncert_keySize: EC 384 bits (curve P-384)\ncert_chain_of_trust: passed.\ncert_caIssuers: YE1 (Let's Encrypt from US)",
+  "raw": "SSLv2: not offered\nSSLv3: not offered\nTLS1: not offered\nTLS1_1: not offered\nTLS1_2: offered\nTLS1_3: offered with final\nFS_ciphers: TLS_AES_256_GCM_SHA384 TLS_CHACHA20_POLY1305_SHA256 ECDHE-ECDSA-AES256-GCM-SHA384 ECDHE-ECDSA-AES256-SHA384 ECDHE-ECDSA-CHACHA20-POLY1305 TLS_AES_128_GCM_SHA256 ECDHE-ECDSA-AES128-GCM-SHA256 ECDHE-ECDSA-AES128-SHA256\nFS_KEMs: No KEMs offered, no PQ safe key exchange\nFS_ECDHE_curves: prime256v1 secp384r1 secp521r1 X25519 X448\nFS_TLS12_sig_algs: ECDSA+SHA256 ECDSA+SHA384 ECDSA+SHA512 ECDSA+SHA224\nFS_TLS13_sig_algs: ECDSA+SHA384\ncert_signatureAlgorithm <hostCert#1>: ECDSA with SHA384\ncert_keySize <hostCert#1>: EC 384 bits (curve P-384)\ncert_chain_of_trust <hostCert#1>: passed.\ncert_caIssuers <hostCert#1>: YE2 (Let's Encrypt from US)\ncert_signatureAlgorithm <hostCert#2>: ECDSA with SHA384\ncert_keySize <hostCert#2>: EC 384 bits (curve P-384)\ncert_chain_of_trust <hostCert#2>: passed.\ncert_caIssuers <hostCert#2>: YE2 (Let's Encrypt from US)",
   "command": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults acme-v02.api.letsencrypt.org:443",
   "tool": "testssl.sh 3.2.5",
   "report": "proofs/reports/letsencrypt-acme-https.json",
-  "changed": "2026-12-17T03:21:20Z"
+  "changed": "2026-12-18T03:22:33Z"
  },
  "microsoft-login-https": {
   "id": "microsoft-login-https",
   "title": "login.microsoftonline.com TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "login.microsoftonline.com:443",
-  "checked": "2026-12-17T03:21:23Z",
+  "checked": "2026-12-18T03:22:38Z",
   "status": "ok",
   "summary": [
    [
@@ -1185,21 +1189,25 @@
    ],
    [
     "Certificate hostCert#1",
+    "key RSA 2048 bits (exponent is 65537); signed with SHA384 with RSA"
+   ],
+   [
+    "Certificate hostCert#2",
     "key RSA 2048 bits (exponent is 65537); signed with SHA256 with RSA"
    ]
   ],
-  "raw": "SSLv2: not offered\nSSLv3: not offered\nTLS1: not offered\nTLS1_1: not offered\nTLS1_2: offered\nTLS1_3: offered with final\nFS_ciphers: TLS_AES_256_GCM_SHA384 ECDHE-RSA-AES256-GCM-SHA384 ECDHE-RSA-AES256-SHA384 ECDHE-RSA-AES256-SHA TLS_AES_128_GCM_SHA256 ECDHE-RSA-AES128-GCM-SHA256 ECDHE-RSA-AES128-SHA256 ECDHE-RSA-AES128-SHA\nFS_KEMs: No KEMs offered, no PQ safe key exchange\nFS_ECDHE_curves: prime256v1 secp384r1\nFS_TLS12_sig_algs: RSA-PSS-RSAE+SHA256 RSA+SHA256 RSA-PSS-RSAE+SHA384 RSA+SHA384 RSA-PSS-RSAE+SHA512 RSA+SHA512 RSA+SHA1\nFS_TLS13_sig_algs: RSA-PSS-RSAE+SHA256 RSA-PSS-RSAE+SHA384 RSA-PSS-RSAE+SHA512\ncert_signatureAlgorithm: SHA256 with RSA\ncert_keySize: RSA 2048 bits (exponent is 65537)\ncert_chain_of_trust: passed.\ncert_caIssuers: DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc from US)",
+  "raw": "SSLv2: not offered\nSSLv3: not offered\nTLS1: not offered\nTLS1_1: not offered\nTLS1_2: offered\nTLS1_3: offered with final\nFS_ciphers: TLS_AES_256_GCM_SHA384 ECDHE-RSA-AES256-GCM-SHA384 ECDHE-RSA-AES256-SHA384 ECDHE-RSA-AES256-SHA TLS_AES_128_GCM_SHA256 ECDHE-RSA-AES128-GCM-SHA256 ECDHE-RSA-AES128-SHA256 ECDHE-RSA-AES128-SHA\nFS_KEMs: No KEMs offered, no PQ safe key exchange\nFS_ECDHE_curves: prime256v1 secp384r1\nFS_TLS12_sig_algs: RSA-PSS-RSAE+SHA256 RSA+SHA256 RSA-PSS-RSAE+SHA384 RSA+SHA384 RSA-PSS-RSAE+SHA512 RSA+SHA512 RSA+SHA1\nFS_TLS13_sig_algs: RSA-PSS-RSAE+SHA256 RSA-PSS-RSAE+SHA384 RSA-PSS-RSAE+SHA512\ncert_signatureAlgorithm <hostCert#1>: SHA384 with RSA\ncert_keySize <hostCert#1>: RSA 2048 bits (exponent is 65537)\ncert_chain_of_trust <hostCert#1>: passed.\ncert_caIssuers <hostCert#1>: Microsoft TLS G2 RSA CA OCSP 16 (Microsoft Corporation from US)\ncert_signatureAlgorithm <hostCert#2>: SHA256 with RSA\ncert_keySize <hostCert#2>: RSA 2048 bits (exponent is 65537)\ncert_chain_of_trust <hostCert#2>: passed.\ncert_caIssuers <hostCert#2>: DigiCert Global G2 TLS RSA SHA256 2020 CA1 (DigiCert Inc from US)",
   "command": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults login.microsoftonline.com:443",
   "tool": "testssl.sh 3.2.5",
   "report": "proofs/reports/microsoft-login-https.json",
-  "changed": "2026-12-17T03:21:23Z"
+  "changed": "2026-12-18T03:22:38Z"
  },
  "mozilla-https": {
   "id": "mozilla-https",
   "title": "www.mozilla.org TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "www.mozilla.org:443",
-  "checked": "2026-12-17T03:21:38Z",
+  "checked": "2026-12-18T03:22:43Z",
   "status": "ok",
   "summary": [
    [
@@ -1238,12 +1246,12 @@
   "title": "Node.js LTS https module in the official slim image",
   "kind": "tls-client",
   "target": "docker.io/library/node:lts-slim",
-  "checked": "2026-12-17T03:21:52Z",
+  "checked": "2026-12-18T03:23:05Z",
   "status": "ok",
   "summary": [
    [
     "Image",
-    "node@sha256:d1bc497dd8ceb2b022365a924f667bca16d1cfe64079911ede70f426a8346818"
+    "node@sha256:733cc443cf6497f7bbaa3e522c0367f36a806b53713eae68cbc28bfbc5e8849b"
    ],
    [
     "Post-quantum key share sent",
@@ -1268,16 +1276,16 @@
   ],
   "raw": "Version: TLS 1.0 (0x0301)\nVersion: TLS 1.2 (0x0303)\nSupported Group: X25519MLKEM768 (0x11ec)\nSupported Group: x25519 (0x001d)\nSupported Group: secp256r1 (0x0017)\nSupported Group: x448 (0x001e)\nSupported Group: secp384r1 (0x0018)\nSupported Group: secp521r1 (0x0019)\nSupported Group: ffdhe2048 (0x0100)\nSupported Group: ffdhe3072 (0x0101)\nSignature Algorithm: mldsa65 (0x0905)\nSignature Algorithm: mldsa87 (0x0906)\nSignature Algorithm: mldsa44 (0x0904)\nSignature Algorithm: ecdsa_secp256r1_sha256 (0x0403)\nSignature Algorithm: ecdsa_secp384r1_sha384 (0x0503)\nSignature Algorithm: ecdsa_secp521r1_sha512 (0x0603)\nSignature Algorithm: ed25519 (0x0807)\nSignature Algorithm: ed448 (0x0808)\nSignature Algorithm: ecdsa_brainpoolP256r1tls13_sha256 (0x081a)\nSignature Algorithm: ecdsa_brainpoolP384r1tls13_sha384 (0x081b)\nSignature Algorithm: ecdsa_brainpoolP512r1tls13_sha512 (0x081c)\nSignature Algorithm: rsa_pss_pss_sha256 (0x0809)\nSignature Algorithm: rsa_pss_pss_sha384 (0x080a)\nSignature Algorithm: rsa_pss_pss_sha512 (0x080b)\nSignature Algorithm: rsa_pss_rsae_sha256 (0x0804)\nSignature Algorithm: rsa_pss_rsae_sha384 (0x0805)\nSignature Algorithm: rsa_pss_rsae_sha512 (0x0806)\nSignature Algorithm: rsa_pkcs1_sha256 (0x0401)\nSignature Algorithm: rsa_pkcs1_sha384 (0x0501)\nSignature Algorithm: rsa_pkcs1_sha512 (0x0601)\nSignature Algorithm: SHA224 ECDSA (0x0303)\nSignature Algorithm: SHA224 RSA (0x0301)\nSignature Algorithm: SHA224 DSA (0x0302)\nSignature Algorithm: SHA256 DSA (0x0402)\nSignature Algorithm: SHA384 DSA (0x0502)\nSignature Algorithm: SHA512 DSA (0x0602)\nSupported Version: TLS 1.3 (0x0304)\nSupported Version: TLS 1.2 (0x0303)\nKey Share Entry: Group: X25519MLKEM768, Key Exchange length: 1216\nKey Share Entry: Group: x25519, Key Exchange length: 32",
   "command": "docker.io/library/node:lts-slim: node -e 'require(\"https\").get({host:\"capture\",port:8443,rejectUnauthorized:false},()=>{}).on(\"error\",()=>{})'",
-  "tool": "TShark (Wireshark) 4.6.10",
+  "tool": "TShark (Wireshark) 4.6.11",
   "report": "proofs/reports/node-lts-slim.txt",
-  "changed": "2026-12-10T03:31:03Z"
+  "changed": "2026-12-18T03:23:05Z"
  },
  "npm-registry-https": {
   "id": "npm-registry-https",
   "title": "registry.npmjs.org TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "registry.npmjs.org:443",
-  "checked": "2026-12-17T03:21:52Z",
+  "checked": "2026-12-18T03:23:17Z",
   "status": "ok",
   "summary": [
    [
@@ -1316,7 +1324,7 @@
   "title": "cloudflare-dns.com (DNS over HTTPS) TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "cloudflare-dns.com:443",
-  "checked": "2026-12-17T03:21:58Z",
+  "checked": "2026-12-18T03:23:24Z",
   "status": "ok",
   "summary": [
    [
@@ -1333,30 +1341,30 @@
    ],
    [
     "TLS 1.3 signature algorithms",
-    "ECDSA+SHA256"
+    "ECDSA+SHA384"
    ],
    [
     "Certificate hostCert#1",
-    "key EC 256 bits (curve P-256); signed with ECDSA with SHA384"
+    "key EC 384 bits (curve P-384); signed with ECDSA with SHA384"
    ]
   ],
-  "raw": "SSLv2: not offered\nSSLv3: not offered\nTLS1: not offered\nTLS1_1: not offered\nTLS1_2: offered\nTLS1_3: offered with final\nFS_ciphers: TLS_AES_256_GCM_SHA384 TLS_CHACHA20_POLY1305_SHA256 ECDHE-ECDSA-AES256-GCM-SHA384 ECDHE-ECDSA-AES256-SHA384 ECDHE-ECDSA-CHACHA20-POLY1305 TLS_AES_128_GCM_SHA256 ECDHE-ECDSA-AES128-GCM-SHA256 ECDHE-ECDSA-AES128-SHA256\nFS_KEMs: X25519MLKEM768\nFS_ECDHE_curves: prime256v1 secp384r1 secp521r1 X25519\nFS_TLS12_sig_algs: ECDSA+SHA256 ECDSA+SHA384 ECDSA+SHA512 ECDSA+SHA1\nFS_TLS13_sig_algs: ECDSA+SHA256\ncert_signatureAlgorithm: ECDSA with SHA384\ncert_keySize: EC 256 bits (curve P-256)\ncert_chain_of_trust: passed.\ncert_caIssuers: SSL.com SSL Intermediate CA ECC R2 (SSL Corp from US)",
+  "raw": "SSLv2: not offered\nSSLv3: not offered\nTLS1: not offered\nTLS1_1: not offered\nTLS1_2: offered\nTLS1_3: offered with final\nFS_ciphers: TLS_AES_256_GCM_SHA384 TLS_CHACHA20_POLY1305_SHA256 ECDHE-ECDSA-AES256-GCM-SHA384 ECDHE-ECDSA-AES256-SHA384 ECDHE-ECDSA-CHACHA20-POLY1305 TLS_AES_128_GCM_SHA256 ECDHE-ECDSA-AES128-GCM-SHA256 ECDHE-ECDSA-AES128-SHA256\nFS_KEMs: X25519MLKEM768\nFS_ECDHE_curves: prime256v1 secp384r1 secp521r1 X25519\nFS_TLS12_sig_algs: ECDSA+SHA256 ECDSA+SHA384 ECDSA+SHA512 ECDSA+SHA1\nFS_TLS13_sig_algs: ECDSA+SHA384\ncert_signatureAlgorithm: ECDSA with SHA384\ncert_keySize: EC 384 bits (curve P-384)\ncert_chain_of_trust: passed.\ncert_caIssuers: SSL.com TLS Issuing ECC CA R2 (SSL Corporation from US)",
   "command": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults cloudflare-dns.com:443",
   "tool": "testssl.sh 3.2.5",
   "report": "proofs/reports/one-one-one-one-doh.json",
-  "changed": "2026-12-05T17:04:18Z"
+  "changed": "2026-12-18T03:23:24Z"
  },
  "php-8.3-cli": {
   "id": "php-8.3-cli",
   "title": "PHP 8.3 streams in the official Debian-based image",
   "kind": "tls-client",
   "target": "docker.io/library/php:8.3-cli",
-  "checked": "2026-12-17T03:22:04Z",
+  "checked": "2026-12-18T03:23:22Z",
   "status": "ok",
   "summary": [
    [
     "Image",
-    "php@sha256:a59cecda6bd7ba9b117d3f1047963fdd6e04f8a87012401831ef3caf44324f9a"
+    "php@sha256:7b91ba335ce267ccd89832409e3bc9f313cc4e257a1bdb0913370d3ce784f572"
    ],
    [
     "Post-quantum key share sent",
@@ -1381,21 +1389,21 @@
   ],
   "raw": "Version: TLS 1.0 (0x0301)\nVersion: TLS 1.2 (0x0303)\nSupported Group: X25519MLKEM768 (0x11ec)\nSupported Group: x25519 (0x001d)\nSupported Group: secp256r1 (0x0017)\nSupported Group: x448 (0x001e)\nSupported Group: secp384r1 (0x0018)\nSupported Group: secp521r1 (0x0019)\nSupported Group: ffdhe2048 (0x0100)\nSupported Group: ffdhe3072 (0x0101)\nSignature Algorithm: mldsa65 (0x0905)\nSignature Algorithm: mldsa87 (0x0906)\nSignature Algorithm: mldsa44 (0x0904)\nSignature Algorithm: ecdsa_secp256r1_sha256 (0x0403)\nSignature Algorithm: ecdsa_secp384r1_sha384 (0x0503)\nSignature Algorithm: ecdsa_secp521r1_sha512 (0x0603)\nSignature Algorithm: ed25519 (0x0807)\nSignature Algorithm: ed448 (0x0808)\nSignature Algorithm: ecdsa_brainpoolP256r1tls13_sha256 (0x081a)\nSignature Algorithm: ecdsa_brainpoolP384r1tls13_sha384 (0x081b)\nSignature Algorithm: ecdsa_brainpoolP512r1tls13_sha512 (0x081c)\nSignature Algorithm: rsa_pss_pss_sha256 (0x0809)\nSignature Algorithm: rsa_pss_pss_sha384 (0x080a)\nSignature Algorithm: rsa_pss_pss_sha512 (0x080b)\nSignature Algorithm: rsa_pss_rsae_sha256 (0x0804)\nSignature Algorithm: rsa_pss_rsae_sha384 (0x0805)\nSignature Algorithm: rsa_pss_rsae_sha512 (0x0806)\nSignature Algorithm: rsa_pkcs1_sha256 (0x0401)\nSignature Algorithm: rsa_pkcs1_sha384 (0x0501)\nSignature Algorithm: rsa_pkcs1_sha512 (0x0601)\nSignature Algorithm: SHA224 ECDSA (0x0303)\nSignature Algorithm: SHA224 RSA (0x0301)\nSignature Algorithm: SHA224 DSA (0x0302)\nSignature Algorithm: SHA256 DSA (0x0402)\nSignature Algorithm: SHA384 DSA (0x0502)\nSignature Algorithm: SHA512 DSA (0x0602)\nSupported Version: TLS 1.3 (0x0304)\nSupported Version: TLS 1.2 (0x0303)\nKey Share Entry: Group: X25519MLKEM768, Key Exchange length: 1216\nKey Share Entry: Group: x25519, Key Exchange length: 32",
   "command": "docker.io/library/php:8.3-cli: php -r '@file_get_contents(\"https://capture:8443/\", false, stream_context_create([\"ssl\"=>[\"verify_peer\"=>false,\"verify_peer_name\"=>false]]));'",
-  "tool": "TShark (Wireshark) 4.6.10",
+  "tool": "TShark (Wireshark) 4.6.11",
   "report": "proofs/reports/php-8.3-cli.txt",
-  "changed": "2026-12-05T16:31:57Z"
+  "changed": "2026-12-18T03:23:22Z"
  },
  "php-8.4-alpine": {
   "id": "php-8.4-alpine",
   "title": "PHP 8.4 streams in the official Alpine-based image",
   "kind": "tls-client",
   "target": "docker.io/library/php:8.4-cli-alpine",
-  "checked": "2026-12-17T03:22:11Z",
+  "checked": "2026-12-18T03:23:49Z",
   "status": "ok",
   "summary": [
    [
     "Image",
-    "php@sha256:dd23a8c78d751a4cfca589f6909e2ce16fca8af7c37d287686a69d1d4bbd50c2"
+    "php@sha256:956b490b27ee583db3b5dc85b23dcec5103e03a87bdc32504350490349489f02"
    ],
    [
     "Post-quantum key share sent",
@@ -1420,21 +1428,21 @@
   ],
   "raw": "Version: TLS 1.0 (0x0301)\nVersion: TLS 1.2 (0x0303)\nSupported Group: X25519MLKEM768 (0x11ec)\nSupported Group: x25519 (0x001d)\nSupported Group: secp256r1 (0x0017)\nSupported Group: x448 (0x001e)\nSupported Group: secp384r1 (0x0018)\nSupported Group: secp521r1 (0x0019)\nSupported Group: ffdhe2048 (0x0100)\nSupported Group: ffdhe3072 (0x0101)\nSignature Algorithm: mldsa65 (0x0905)\nSignature Algorithm: mldsa87 (0x0906)\nSignature Algorithm: mldsa44 (0x0904)\nSignature Algorithm: ecdsa_secp256r1_sha256 (0x0403)\nSignature Algorithm: ecdsa_secp384r1_sha384 (0x0503)\nSignature Algorithm: ecdsa_secp521r1_sha512 (0x0603)\nSignature Algorithm: ed25519 (0x0807)\nSignature Algorithm: ed448 (0x0808)\nSignature Algorithm: ecdsa_brainpoolP256r1tls13_sha256 (0x081a)\nSignature Algorithm: ecdsa_brainpoolP384r1tls13_sha384 (0x081b)\nSignature Algorithm: ecdsa_brainpoolP512r1tls13_sha512 (0x081c)\nSignature Algorithm: rsa_pss_pss_sha256 (0x0809)\nSignature Algorithm: rsa_pss_pss_sha384 (0x080a)\nSignature Algorithm: rsa_pss_pss_sha512 (0x080b)\nSignature Algorithm: rsa_pss_rsae_sha256 (0x0804)\nSignature Algorithm: rsa_pss_rsae_sha384 (0x0805)\nSignature Algorithm: rsa_pss_rsae_sha512 (0x0806)\nSignature Algorithm: rsa_pkcs1_sha256 (0x0401)\nSignature Algorithm: rsa_pkcs1_sha384 (0x0501)\nSignature Algorithm: rsa_pkcs1_sha512 (0x0601)\nSignature Algorithm: SHA224 ECDSA (0x0303)\nSignature Algorithm: SHA224 RSA (0x0301)\nSignature Algorithm: SHA224 DSA (0x0302)\nSignature Algorithm: SHA256 DSA (0x0402)\nSignature Algorithm: SHA384 DSA (0x0502)\nSignature Algorithm: SHA512 DSA (0x0602)\nSupported Version: TLS 1.3 (0x0304)\nSupported Version: TLS 1.2 (0x0303)\nKey Share Entry: Group: X25519MLKEM768, Key Exchange length: 1216\nKey Share Entry: Group: x25519, Key Exchange length: 32",
   "command": "docker.io/library/php:8.4-cli-alpine: php -r '@file_get_contents(\"https://capture:8443/\", false, stream_context_create([\"ssl\"=>[\"verify_peer\"=>false,\"verify_peer_name\"=>false]]));'",
-  "tool": "TShark (Wireshark) 4.6.10",
+  "tool": "TShark (Wireshark) 4.6.11",
   "report": "proofs/reports/php-8.4-alpine.txt",
-  "changed": "2026-12-17T03:22:11Z"
+  "changed": "2026-12-18T03:23:49Z"
  },
  "php-8.4-cli": {
   "id": "php-8.4-cli",
   "title": "PHP 8.4 streams in the official Debian-based image",
   "kind": "tls-client",
   "target": "docker.io/library/php:8.4-cli",
-  "checked": "2026-12-17T03:22:20Z",
+  "checked": "2026-12-18T03:23:56Z",
   "status": "ok",
   "summary": [
    [
     "Image",
-    "php@sha256:150f2510d8d74a01a9dffa2fcaf1ec59050b9b8d6cf5c29ffa32b668f4fa0f01"
+    "php@sha256:97629426f6d3c1ba775118d436d47081b91b2be1e78f5d2beddf379c845ab990"
    ],
    [
     "Post-quantum key share sent",
@@ -1459,16 +1467,16 @@
   ],
   "raw": "Version: TLS 1.0 (0x0301)\nVersion: TLS 1.2 (0x0303)\nSupported Group: X25519MLKEM768 (0x11ec)\nSupported Group: x25519 (0x001d)\nSupported Group: secp256r1 (0x0017)\nSupported Group: x448 (0x001e)\nSupported Group: secp384r1 (0x0018)\nSupported Group: secp521r1 (0x0019)\nSupported Group: ffdhe2048 (0x0100)\nSupported Group: ffdhe3072 (0x0101)\nSignature Algorithm: mldsa65 (0x0905)\nSignature Algorithm: mldsa87 (0x0906)\nSignature Algorithm: mldsa44 (0x0904)\nSignature Algorithm: ecdsa_secp256r1_sha256 (0x0403)\nSignature Algorithm: ecdsa_secp384r1_sha384 (0x0503)\nSignature Algorithm: ecdsa_secp521r1_sha512 (0x0603)\nSignature Algorithm: ed25519 (0x0807)\nSignature Algorithm: ed448 (0x0808)\nSignature Algorithm: ecdsa_brainpoolP256r1tls13_sha256 (0x081a)\nSignature Algorithm: ecdsa_brainpoolP384r1tls13_sha384 (0x081b)\nSignature Algorithm: ecdsa_brainpoolP512r1tls13_sha512 (0x081c)\nSignature Algorithm: rsa_pss_pss_sha256 (0x0809)\nSignature Algorithm: rsa_pss_pss_sha384 (0x080a)\nSignature Algorithm: rsa_pss_pss_sha512 (0x080b)\nSignature Algorithm: rsa_pss_rsae_sha256 (0x0804)\nSignature Algorithm: rsa_pss_rsae_sha384 (0x0805)\nSignature Algorithm: rsa_pss_rsae_sha512 (0x0806)\nSignature Algorithm: rsa_pkcs1_sha256 (0x0401)\nSignature Algorithm: rsa_pkcs1_sha384 (0x0501)\nSignature Algorithm: rsa_pkcs1_sha512 (0x0601)\nSignature Algorithm: SHA224 ECDSA (0x0303)\nSignature Algorithm: SHA224 RSA (0x0301)\nSignature Algorithm: SHA224 DSA (0x0302)\nSignature Algorithm: SHA256 DSA (0x0402)\nSignature Algorithm: SHA384 DSA (0x0502)\nSignature Algorithm: SHA512 DSA (0x0602)\nSupported Version: TLS 1.3 (0x0304)\nSupported Version: TLS 1.2 (0x0303)\nKey Share Entry: Group: X25519MLKEM768, Key Exchange length: 1216\nKey Share Entry: Group: x25519, Key Exchange length: 32",
   "command": "docker.io/library/php:8.4-cli: php -r '@file_get_contents(\"https://capture:8443/\", false, stream_context_create([\"ssl\"=>[\"verify_peer\"=>false,\"verify_peer_name\"=>false]]));'",
-  "tool": "TShark (Wireshark) 4.6.10",
+  "tool": "TShark (Wireshark) 4.6.11",
   "report": "proofs/reports/php-8.4-cli.txt",
-  "changed": "2026-12-05T16:31:59Z"
+  "changed": "2026-12-18T03:23:56Z"
  },
  "python-3-slim": {
   "id": "python-3-slim",
   "title": "Python 3 urllib in the official slim image",
   "kind": "tls-client",
   "target": "docker.io/library/python:3-slim",
-  "checked": "2026-12-17T03:22:28Z",
+  "checked": "2026-12-18T03:24:12Z",
   "status": "ok",
   "summary": [
    [
@@ -1498,7 +1506,7 @@
   ],
   "raw": "Version: TLS 1.0 (0x0301)\nVersion: TLS 1.2 (0x0303)\nSupported Group: X25519MLKEM768 (0x11ec)\nSupported Group: x25519 (0x001d)\nSupported Group: secp256r1 (0x0017)\nSupported Group: x448 (0x001e)\nSupported Group: secp384r1 (0x0018)\nSupported Group: secp521r1 (0x0019)\nSupported Group: ffdhe2048 (0x0100)\nSupported Group: ffdhe3072 (0x0101)\nSignature Algorithm: mldsa65 (0x0905)\nSignature Algorithm: mldsa87 (0x0906)\nSignature Algorithm: mldsa44 (0x0904)\nSignature Algorithm: ecdsa_secp256r1_sha256 (0x0403)\nSignature Algorithm: ecdsa_secp384r1_sha384 (0x0503)\nSignature Algorithm: ecdsa_secp521r1_sha512 (0x0603)\nSignature Algorithm: ed25519 (0x0807)\nSignature Algorithm: ed448 (0x0808)\nSignature Algorithm: ecdsa_brainpoolP256r1tls13_sha256 (0x081a)\nSignature Algorithm: ecdsa_brainpoolP384r1tls13_sha384 (0x081b)\nSignature Algorithm: ecdsa_brainpoolP512r1tls13_sha512 (0x081c)\nSignature Algorithm: rsa_pss_pss_sha256 (0x0809)\nSignature Algorithm: rsa_pss_pss_sha384 (0x080a)\nSignature Algorithm: rsa_pss_pss_sha512 (0x080b)\nSignature Algorithm: rsa_pss_rsae_sha256 (0x0804)\nSignature Algorithm: rsa_pss_rsae_sha384 (0x0805)\nSignature Algorithm: rsa_pss_rsae_sha512 (0x0806)\nSignature Algorithm: rsa_pkcs1_sha256 (0x0401)\nSignature Algorithm: rsa_pkcs1_sha384 (0x0501)\nSignature Algorithm: rsa_pkcs1_sha512 (0x0601)\nSignature Algorithm: SHA224 ECDSA (0x0303)\nSignature Algorithm: SHA224 RSA (0x0301)\nSignature Algorithm: SHA224 DSA (0x0302)\nSignature Algorithm: SHA256 DSA (0x0402)\nSignature Algorithm: SHA384 DSA (0x0502)\nSignature Algorithm: SHA512 DSA (0x0602)\nSupported Version: TLS 1.3 (0x0304)\nSupported Version: TLS 1.2 (0x0303)\nKey Share Entry: Group: X25519MLKEM768, Key Exchange length: 1216\nKey Share Entry: Group: x25519, Key Exchange length: 32",
   "command": "docker.io/library/python:3-slim: python3 -c 'import ssl,urllib.request as u; u.urlopen(\"https://capture:8443/\", context=ssl._create_unverified_context(), timeout=20)'",
-  "tool": "TShark (Wireshark) 4.6.10",
+  "tool": "TShark (Wireshark) 4.6.11",
   "report": "proofs/reports/python-3-slim.txt",
   "changed": "2026-12-12T03:29:52Z"
  },
@@ -1507,7 +1515,7 @@
   "title": "s3.amazonaws.com TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "s3.amazonaws.com:443",
-  "checked": "2026-12-17T03:22:39Z",
+  "checked": "2026-12-18T03:24:14Z",
   "status": "ok",
   "summary": [
    [
@@ -1542,7 +1550,7 @@
   "title": "signal.org TLS key agreement and certificates",
   "kind": "tls-server",
   "target": "signal.org:443",
-  "checked": "2026-12-17T03:22:47Z",
+  "checked": "2026-12-18T03:24:34Z",
   "status": "ok",
   "summary": [
    [
@@ -1581,7 +1589,7 @@
   "title": "git.sr.ht SSH algorithms",
   "kind": "ssh-server",
   "target": "git.sr.ht:22",
-  "checked": "2026-12-17T03:22:50Z",
+  "checked": "2026-12-18T03:24:43Z",
   "status": "ok",
   "summary": [
    [

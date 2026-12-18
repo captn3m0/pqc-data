@@ -7,16 +7,16 @@
   }
  ],
  "Invocation": "testssl.sh --quiet --color 0 --protocols --fs --server-defaults --jsonfile-pretty /out/report.json azure.microsoft.com:443",
- "at": "857edb306003:/home/testssl/bin/openssl.Linux.x86_64",
+ "at": "c5f6fdaaf9ce:/home/testssl/bin/openssl.Linux.x86_64",
  "version": "3.2.5 ",
  "openssl": "OpenSSL 1.0.2-bad from Fri Mar 28 16:54:51 2025",
- "startTime": "1797477515",
+ "startTime": "1797563983",
  "scanResult": [
   {
    "targetHost": "azure.microsoft.com",
-   "ip": "23.197.222.134",
+   "ip": "184.28.122.160",
    "port": "443",
-   "rDNS": "a23-197-222-134.deploy.static.akamaitechnologies.com.",
+   "rDNS": "a184-28-122-160.deploy.static.akamaitechnologies.com.",
    "service": "HTTP",
    "pretest": [
     {
@@ -226,7 +226,7 @@
     {
      "id": "cert_expirationStatus",
      "severity": "OK",
-     "finding": "106 >= 60 days"
+     "finding": "105 >= 60 days"
     },
     {
      "id": "cert_notBefore",
@@ -370,5 +370,5 @@
    "rating": []
   }
  ],
- "scanTime": 97
+ "scanTime": 30
 }
