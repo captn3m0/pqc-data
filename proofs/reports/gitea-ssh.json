@@ -60,6 +60,26 @@
  ],
  "fingerprints": [
   {
+   "hash": "23:06:98:b4:02:fc:c6:7f:75:67:97:e1:c7:a7:56:8e",
+   "hash_alg": "MD5",
+   "hostkey": "ecdsa-sha2-nistp256"
+  },
+  {
+   "hash": "LvyF2beV58m9/zA9jpBGU1Xx1MpEIuMyq5i3ZS/9PgA",
+   "hash_alg": "SHA256",
+   "hostkey": "ecdsa-sha2-nistp256"
+  },
+  {
+   "hash": "87:fe:33:98:06:e5:82:b9:5d:ff:f9:8f:cc:21:8d:a9",
+   "hash_alg": "MD5",
+   "hostkey": "ssh-ed25519"
+  },
+  {
+   "hash": "TaMEd9oMszcToOPEcRtlXgtDqiQL2GniDa2HEd5BJdE",
+   "hash_alg": "SHA256",
+   "hostkey": "ssh-ed25519"
+  },
+  {
    "hash": "c2:3f:cc:14:9d:d6:de:2c:bc:98:33:a5:46:3b:4a:f4",
    "hash_alg": "MD5",
    "hostkey": "ssh-rsa"
@@ -91,21 +111,6 @@
      "available since OpenSSH 6.4, Dropbear SSH 2013.62"
     ],
     "warn": [
-     "does not provide protection against post-quantum attacks"
-    ]
-   }
-  },
-  {
-   "algorithm": "diffie-hellman-group14-sha1",
-   "notes": {
-    "fail": [
-     "using broken SHA-1 hash algorithm"
-    ],
-    "info": [
-     "available since OpenSSH 3.9, Dropbear SSH 0.53"
-    ],
-    "warn": [
-     "2048-bit modulus only provides 112-bits of symmetric strength",
      "does not provide protection against post-quantum attacks"
     ]
    }
@@ -185,6 +190,20 @@
  ],
  "key": [
   {
+   "algorithm": "ecdsa-sha2-nistp256",
+   "notes": {
+    "fail": [
+     "using elliptic curves that are suspected as being backdoored by the U.S. National Security Agency"
+    ],
+    "info": [
+     "available since OpenSSH 5.7, Dropbear SSH 2013.62"
+    ],
+    "warn": [
+     "using weak random number generator could reveal the key"
+    ]
+   }
+  },
+  {
    "algorithm": "rsa-sha2-256",
    "keysize": 2048,
    "notes": {
@@ -209,51 +228,23 @@
    }
   },
   {
-   "algorithm": "ssh-rsa",
-   "keysize": 2048,
+   "algorithm": "ssh-ed25519",
+   "notes": {
+    "info": [
+     "available since OpenSSH 6.5, Dropbear SSH 2020.79"
+    ]
+   }
+  },
+  {
+   "algorithm": "ssh-mldsa44-ed25519",
    "notes": {
     "fail": [
-     "using broken SHA-1 hash algorithm"
-    ],
-    "info": [
-     "deprecated in OpenSSH 8.8: https://www.openssh.com/txt/release-8.8",
-     "available since OpenSSH 2.5.0, Dropbear SSH 0.28"
-    ],
-    "warn": [
-     "2048-bit modulus only provides 112-bits of symmetric strength"
+     "using unknown algorithm"
     ]
    }
   }
  ],
  "mac": [
-  {
-   "algorithm": "hmac-sha1",
-   "notes": {
-    "fail": [
-     "using broken SHA-1 hash algorithm"
-    ],
-    "info": [
-     "available since OpenSSH 2.1.0, Dropbear SSH 0.28"
-    ],
-    "warn": [
-     "using encrypt-and-MAC mode"
-    ]
-   }
-  },
-  {
-   "algorithm": "hmac-sha1-96",
-   "notes": {
-    "fail": [
-     "using broken SHA-1 hash algorithm"
-    ],
-    "info": [
-     "available since OpenSSH 2.5.0, Dropbear SSH 0.47"
-    ],
-    "warn": [
-     "using encrypt-and-MAC mode"
-    ]
-   }
-  },
   {
    "algorithm": "hmac-sha2-256",
    "notes": {
